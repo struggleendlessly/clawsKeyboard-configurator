@@ -1,0 +1,97 @@
+﻿@inject StateContainer State
+@inherits AuthenticatedAbstract;
+<!-- Card -->
+<div class="card d-@State.DisplayMacros">
+    <div class="card-header border-bottom">
+        <h4 class="card-header-title">Macros</h4>
+    </div>
+
+    <!-- Body -->
+    <div class="card-body">
+        <div class="row">
+            <div class="col">
+                <!-- List Checked -->
+                <h4>Text macros</h4>
+                <ul class="nav nav-sm nav-tabs nav-vertical">
+                    <li class="nav-item">
+                        @if (State.UserSettings.macros.Count() > 0)
+                        {
+                            var textMacrosList = State.UserSettings.macros.Where(x => x.macrosBody.Any(v => v.type.Equals(staticProperties.macroTypeText))).ToList();
+
+                            @for (int i = 0; i <= textMacrosList.Count-1; i ++)
+                            {
+                                var item = textMacrosList[i];
+
+                                <a class="nav-link " href="" @onclick="()=> clickShowMacroDetails(item.id)" @onclick:preventDefault="true">
+                                    <i class="bi-credit-card nav-icon"></i>
+                                    @item.button.titleLong
+                                </a>
+
+                                 if ((i + 2) > (State.UserSettings.macros.Count-1))
+                                 {
+                                     break;
+                                 }
+                            }
+                        }
+                    </li>
+                </ul>
+                <!-- End List Checked -->
+            </div>
+
+            <div class="col">
+                <h4>Key macros</h4>
+                <!-- List Checked -->
+                <ul class="nav nav-sm nav-tabs nav-vertical">
+                    <li class="nav-item">
+                        @if (State.UserSettings.macros.Count() > 0)
+                        {
+                            var keyMacrosList = State.UserSettings.macros.Where(x => !x.macrosBody.Any(v => v.type.Equals(staticProperties.macroTypeText))).ToList();
+                            var e = "";
+                            @for (int i = 0; i <= keyMacrosList.Count-1; i ++)
+                            {
+                                var item = keyMacrosList[i];
+
+                                <a class="nav-link " href="" @onclick="()=> clickShowMacroDetails(item.id)" @onclick:preventDefault="true">
+                                    <i class="bi-credit-card nav-icon"></i>
+                                    @item.button.titleLong
+                                </a>
+
+                                 if ((i + 2) > (State.UserSettings.macros.Count - 1))
+                                 {
+                                     break;
+                                 }
+                            }
+                        }
+                    </li>
+                </ul>
+                <!-- End List Checked -->
+            </div>
+
+        </div>
+
+        @if (isUserAuthenticated)
+        {
+            <!-- Dropdown -->
+            <div class="dropdown  mt-3">
+                <button class="btn btn-primary dropdown-toggle" type="button" id="dropdownMenuButton" data-bs-toggle="dropdown" aria-expanded="false">
+                    Add new macro
+                </button>
+                <div class="dropdown-menu" aria-labelledby="dropdownMenuButton">
+                    <a class="dropdown-item" href="#!" @onclick="clickTextMacro" @onclick:preventDefault="true">Text macro</a>
+                    <a class="dropdown-item" href="#!" @onclick="clickKeyMacro" @onclick:preventDefault="true">Keys macro</a>
+                </div>
+            </div>
+            <!-- End Dropdown -->
+        }
+        else
+        {
+            <div class="alert alert-warning mt-3" role="alert">
+                You must be logged in to add a new macro.
+            </div>
+        }
+
+        <!-- End Row -->
+    </div>
+    <!-- End Body -->
+</div>
+<!-- End Card -->

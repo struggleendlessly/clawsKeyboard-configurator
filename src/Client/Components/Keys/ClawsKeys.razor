@@ -1,0 +1,60 @@
+﻿@using ckEditor2.Shared.ButtonConfigs;
+@inherits ComponentKeyGroupAbstract;
+
+@{
+    var isVisible = StaticValues.displayNone;
+
+    if (State.DisplayClawsKeys.Equals(StaticValues.displayInline))
+    {
+        isVisible = StaticValues.displayInline;
+    }
+}
+<!-- Card -->
+<div class="card d-@isVisible">
+    <div class="card-header border-bottom">
+        <h4 class="card-header-title">Claws keys</h4>
+    </div>
+
+    <!-- Body -->
+    <div class="card-body">
+        @if (buttons.Count > 0)
+        {
+            <div class="row">
+                <ckEditor2.Client.Components.RenderSingleSvgButton @ref="child"
+                                                                   useIdInClick="false"
+                                                                   buttonsCount="@(buttons.Count - 1)"
+                                                                   displayedButtons="@displayedButtons"
+                                                                   keyGroup="@keyGroup"
+                                                                   lengthColumns="@param.lengthColumns"
+                                                                   lengthRows="@lengthRows"
+                                                                   stroke="@stroke"
+                                                                   width="@param.width"
+                                                                   height="@param.height"
+                                                                   x="@param.x"
+                                                                   k="@k"
+                                                                   Parent="this">
+                    @{
+                        var id = $"{child.c}_{child.r}";
+                        var buttonEnglishLang = buttons.Where(l => l.position.Equals(id, StringComparison.InvariantCultureIgnoreCase)).FirstOrDefault(new ckEditor2.Shared.Models.Button());
+
+                    }
+
+                    <tspan id="@(ButtonConfigGroups.GetIdTextSpan1(keyGroup,id))" x="@x" y="20">@id</tspan>
+                    <tspan id="@(ButtonConfigGroups.GetIdTextSpan2(keyGroup,id))" x="@x" y="@y" font-size="1em">
+                        @buttons[child.displayedButtons].titleShort
+                    </tspan>
+
+                    <tspan id="@(ButtonConfigGroups.GetIdTextSpan3(keyGroup,id))" x="@(x+30)" y="80" fill="grey">
+                        @buttons[child.displayedButtons].titleLong
+                    </tspan>
+
+
+
+                </ckEditor2.Client.Components.RenderSingleSvgButton>
+            </div>
+        }
+
+    </div>
+    <!-- End Body -->
+</div>
+<!-- End Card -->

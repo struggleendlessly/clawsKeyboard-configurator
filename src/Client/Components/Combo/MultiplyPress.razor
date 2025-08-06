@@ -1,0 +1,77 @@
+﻿@inject StateContainer State
+@inherits AuthenticatedAbstract;
+
+<!-- Card -->
+<div class="card d-@State.DisplayMultiplyPressKeys">
+    <div class="card-header border-bottom">
+        <h4 class="card-header-title">Multiply press groups</h4>
+    </div>
+
+    <!-- Body -->
+    <div class="card-body">
+        <div class="row">
+            <div class="col-sm mt-1">
+                @if (isUserAuthenticated)
+                {
+                    <!-- List Checked -->
+                    <ul class="nav nav-sm nav-tabs nav-vertical">
+
+                        @if (State.UserSettings.layer.Count > 0)
+                        {
+                            var currentLayer = State.UserSettings.layer.Where(x => x.id == State.CurrentLayer).FirstOrDefault();
+
+                            foreach (var item in currentLayer.multiplyPress)
+                            {
+                                var button = item.ButtonTriggerVirtual.buttons.First();
+                                var buttonToHighlight = HighliteCombo.buttons.FirstOrDefault(new ckEditor2.Shared.Models.UserSettingsModel.Button());
+
+                                var isActive = "";
+
+                                if (item.id == currentComboId)
+                                {
+                                    isActive = "active";
+                                }
+
+                                <li class="nav-item">
+                                    <button class="nav-link @isActive" href="#!" @onclick="()=>clickChooseCombo(item.id)">
+                                        @if (button.matrixHalf == buttonToHighlight.matrixHalf &&
+                                       button.hidId == buttonToHighlight.hidId &&
+                                       button.matrixId == buttonToHighlight.matrixId)
+                                        {
+                                            <u>@item.title</u>
+                                        }
+                                        else
+                                        {
+                                            @item.title
+                                        }
+                                    </button>
+                                </li>
+                            }
+
+                        }
+                    </ul>
+                    <!-- End List Checked -->
+                }
+                else
+                {
+
+                    <div class="alert alert-warning mt-3" role="alert">
+                        You must be logged in to manage layers.
+                    </div>
+
+                }
+            </div>
+
+            <div class="col-sm mt-1">
+                <button class="btn btn-primary" @onclick="()=>clickAddCombo()">
+                    Add
+                </button>
+            </div>
+
+        </div>
+
+        <!-- End Row -->
+    </div>
+    <!-- End Body -->
+</div>
+<!-- End Card -->

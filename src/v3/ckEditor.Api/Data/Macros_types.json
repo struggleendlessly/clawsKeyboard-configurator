@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "value": "Text"
+  },
+  {
+    "id": 2,
+    "value": "Press",
+    "decCode": 2,
+    "binCode": "0000 00010"
+  },
+  {
+    "id": 3,
+    "value": "Release",
+    "decCode": 3,
+    "binCode": "0000 00011"
+  },
+  {
+    "id": 4,
+    "value": "Release all",
+    "decCode": 4,
+    "binCode": "0000 0100"
+  },
+  {
+    "id": 5,
+    "value": "Tap",
+    "decCode": 5,
+    "binCode": "0000 0101"
+  },
+  {
+    "id": 6,
+    "value": "Delay",
+    "decCode": 6,
+    "binCode": "0000 0110"
+  },
+  {
+    "id": 7,
+    "value": "TapDelay",
+    "decCode": 7,
+    "binCode": "0000 0111"
+  }
+]

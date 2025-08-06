@@ -1,0 +1,77 @@
+﻿@inject StateContainer State
+<!-- Card -->
+<div class="card d-@State.DisplayGeneralSettings">
+    <div class="card-header border-bottom">
+        <h4 class="card-header-title">General settings </h4>
+    </div>
+
+    <!-- Body -->
+    <div class="card-body">
+        <label for="basic-url" class="form-label">Chose which part to show in top editor</label>
+        <div>
+            <!-- Checkbox Switch -->
+            <div class="form-check-inline form-switch mb-4">
+                <input type="checkbox" class="form-check-input" id="leftPart" checked="@isCheckedLeft" @onchange="changeLeftPart">
+                <label class="form-check-label" for="leftPart">Left</label>
+            </div>
+            <!-- End Checkbox Switch -->
+            <!-- Checkbox Switch -->
+            <div class="form-check-inline form-switch mb-4">
+                <input type="checkbox" class="form-check-input" id="rightPart" checked="@isCheckedRight" @onchange="changeRightPart">
+                <label class="form-check-label" for="rightPart">Right</label>
+            </div>
+        </div>
+        <!-- End Checkbox Switch -->
+        <div class="col-sm mb-3">
+            <label for="basic-url" class="form-label">Chose the light effect of the perimetr</label>
+            <div class="input-card input-card-sm">
+                <div class="input-card-form">
+                    <select id="inputGroupMergeGenderSelect" class="form-select">
+                        <option>Off</option>
+                        <option>Global configuration</option>
+                        <option>Rainbow moving</option>
+                        <option>Rainbow static</option>
+                        <option>Static color</option>
+                    </select>
+                </div>
+                <button type="button" class="btn btn-primary btn">Save</button>
+            </div>
+        </div>
+        <div class="col-sm mb-3">
+            <label for="basic-url" class="form-label">Chose the light effect of the not pressed buttons</label>
+            <div class="input-card input-card-sm">
+                <div class="input-card-form">
+                    <select id="inputGroupMergeGenderSelect" class="form-select">
+                        <option>Off</option>
+                        <option>Global configuration</option>
+                        <option>Rainbow moving</option>
+                        <option>Rainbow static</option>
+                        <option>Static color</option>
+                    </select>
+                </div>
+                <button type="button" class="btn btn-primary btn">Save</button>
+            </div>
+        </div>
+        <div class="col-sm mb-3">
+            <label for="basic-url" class="form-label">Chose the light effect of the pressed buttons</label>
+            <div class="input-card input-card-sm">
+                <div class="input-card-form">
+                    <select id="inputGroupMergeGenderSelect" class="form-select">
+                        <option>Off</option>
+                        <option>Global configuration</option>
+                        <option>Rainbow moving</option>
+                        <option>Rainbow static</option>
+                        <option>Static color</option>
+                    </select>
+                </div>
+                <button type="button" class="btn btn-primary btn">Save</button>
+            </div>
+        </div>
+
+        <button type="button" class="btn btn-danger mt-1">Delete</button>
+        <!-- End Row -->
+    </div>
+    <!-- End Body -->
+</div>
+<!-- End Card -->
+

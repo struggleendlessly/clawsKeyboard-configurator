@@ -1,0 +1,70 @@
+﻿@using ckEditor2.Shared.ButtonConfigs;
+@inherits ComponentKeyGroupAbstract;
+
+<!-- Card -->
+@{
+    var isVisible = StaticValues.displayNone;
+
+    if (State.DisplayABC.Equals(StaticValues.displayInline) && State.DisplaySetKeys.Equals(StaticValues.displayInline))
+    {
+        isVisible = StaticValues.displayInline;
+    }
+}
+<div class="card d-@isVisible">
+    <div class="card-header border-bottom">
+        <h4 class="card-header-title">ABC and symbols</h4>
+    </div>
+
+    <!-- Body -->
+    <div class="card-body">
+        @if (buttons.Count > 0)
+        {
+            <div class="row">
+                <ckEditor2.Client.Components.RenderSingleSvgButton @ref="child"
+                                                                   buttonsCount="@(buttons.Count-1)"
+                                                                   displayedButtons="@displayedButtons"
+                                                                   keyGroup="@keyGroup"
+                                                                   lengthColumns="@param.lengthColumns"
+                                                                   lengthRows="@lengthRows"
+                                                                   stroke="@stroke"
+                                                                   width="@param.width"
+                                                                   height="@param.height"
+                                                                   x="@param.x"
+                                                                   k="@k"
+                                                                   Parent="this">
+                    @{
+                        var id = $"{child.c}_{child.r}";
+                        var buttonSelectedLang = new ckEditor2.Shared.Models.LanguageValues();
+                        var buttonEnglishLang = new ckEditor2.Shared.Models.LanguageValues();
+
+                        if (buttons.Count > child.displayedButtons)
+                        {
+                             buttonSelectedLang = buttons[child.displayedButtons].languages.Where(l => l.languageId == State.CurrentLanguage)?.OrderBy(x => x.order)?.FirstOrDefault();
+                             buttonEnglishLang = buttons[child.displayedButtons].languages.Where(l => l.languageId == 1).First();
+                        }
+                    }
+
+                    <tspan id="@(ButtonConfigGroups.GetIdTextSpan1(keyGroup,id))" x="@x" y="20">@id</tspan>
+                    <tspan id="@(ButtonConfigGroups.GetIdTextSpan2(keyGroup,id))" x="@x" y="@x" font-size="1.5em">
+                        @buttonSelectedLang.valueModified
+                    </tspan>
+
+                    @if (State.CurrentLanguage != 1)
+                    {
+                        <tspan id="@(ButtonConfigGroups.GetIdTextSpan3(keyGroup,id))" x="@(x+30)" y="80" fill="grey">
+                            @buttonEnglishLang.valueModified
+                        </tspan>
+                    }
+                </ckEditor2.Client.Components.RenderSingleSvgButton>
+            </div>
+        }
+
+
+        <ckEditor2.Client.Components.Keys.Symbols>
+
+        </ckEditor2.Client.Components.Keys.Symbols>
+
+    </div>
+    <!-- End Body -->
+</div>
+<!-- End Card -->

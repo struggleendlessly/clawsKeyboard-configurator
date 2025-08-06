@@ -1,0 +1,60 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.6.33815.320
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "ckEditor2.Client", "src\Client\ckEditor2.Client.csproj", "{EC877664-D767-4403-BABC-8D7A1F8AF571}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "ckEditor2.Server", "src\Server\ckEditor2.Server.csproj", "{9A3D36D2-350D-442C-BC3D-C46A13DA385F}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "ckEditor2.Shared", "src\Shared\ckEditor2.Shared.csproj", "{55E9802C-A869-46F8-A386-4479C62742BE}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{07A8B281-E454-43C4-BD25-1FEECDF0DEDD}"
+	ProjectSection(SolutionItems) = preProject
+		helpMe.txt = helpMe.txt
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "v3", "v3", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ckEditorV3.Web", "src\v3\ckEditorV3.Web\ckEditorV3.Web.csproj", "{9BDC48A5-7C96-44F2-9A30-66A7964F1FD7}"
+EndProject
+Project("{F2A71F9B-5D33-465A-A702-920D77279786}") = "ckEditor.Api", "src\v3\ckEditor.Api\ckEditor.Api.fsproj", "{F090FD46-73D6-4868-B5BB-6C2E88247C20}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{EC877664-D767-4403-BABC-8D7A1F8AF571}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EC877664-D767-4403-BABC-8D7A1F8AF571}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EC877664-D767-4403-BABC-8D7A1F8AF571}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EC877664-D767-4403-BABC-8D7A1F8AF571}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9A3D36D2-350D-442C-BC3D-C46A13DA385F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9A3D36D2-350D-442C-BC3D-C46A13DA385F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9A3D36D2-350D-442C-BC3D-C46A13DA385F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9A3D36D2-350D-442C-BC3D-C46A13DA385F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{55E9802C-A869-46F8-A386-4479C62742BE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{55E9802C-A869-46F8-A386-4479C62742BE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{55E9802C-A869-46F8-A386-4479C62742BE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{55E9802C-A869-46F8-A386-4479C62742BE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9BDC48A5-7C96-44F2-9A30-66A7964F1FD7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9BDC48A5-7C96-44F2-9A30-66A7964F1FD7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9BDC48A5-7C96-44F2-9A30-66A7964F1FD7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9BDC48A5-7C96-44F2-9A30-66A7964F1FD7}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F090FD46-73D6-4868-B5BB-6C2E88247C20}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F090FD46-73D6-4868-B5BB-6C2E88247C20}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F090FD46-73D6-4868-B5BB-6C2E88247C20}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F090FD46-73D6-4868-B5BB-6C2E88247C20}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{9BDC48A5-7C96-44F2-9A30-66A7964F1FD7} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{F090FD46-73D6-4868-B5BB-6C2E88247C20} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {0DAE7A04-3F34-4E6F-9CD9-A9B41D8E64C3}
+	EndGlobalSection
+EndGlobal

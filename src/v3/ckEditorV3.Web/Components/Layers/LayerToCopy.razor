@@ -1,0 +1,59 @@
+﻿@inject StateContainer State
+
+@{
+    var isVisible = StaticValues.displayNone;
+
+    if (State.DisplayLayersList.Equals(StaticValues.displayInline) && State.DisplayLayersCopyFrom.Equals(StaticValues.displayInline))
+    {
+        isVisible = StaticValues.displayInline;
+    }
+}
+<!-- Card -->
+<div class="card d-@isVisible">
+    <div class="card-header border-bottom">
+        <h4 class="card-header-title">Chose the layer to copy</h4>
+    </div>
+
+    <!-- Body -->
+    <div class="card-body">
+        <div class="row mb-3">
+            <div class="col-sm">
+                <!-- List Checked -->
+                <ul class="nav nav-sm nav-tabs nav-vertical">
+                    @if (State.UserSettings.layer.Count() > 0)
+                    {
+                        foreach (var item in State.UserSettings.layer)
+                        {
+                            var isActive = "";
+
+                            if (item.id == layerToCopy)
+                            {
+                                isActive = "active";
+                            }
+
+                            <li class="nav-item">
+                                <a class="nav-link @isActive" href="#!" @onclick="()=>clickSetToCopyLayer(item.id)">
+                                    @item.title
+                                </a>
+                            </li>
+                        }
+                    }
+                </ul>
+                <!-- End List Checked -->
+            </div>
+
+        </div>
+        @{
+            var disabled = "disabled";
+            if (layerToCopy >= 0)
+            {
+                disabled = "";
+            }
+        }
+        <button type="button" class="btn btn-primary @disabled" @onclick="clickCopyLayer">Copy</button>
+        <button type="button" class="btn btn-outline-secondary" @onclick="clickCancel">Cancel</button>
+        <!-- End Row -->
+    </div>
+    <!-- End Body -->
+</div>
+<!-- End Card -->

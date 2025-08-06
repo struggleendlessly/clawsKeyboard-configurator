@@ -1,0 +1,73 @@
+﻿@inject StateContainer State
+
+<!-- Card -->
+<div class="card d-@State.DisplaySetKeys">
+    <div class="card-header border-bottom">
+        <h4 class="card-header-title">Key's groups</h4>
+    </div>
+
+    <!-- Body -->
+    <div class="card-body">
+        <div class="row">
+            <div class="col-sm mt-1">
+                <!-- Checkbox Switch -->
+                <div class="form-check form-switch mb-4">
+                    <input type="checkbox" class="form-check-input" id="group_abc" @onchange="changeABC">
+                    <label class="form-check-label" for="group_abc">ABC and symbols</label>
+                </div>
+                <!-- End Checkbox Switch -->
+                <!-- Checkbox Switch -->
+                <div class="form-check form-switch mb-4">
+                    <input type="checkbox" class="form-check-input" id="group_numbers" @onchange="changeNumbres">
+                    <label class="form-check-label" for="group_numbers">Numbers</label>
+                </div>
+                <!-- End Checkbox Switch -->
+                <!-- Checkbox Switch -->
+                <div class="form-check form-switch mb-4">
+                    <input type="checkbox" class="form-check-input" id="group_specialSymbols" @onchange="changeSpecialSymbols">
+                    <label class="form-check-label" for="group_specialSymbols">Special symbols</label>
+                </div>
+                <!-- End Checkbox Switch -->
+                <!-- Checkbox Switch -->
+                <div class="form-check form-switch mb-4">
+                    <input type="checkbox" class="form-check-input" id="group_specialF1" @onchange="changeF1">
+                    <label class="form-check-label" for="group_specialF1">F1-F12...</label>
+                </div>
+                <!-- End Checkbox Switch -->
+            </div>
+
+            <div class="col-sm mt-1">
+                <!-- Checkbox Switch -->
+                <div class="form-check form-switch mb-4">
+                    <input type="checkbox" class="form-check-input" id="group_functional" @onchange="changeFunctional">
+                    <label class="form-check-label" for="group_functional">Functional keys</label>
+                </div>
+                <!-- End Checkbox Switch -->
+                <!-- Checkbox Switch -->
+                <div class="form-check form-switch mb-4">
+                    <input type="checkbox" class="form-check-input" id="group_media" @onchange="changeMedia">
+                    <label class="form-check-label" for="group_media">Media keys</label>
+                </div>
+                <!-- End Checkbox Switch -->
+                <!-- Checkbox Switch -->
+                <div class="form-check form-switch mb-4">
+                    <input type="checkbox" class="form-check-input" id="group_claws" @onchange="changeClawsKeys">
+                    <label class="form-check-label" for="group_claws">Claws keys</label>
+                </div>
+                <!-- End Checkbox Switch -->    
+                <!-- Checkbox Switch -->
+                <div class="form-check form-switch mb-4">
+                    <input type="checkbox" class="form-check-input" id="group_arrows" @onchange="changeArrows">
+                    <label class="form-check-label" for="group_arrows">Arrows</label>
+                </div>
+                <!-- End Checkbox Switch -->
+            </div>
+
+        </div>
+
+        <!-- End Row -->
+    </div>
+    <!-- End Body -->
+</div>
+<!-- End Card -->
+

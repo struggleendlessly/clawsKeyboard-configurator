@@ -1,0 +1,52 @@
+﻿@using ckEditor2.Shared.ButtonConfigs;
+
+<svg viewBox="0 0 1000 @(lengthRows*110)" xmlns="http://www.w3.org/2000/svg">
+    @for (r = 0; r < lengthRows; r++)
+    {
+        @*rows*@
+        for (c = 0; c < lengthColumns; c++)
+        {
+            var id = $"{c}_{r}";
+            var cTemp = c;
+            var rTemp = r;
+            var displayedButtonsTemp = displayedButtons;
+            var click = () =>
+            {
+                if (useIdInClick)
+                {
+                    Parent.clickButton(id);
+                }
+                else
+                {
+                    Parent.clickButton(displayedButtonsTemp);
+                }
+            };
+            <svg @onclick="click" class="svg_button"
+                 x="@(c*width + c*k + x)"
+                 y="@(r*height + r*k )">
+
+                <rect id="@(ButtonConfigGroups.GetIdRect(keyGroup,id))" width="@(width)"
+                      height="@(height)" rx="10" stroke="@stroke" stroke-width="1px"
+                      fill="white">
+                </rect>
+
+                <text id="@(ButtonConfigGroups.GetIdText(keyGroup,id))" dominant-baseline="middle" text-anchor="middle"
+                      font-size="2em">
+
+                    @ChildContent
+
+                </text>
+            </svg>
+
+            if (displayedButtons >= buttonsCount)
+            {
+                break;
+            }
+            else
+            {
+                displayedButtons++;
+            }
+        }
+    }
+</svg>
+

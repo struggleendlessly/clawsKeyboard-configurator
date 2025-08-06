@@ -1,0 +1,328 @@
+{
+  "links": [
+    {
+      "matrixIdSettings": "0_0",
+      "matrixIdHardware": 0,
+      "matrixIdHardwareTitle": "sw1"
+    },
+    {
+      "matrixIdSettings": "1_0",
+      "matrixIdHardware": 1,
+      "matrixIdHardwareTitle": "sw2"
+    },
+    {
+      "matrixIdSettings": "2_0",
+      "matrixIdHardware": 2,
+      "matrixIdHardwareTitle": "sw3"
+    },
+    {
+      "matrixIdSettings": "4_0",
+      "matrixIdHardware": 3,
+      "matrixIdHardwareTitle": "sw4"
+    },
+    {
+      "matrixIdSettings": "5_0",
+      "matrixIdHardware": 4,
+      "matrixIdHardwareTitle": "sw5"
+    },
+    {
+      "matrixIdSettings": "6_0",
+      "matrixIdHardware": 5,
+      "matrixIdHardwareTitle": "sw6"
+    },
+    {
+      "matrixIdSettings": "clean",
+      "matrixIdHardware": 6,
+      "matrixIdHardwareTitle": "ts2"
+    },
+    {
+      "matrixIdSettings": "12_2",
+      "matrixIdHardware": 7,
+      "matrixIdHardwareTitle": "ts3"
+    },
+    {
+      "matrixIdSettings": "12_1",
+      "matrixIdHardware": 8,
+      "matrixIdHardwareTitle": "ts4"
+    },
+    {
+      "matrixIdSettings": "12_0",
+      "matrixIdHardware": 9,
+      "matrixIdHardwareTitle": "ts5"
+    },
+
+    {
+      "matrixIdSettings": "0_1",
+      "matrixIdHardware": 10,
+      "matrixIdHardwareTitle": "sw7"
+    },
+    {
+      "matrixIdSettings": "1_1",
+      "matrixIdHardware": 11,
+      "matrixIdHardwareTitle": "sw8"
+    },
+    {
+      "matrixIdSettings": "2_1",
+      "matrixIdHardware": 12,
+      "matrixIdHardwareTitle": "sw9"
+    },
+    {
+      "matrixIdSettings": "3_1",
+      "matrixIdHardware": 13,
+      "matrixIdHardwareTitle": "sw10"
+    },
+    {
+      "matrixIdSettings": "4_1",
+      "matrixIdHardware": 14,
+      "matrixIdHardwareTitle": "sw11"
+    },
+    {
+      "matrixIdSettings": "5_1",
+      "matrixIdHardware": 15,
+      "matrixIdHardwareTitle": "sw12"
+    },
+    {
+      "matrixIdSettings": "6_1",
+      "matrixIdHardware": 16,
+      "matrixIdHardwareTitle": "sw13"
+    },
+    {
+      "matrixIdSettings": "7_0",
+      "matrixIdHardware": 17,
+      "matrixIdHardwareTitle": "sw14"
+    },
+    {
+      "matrixIdSettings": "8_0",
+      "matrixIdHardware": 18,
+      "matrixIdHardwareTitle": "sw15"
+    },
+    {
+      "matrixIdSettings": "9_0",
+      "matrixIdHardware": 19,
+      "matrixIdHardwareTitle": "sw16"
+    },
+
+    {
+      "matrixIdSettings": "0_2",
+      "matrixIdHardware": 20,
+      "matrixIdHardwareTitle": "sw17"
+    },
+    {
+      "matrixIdSettings": "1_2",
+      "matrixIdHardware": 21,
+      "matrixIdHardwareTitle": "sw18"
+    },
+    {
+      "matrixIdSettings": "2_2",
+      "matrixIdHardware": 22,
+      "matrixIdHardwareTitle": "sw19"
+    },
+    {
+      "matrixIdSettings": "3_2",
+      "matrixIdHardware": 23,
+      "matrixIdHardwareTitle": "sw20"
+    },
+    {
+      "matrixIdSettings": "4_2",
+      "matrixIdHardware": 24,
+      "matrixIdHardwareTitle": "sw21"
+    },
+    {
+      "matrixIdSettings": "5_2",
+      "matrixIdHardware": 25,
+      "matrixIdHardwareTitle": "sw22"
+    },
+    {
+      "matrixIdSettings": "6_2",
+      "matrixIdHardware": 26,
+      "matrixIdHardwareTitle": "sw23"
+    },
+    {
+      "matrixIdSettings": "7_1",
+      "matrixIdHardware": 27,
+      "matrixIdHardwareTitle": "sw24"
+    },
+    {
+      "matrixIdSettings": "8_1",
+      "matrixIdHardware": 28,
+      "matrixIdHardwareTitle": "sw25"
+    },
+    {
+      "matrixIdSettings": "10_0",
+      "matrixIdHardware": 29,
+      "matrixIdHardwareTitle": "sw26"
+    },
+
+    {
+      "matrixIdSettings": "0_3",
+      "matrixIdHardware": 30,
+      "matrixIdHardwareTitle": "sw27"
+    },
+    {
+      "matrixIdSettings": "1_3",
+      "matrixIdHardware": 31,
+      "matrixIdHardwareTitle": "sw28"
+    },
+    {
+      "matrixIdSettings": "2_3",
+      "matrixIdHardware": 32,
+      "matrixIdHardwareTitle": "sw29"
+    },
+    {
+      "matrixIdSettings": "3_3",
+      "matrixIdHardware": 33,
+      "matrixIdHardwareTitle": "sw30"
+    },
+    {
+      "matrixIdSettings": "4_3",
+      "matrixIdHardware": 34,
+      "matrixIdHardwareTitle": "sw31"
+    },
+    {
+      "matrixIdSettings": "5_3",
+      "matrixIdHardware": 35,
+      "matrixIdHardwareTitle": "sw32"
+    },
+    {
+      "matrixIdSettings": "6_3",
+      "matrixIdHardware": 36,
+      "matrixIdHardwareTitle": "sw33"
+    },
+    {
+      "matrixIdSettings": "7_2",
+      "matrixIdHardware": 37,
+      "matrixIdHardwareTitle": "sw34"
+    },
+    {
+      "matrixIdSettings": "9_1",
+      "matrixIdHardware": 38,
+      "matrixIdHardwareTitle": "sw35"
+    },
+    {
+      "matrixIdSettings": "10_1",
+      "matrixIdHardware": 39,
+      "matrixIdHardwareTitle": "sw36"
+    },
+
+    {
+      "matrixIdSettings": "0_4",
+      "matrixIdHardware": 40,
+      "matrixIdHardwareTitle": "sw37"
+    },
+    {
+      "matrixIdSettings": "1_4",
+      "matrixIdHardware": 41,
+      "matrixIdHardwareTitle": "sw38"
+    },
+    {
+      "matrixIdSettings": "2_4",
+      "matrixIdHardware": 42,
+      "matrixIdHardwareTitle": "sw39"
+    },
+    {
+      "matrixIdSettings": "3_4",
+      "matrixIdHardware": 43,
+      "matrixIdHardwareTitle": "sw40"
+    },
+    {
+      "matrixIdSettings": "4_4",
+      "matrixIdHardware": 44,
+      "matrixIdHardwareTitle": "sw41"
+    },
+    {
+      "matrixIdSettings": "5_4",
+      "matrixIdHardware": 45,
+      "matrixIdHardwareTitle": "sw42"
+    },
+    {
+      "matrixIdSettings": "6_4",
+      "matrixIdHardware": 46,
+      "matrixIdHardwareTitle": "sw43"
+    },
+    {
+      "matrixIdSettings": "7_3",
+      "matrixIdHardware": 47,
+      "matrixIdHardwareTitle": "sw44"
+    },
+    {
+      "matrixIdSettings": "11_0",
+      "matrixIdHardware": 48,
+      "matrixIdHardwareTitle": "sw45"
+    },
+    {
+      "matrixIdSettings": "11_1",
+      "matrixIdHardware": 49,
+      "matrixIdHardwareTitle": "sw46"
+    },
+    {
+      "matrixIdSettings": "0_5",
+      "matrixIdHardware": 50,
+      "matrixIdHardwareTitle": "sw47"
+    },
+    {
+      "matrixIdSettings": "1_5",
+      "matrixIdHardware": 51,
+      "matrixIdHardwareTitle": "sw48"
+    },
+    {
+      "matrixIdSettings": "2_5",
+      "matrixIdHardware": 52,
+      "matrixIdHardwareTitle": "sw49"
+    },
+    {
+      "matrixIdSettings": "3_5",
+      "matrixIdHardware": 53,
+      "matrixIdHardwareTitle": "sw50"
+    },
+    {
+      "matrixIdSettings": "4_5",
+      "matrixIdHardware": 54,
+      "matrixIdHardwareTitle": "sw51"
+    },
+    {
+      "matrixIdSettings": "5_5",
+      "matrixIdHardware": 55,
+      "matrixIdHardwareTitle": "sw52"
+    },
+    {
+      "matrixIdSettings": "6_5",
+      "matrixIdHardware": 56,
+      "matrixIdHardwareTitle": "sw53"
+    },
+    {
+      "matrixIdSettings": "5_6",
+      "matrixIdHardware": 57,
+      "matrixIdHardwareTitle": "sw54"
+    },
+    {
+      "matrixIdSettings": "11_0",
+      "matrixIdHardware": 58,
+      "matrixIdHardwareTitle": "reserve"
+    },
+    {
+      "matrixIdSettings": "13_0",
+      "matrixIdHardware": 59,
+      "matrixIdHardwareTitle": "TS6||TS7||TS8"
+    },
+    {
+      "matrixIdSettings": "12_3",
+      "matrixIdHardware": 60,
+      "matrixIdHardwareTitle": "encInternalLeft"
+    },
+    {
+      "matrixIdSettings": "12_4",
+      "matrixIdHardware": 61,
+      "matrixIdHardwareTitle": "encInternalRight"
+    },
+    {
+      "matrixIdSettings": "13_1",
+      "matrixIdHardware": 62,
+      "matrixIdHardwareTitle": "encExternalLeft"
+    },
+    {
+      "matrixIdSettings": "13_2",
+      "matrixIdHardware": 63,
+      "matrixIdHardwareTitle": "encExternalRight"
+    }
+  ]
+}

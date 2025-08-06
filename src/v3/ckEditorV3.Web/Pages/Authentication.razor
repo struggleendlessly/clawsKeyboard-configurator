@@ -1,0 +1,10 @@
+﻿@page "/authentication/{action}"
+@using Microsoft.AspNetCore.Components.WebAssembly.Authentication
+
+<div class="d-flex justify-content-center mt-10">
+    <RemoteAuthenticatorView Action="@Action" />
+</div>
+
+@code {
+    [Parameter] public string? Action { get; set; }
+}

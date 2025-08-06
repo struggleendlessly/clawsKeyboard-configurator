@@ -1,0 +1,163 @@
+﻿@using ckEditor2.Shared.ButtonConfigs;
+                <!-- Card -->
+<div class="card d-@Display">
+    <div class="card-header border-bottom">
+        <h4 class="card-header-title">Chose a layouts for the new layer</h4>
+    </div>
+
+    <!-- Body -->
+    <div class="card-body">
+        <div class="row">
+
+            @{
+                var id = "";
+            }
+            <!-- Info: Left -->
+            <div class="col" style="min-width: 300px;max-width:1200px;">
+                <svg version="1.1" xmlns="http://www.w3.org/2000/svg" viewBox="100 0 1100 1030">
+
+                    @*11 colomns*@
+                    @for (int c = 1; c < 10; c++)
+                    {
+                        @*rows*@
+                        for (int r = 0; r < ButtonConfig.GetL(c).lengthColumns + 1; r++)
+                        {
+                            id = $"{c}_{r}";
+
+                            <svg x="@(c*x1 + c*k + ButtonConfig.GetL(c).x + ButtonConfig.GetL(id).x)"
+                                 y="@(r*x1 + r*k + ButtonConfig.GetL(c).y + ButtonConfig.GetL(id).y)">
+
+                                <rect id="@(ButtonConfig.GetIdRect(id))" width="@(x1+ButtonConfig.GetL(id).width)"
+                                      height="@(x1+ButtonConfig.GetL(id).height)" rx="10" stroke="purple" stroke-width="1px"
+                                      fill="white">
+                                </rect>
+
+                                <text id="@(ButtonConfig.GetIdText(id))" y="50" dominant-baseline="middle" text-anchor="middle"
+                                      font-size="1.5em">
+                                    <tspan id="@(ButtonConfig.GetIdTextSpan1(id))" x="50" y="50" dy="-0.7em">@id</tspan>
+                                    <tspan id="@(ButtonConfig.GetIdTextSpan2(id))" x="50" dy="1.5em">7</tspan>
+                                </text>
+                            </svg>
+                        }
+                    }
+
+                    @{
+                        id = "11_0";
+                    }
+                    <svg x="870" y="605">
+                        <rect id="@(ButtonConfig.GetIdRect(id))" x=" 80" y="-30" width="100" height="150" rx="10"
+                              stroke="purple" stroke-width="1px" fill="white" transform="rotate(35)"></rect>
+
+                        <text id="@(ButtonConfig.GetIdText(id))" dominant-baseline="middle" text-anchor="middle"
+                              font-size="1.5em" transform="rotate(35)">
+                            <tspan id="@(ButtonConfig.GetIdTextSpan1(id))" x="130" y="50" dy="-0.7em">@id</tspan>
+                            <tspan id="@(ButtonConfig.GetIdTextSpan2(id))" x="130" dy="1.5em">7</tspan>
+                        </text>
+                    </svg>
+
+                    @{
+                        id = "11_1";
+                    }
+                    <svg x="960" y="670">
+                        <rect id="@(ButtonConfig.GetIdRect(id))" x=" 80" y="-30" width="100" height="150" rx="10"
+                              stroke="purple" stroke-width="1px" fill="white" transform="rotate(35)"></rect>
+
+                        <text id="@(ButtonConfig.GetIdText(id))" dominant-baseline="middle" text-anchor="middle"
+                              font-size="1.5em" transform="rotate(35)">
+                            <tspan id="@(ButtonConfig.GetIdTextSpan1(id))" x="130" y="50" dy="-0.7em">@id</tspan>
+                            <tspan id="@(ButtonConfig.GetIdTextSpan2(id))" x="130" dy="1.5em">7</tspan>
+                        </text>
+                    </svg>
+                </svg>
+            </div>
+
+            <!-- Info: Right -->
+            <div class="col" style="min-width: 300px;max-width:1200px;">
+                <svg version="1.1" xmlns="http://www.w3.org/2000/svg" viewBox="100 0 1100 1030">
+
+                    @*11 colomns*@
+                    @for (int c = 10; c > 1; c--)
+                    {
+                        @*rows*@
+                        for (int r = 0; r < ButtonConfig.GetR(11 - c).lengthColumns + 1; r++)
+                        {
+                            id = $"{11 - c}_{r}";
+
+                            <svg x="@(c*x1 + c*k - ButtonConfig.GetR(11-c).x + ButtonConfig.GetR(id).x)"
+                                 y="@(r*x1 + r*k + ButtonConfig.GetR(11-c).y + ButtonConfig.GetR(id).y)">
+
+                                <rect id="@(ButtonConfig.GetIdRect(id))" width="@(x1+ButtonConfig.GetR(id).width)"
+                                      height="@(x1+ButtonConfig.GetR(id).height)" rx="10" stroke="purple" stroke-width="1px"
+                                      fill="white">
+                                </rect>
+
+                                <text id="@(ButtonConfig.GetIdText(id))" y="50" dominant-baseline="middle" text-anchor="middle"
+                                      font-size="1.5em">
+                                    <tspan id="@(ButtonConfig.GetIdTextSpan1(id))" x="50" y="50" dy="-0.7em">@id</tspan>
+                                    <tspan id="@(ButtonConfig.GetIdTextSpan2(id))" x="50" dy="1.5em">7</tspan>
+                                </text>
+                            </svg>
+                        }
+                    }
+
+                    @{
+                        id = "11_0";
+                    }
+                    <svg x="125" y="625">
+                        <rect id="@(ButtonConfig.GetIdRect(id))" x="80" y="130" width="100" height="150" rx="10"
+                              stroke="purple" stroke-width="1px" fill="white" transform="rotate(-35)"></rect>
+
+                        <text id="@(ButtonConfig.GetIdText(id))" dominant-baseline="middle" text-anchor="middle"
+                              font-size="1.5em" transform="rotate(-35)">
+                            <tspan id="@(ButtonConfig.GetIdTextSpan1(id))" x="130" y="200" dy="-0.7em">@id</tspan>
+                            <tspan id="@(ButtonConfig.GetIdTextSpan2(id))" x="130" dy="1.5em">7</tspan>
+                        </text>
+                    </svg>
+
+                    @{
+                        id = "11_1";
+                    }
+                    <svg x="65" y="670">
+                        <rect id="@(ButtonConfig.GetIdRect(id))" x="45" y="130" width="100" height="150" rx="10"
+                              stroke="purple" stroke-width="1px" fill="white" transform="rotate(-35)"></rect>
+
+                        <text id="@(ButtonConfig.GetIdText(id))" dominant-baseline="middle" text-anchor="middle"
+                              font-size="1.5em" transform="rotate(-35)">
+                            <tspan id="@(ButtonConfig.GetIdTextSpan1(id))" x="100" y="200" dy="-0.7em">@id</tspan>
+                            <tspan id="@(ButtonConfig.GetIdTextSpan2(id))" x="100" dy="1.5em">7</tspan>
+                        </text>
+                    </svg>
+
+                </svg>
+            </div>
+        </div>
+        <div class="form-check mb-3">
+            <input type="radio" id="formRadio1" class="form-check-input" name="formRadio">
+            <label class="w-100 form-check-label" for="formRadio1">
+                Emty
+            </label>
+        </div>
+        <div class="form-check mb-3">
+            <input type="radio" id="formRadio2" class="form-check-input" name="formRadio">
+            <label class="w-100 form-check-label" for="formRadio2">
+                Qwerty
+            </label>
+        </div>
+        <div class="form-check mb-3">
+            <input type="radio" id="formRadio2" class="form-check-input" name="formRadio">
+            <label class="w-100 form-check-label" for="formRadio2">
+                Dworak
+            </label>
+        </div>
+    </div>
+    <!-- End Body -->
+    <!-- Footer -->
+    <div class="card-footer pt-0">
+        <button type="button" class="btn btn-primary">Copy</button>
+        <button type="button" class="btn btn-outline-secondary">Cancel</button>
+
+    </div>
+    <!-- End Footer -->
+</div>
+<!-- End Card -->
+

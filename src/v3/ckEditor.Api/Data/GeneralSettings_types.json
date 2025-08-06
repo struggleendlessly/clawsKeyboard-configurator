@@ -1,0 +1,34 @@
+[
+  {
+    "id": 1,
+    "value": "colorInitial",
+    "jsonMap": "RGB_START"
+  },
+  {
+    "id": 2,
+    "value": "colorPressed",
+    "jsonMap": "RGB_PRESSED"
+  },
+  {
+    "id": 3,
+    "value": "WiFi UID",
+    "jsonMap": "WiFi_UID"
+
+  },
+  {
+    "id": 4,
+    "value": "WiFi Password",
+    "jsonMap": "WiFi_Password"
+
+  },
+  {
+    "id": 5,
+    "value": "PIN code",
+    "jsonMap": "PIN"
+  },
+  {
+    "id": 6,
+    "value": "TapDelay",
+    "jsonMap": "TapDelay"
+  }
+]

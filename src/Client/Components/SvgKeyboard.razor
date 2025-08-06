@@ -1,0 +1,664 @@
+﻿@using ckEditor2.Shared.ButtonConfigs;
+@using ckEditor2.Shared.Models.UserSettingsModel
+@inject StateContainer State
+
+<!-- Info -->
+<div class="d-flex justify-content-center content-space-t-2 content-space-b-1">
+
+    <!-- Info: Left -->
+
+    <div class="w-100 p-3 d-@State.DisplayLeftPart" style="min-width: 400px;max-width:1200px;">
+        <svg version="1.1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1300 1030">
+            <linearGradient id="gradientLeft" x1="0%" y1="0%" x2="100%" y2="0%">
+                <stop offset="0%" stop-color="red" />
+                <stop offset="100%" stop-color="green" />
+            </linearGradient>
+
+            <path d="M30,40
+                     l 300 -34
+                     h 190
+                     l 320 40
+                     a150 150, 0, 0 1, 60 40
+                     l 360 420
+                     a100 100, 0, 0 1, 35 70
+                     v 300
+                     a130 130, 0, 0 1, -140 140
+                     h -1002
+                     a135 135, 0, 0 1, -150 -150
+                     v -780
+                     a45 45, 0, 0 1, 45 -48
+                     " stroke-width="5px" fill="none" stroke="url(#gradientLeft)">
+            </path>
+
+            @{
+                x = 50;
+                stroke = "purple";
+
+                var dySpan2 = "1em";
+                var dySpan3 = "1em";
+                var fontSizeSpan2 = "1.3em";
+            }
+
+            @*11 colomns*@
+            @for (int c = 0; c < 11; c++)
+            {
+                @*rows*@
+                for (int r = 0; r < ButtonConfig.GetL(c).lengthColumns + 1; r++)
+                {
+                    id = $"{c}_{r}";
+                    var side = "svgLeft";
+                    var c1 = c;
+                    var r1 = r;
+                    var val = FillButtonValue(side, c1, r1);
+
+                    if (id.Equals("3_0"))
+                    {
+                        <svg @onclick="()=>clickButton(c1, r1, side)" class="" x="@(c*x1 + c*k + ButtonConfig.GetL(c).x + ButtonConfig.GetL(id).x)"
+                             y="@(r*x1 + r*k + ButtonConfig.GetL(c).y + ButtonConfig.GetL(id).y)">
+
+                            <rect id="@(ButtonConfig.GetIdRect(id))" width="@(x1+ButtonConfig.GetL(id).width)"
+                                  height="@(x1+ButtonConfig.GetL(id).height)" rx="10" stroke="@stroke" stroke-width="1px"
+                                  fill="white">
+                            </rect>
+
+                            <text id="@(ButtonConfig.GetIdText(id))" y="@x" dominant-baseline="middle" text-anchor="middle"
+                                  font-size="1.5em">
+                                <tspan id="@(ButtonConfig.GetIdTextSpan1(id))" x="75" y="@x" dy="-1.5em" font-size="0.9em">@DateTime.Now.ToString("MM/dd/yyyy")</tspan>
+                                <tspan id="@(ButtonConfig.GetIdTextSpan2(id))" x="75" dy="0.9em" font-size="0.9em"> @DateTime.Now.ToString("HH:mm:ss")</tspan>
+                                <tspan id="@(ButtonConfig.GetIdTextSpan3(id))" x="70" dy="0.9em" fill="grey" stroke="green" font-size="0.9em">
+                                    @State.UserSettings?.layer.Where(x => x.id == State.CurrentLayer).FirstOrDefault(new Layer() { title = "Example" }).title
+                                </tspan>
+
+                                <tspan id="@(ButtonConfig.GetIdTextSpan2(id))" x="75" dy="1.5em" font-size="0.6em"> eCO2: 887 ppm &nbsp;  1/7</tspan>
+                                <tspan id="@(ButtonConfig.GetIdTextSpan2(id))" x="75" dy="1em" font-size="0.6em"> TVOC: 537 ppm   &nbsp; &nbsp;&nbsp; &nbsp;</tspan>
+                                <tspan id="@(ButtonConfig.GetIdTextSpan2(id))" x="75" dy="1em" font-size="0.6em"> hPa  &nbsp;&nbsp;: 963.16   &nbsp; &nbsp;&nbsp; &nbsp;&nbsp;&nbsp;</tspan>
+                                <tspan id="@(ButtonConfig.GetIdTextSpan2(id))" x="75" dy="1em" font-size="0.6em"> q &nbsp; &nbsp;&nbsp; &nbsp;: 42.7%   &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp;</tspan>
+                                <tspan id="@(ButtonConfig.GetIdTextSpan2(id))" x="75" dy="1em" font-size="0.6em"> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp;v1.1.2</tspan>
+
+                                <tspan id="@(ButtonConfig.GetIdTextSpan2(id))" x="130" y="95" font-size="0.9em" stroke="green"> c </tspan>
+                                <tspan id="@(ButtonConfig.GetIdTextSpan2(id))" x="127" y="110" font-size="0.9em" stroke="green"> n </tspan>
+                            </text>
+                        </svg>
+                    }
+                    else
+                    {
+                        <svg @onclick="()=>clickButton(c1, r1, side)" class="svg_button @(isPressedClass(c1, r1, side))" x="@(c*x1 + c*k + ButtonConfig.GetL(c).x + ButtonConfig.GetL(id).x)"
+                             y="@(r*x1 + r*k + ButtonConfig.GetL(c).y + ButtonConfig.GetL(id).y)">
+
+                            <rect id="@(ButtonConfig.GetIdRect(id))" width="@(x1+ButtonConfig.GetL(id).width)"
+                                  height="@(x1+ButtonConfig.GetL(id).height)" rx="10" stroke="@stroke" stroke-width="1px"
+                                  fill="white">
+                            </rect>
+
+                            <text id="@(ButtonConfig.GetIdText(id))" y="@x" dominant-baseline="middle" text-anchor="middle"
+                                  font-size="1.5em">
+                                <tspan id="@(ButtonConfig.GetIdTextSpan1(id))" x="@x" y="@x" dy="-1.5em">@id</tspan>
+                                <tspan @onclick="()=>clickShowMultiplyPress(val.Page)" id="@(ButtonConfig.GetIdTextSpan3(id))" x="15" fill="#00c9a7">@(val.multiplyPressCount > 0 ? val.multiplyPressCount : "")</tspan>
+                                <tspan id="@(ButtonConfig.GetIdTextSpan3(id))" x="90" fill="#d63384">@(val.comboPressCount > 0 ? val.comboPressCount : "")</tspan>
+                                <tspan id="@(ButtonConfig.GetIdTextSpan2(id))" x="@x" dy=@dySpan2 font-size=@fontSizeSpan2>@(val.LanguageValues.valueOriginal)</tspan>
+                                    <tspan id="@(ButtonConfig.GetIdTextSpan3(id))" x="70" dy=@dySpan3 fill="grey">@(val.LanguageValues.valueModified)</tspan>
+                            </text>
+                        </svg>
+                    }
+                }
+            }
+
+            @{
+                var side2 = "svgLeft";
+                var c2 = 11;
+                var r2 = 0;
+                id = $"{c2}_{r2}";
+                var val2 = FillButtonValue(side2, c2, r2);
+                x = 130;
+            }
+            <svg @onclick="()=>clickButton(c2, r2, side2)" class="svg_button @(isPressedClass(c2, r2, side2))" x="870" y="605">
+                <rect id="@(ButtonConfig.GetIdRect(id))" x=" 80" y="-30" width="100" height="150" rx="10"
+                      stroke="purple" stroke-width="1px" fill="white" transform="rotate(35)"></rect>
+
+                <text id="@(ButtonConfig.GetIdText(id))" dominant-baseline="middle" text-anchor="middle"
+                      font-size="1.5em" transform="rotate(35)">
+                    <tspan id="@(ButtonConfig.GetIdTextSpan1(id))" x="@x" y="50" dy="-0.7em">@id</tspan>
+                    <tspan id="@(ButtonConfig.GetIdTextSpan2(id))" x="@x" dy=@dySpan2 font-size=@fontSizeSpan2>@(val2.Item1.valueOriginal)</tspan>
+                    <tspan id="@(ButtonConfig.GetIdTextSpan3(id))" x="@(x+20)" dy=@dySpan3 fill="grey">@(val2.Item1.valueModified)</tspan>
+                </text>
+            </svg>
+
+            @{
+                var side3 = "svgLeft";
+                var c3 = 11;
+                var r3 = 1;
+                id = $"{c3}_{r3}";
+                var val3 = FillButtonValue(side3, c3, r3);
+                x = 130;
+            }
+            <svg @onclick="()=>clickButton(c3, r3, side3)" class="svg_button @(isPressedClass(c3, r3, side3))" x="960" y="670">
+                <rect id="@(ButtonConfig.GetIdRect(id))" x=" 80" y="-30" width="100" height="150" rx="10"
+                      stroke="purple" stroke-width="1px" fill="white" transform="rotate(35)"></rect>
+
+                <text id="@(ButtonConfig.GetIdText(id))" dominant-baseline="middle" text-anchor="middle"
+                      font-size="1.5em" transform="rotate(35)">
+                    <tspan id="@(ButtonConfig.GetIdTextSpan1(id))" x="@x" y="50" dy="-0.7em">@id</tspan>
+                    <tspan id="@(ButtonConfig.GetIdTextSpan2(id))" x="@x" dy=@dySpan2 font-size=@fontSizeSpan2>@(val3.Item1.valueOriginal)</tspan>
+                    <tspan id="@(ButtonConfig.GetIdTextSpan3(id))" x="@(x+20)" dy=@dySpan3 fill="grey">@(val3.Item1.valueModified)</tspan>
+                </text>
+            </svg>
+
+            <!-- Info: Left knobs -->
+            <svg x="30" y="800" xmlns="http://www.w3.org/2000/svg">
+                @{
+                    stroke = "blue";
+                }
+                <g class="" id="cirle3buttons">
+                    <circle cx="100" cy="100" r="100" fill="white" stroke="@stroke" />
+
+                    <text y="50" dominant-baseline="middle" text-anchor="middle" font-size="1.5em">
+                        <tspan x="40" y="100" dy="-0.7em" stroke="@stroke">Left</tspan>
+                        <tspan x="160" y="120" dy="-0.7em" stroke="@stroke">Right</tspan>
+                        <tspan x="110" y="0" dy="1.5em" stroke="@stroke">Up</tspan>
+                    </text>
+                </g>
+
+                @{
+                    var side4 = "svgLeft";
+                    var c4 = 12;
+                    var r4 = 0;
+                    id = $"{c4}_{r4}";
+                    var val4 = FillButtonValue(side4, c4, r4);
+                    x = 310;
+                    y = 0;
+                    stroke = "blue";
+                }
+                <g @onclick="()=>clickButton(c4, r4, side4)" class="svg_button @(isPressedClass(c4, r4, side4))" id="cirle3buttonsLeft">
+                    <rect x="@(x-50)" y="@y" width="100" height="100" rx="10" stroke="@stroke" stroke-width="1px"
+                          fill="white">
+                    </rect>
+
+                    <text id="@(ButtonConfig.GetIdText(id))" y="@y" dominant-baseline="middle" text-anchor="middle"
+                          font-size="1.5em">
+                        <tspan id="@(ButtonConfig.GetIdTextSpan1(id))" x="@x" y="35" dy="-0.7em" stroke="@stroke">Left</tspan>
+                        <tspan id="@(ButtonConfig.GetIdTextSpan2(id))" x="@x" dy=@dySpan2 font-size=@fontSizeSpan2>@(val4.Item1.valueOriginal)</tspan>
+                        <tspan id="@(ButtonConfig.GetIdTextSpan3(id))" x="@(x+20)" dy=@dySpan3 fill="grey">@(val4.Item1.valueModified)</tspan>
+                    </text>
+                </g>
+
+                @{
+                    var side5 = "svgLeft";
+                    var c5 = 12;
+                    var r5 = 1;
+                    id = $"{c5}_{r5}";
+                    var val5 = FillButtonValue(side5, c5, r5);
+                    x = 420;
+                    y = 0;
+                }
+                <g @onclick="()=>clickButton(c5, r5, side5)" class="svg_button @(isPressedClass(c5, r5, side5))" id="cirle3buttonsUp">
+                    <rect x="@(x-50)" y="@y" width="100" height="100" rx="10" stroke="@stroke" stroke-width="1px"
+                          fill="white">
+                    </rect>
+
+                    <text id="@(ButtonConfig.GetIdText(id))" y="@y" dominant-baseline="middle" text-anchor="middle"
+                          font-size="1.5em">
+                        <tspan id="@(ButtonConfig.GetIdTextSpan1(id))" x="@x" y="35" dy="-0.7em" stroke="@stroke">Up</tspan>
+                        <tspan id="@(ButtonConfig.GetIdTextSpan2(id))" x="@x" dy=@dySpan2 font-size=@fontSizeSpan2>@(val5.Item1.valueOriginal)</tspan>
+                        <tspan id="@(ButtonConfig.GetIdTextSpan3(id))" x="@(x+20)" dy=@dySpan3 fill="grey">@(val5.Item1.valueModified)</tspan>
+                    </text>
+                </g>
+
+                @{
+                    var side6 = "svgLeft";
+                    var c6 = 12;
+                    var r6 = 2;
+                    id = $"{c6}_{r6}";
+                    var val6 = FillButtonValue(side6, c6, r6);
+                    x = 530;
+                    y = 0;
+                }
+                <g @onclick="()=>clickButton(c6, r6, side6)" class="svg_button @(isPressedClass(c6, r6, side6))" id="cirle3buttonsRight">
+                    <rect x="@(x-50)" y="@y" width="100" height="100" rx="10" stroke="@stroke" stroke-width="1px"
+                          fill="white">
+                    </rect>
+
+                    <text id="@(ButtonConfig.GetIdText(id))" y="@y" dominant-baseline="middle" text-anchor="middle"
+                          font-size="1.5em">
+                        <tspan id="@(ButtonConfig.GetIdTextSpan1(id))" x="@x" y="35" dy="-0.7em" stroke="@stroke">Right</tspan>
+                        <tspan id="@(ButtonConfig.GetIdTextSpan2(id))" x="@x" dy=@dySpan2 font-size=@fontSizeSpan2>@(val6.Item1.valueOriginal)</tspan>
+                        <tspan id="@(ButtonConfig.GetIdTextSpan3(id))" x="@(x+20)" dy=@dySpan3 fill="grey">@(val6.Item1.valueModified)</tspan>
+                    </text>
+                </g>
+
+                @{
+                    var side7 = "svgLeft";
+                    var c7 = 12;
+                    var r7 = 3;
+                    id = $"{c7}_{r7}";
+                    var val7 = FillButtonValue(side7, c7, r7);
+                    x = 310;
+                    y = 110;
+                }
+                <g @onclick="()=>clickButton(c7, r7, side7)" class="svg_button @(isPressedClass(c7, r7, side7))" id="cirle3buttonsTurnLeft">
+                    <rect x="@(x-50)" y="@y" width="100" height="100" rx="10" stroke="@stroke" stroke-width="1px"
+                          fill="white">
+                    </rect>
+
+                    <text id="@(ButtonConfig.GetIdText(id))" y="@y" dominant-baseline="middle" text-anchor="middle"
+                          font-size="1.5em">
+                        <tspan id="@(ButtonConfig.GetIdTextSpan1(id))" x="@x" y="155" dy="-0.7em" style="font-size: 40px;" stroke="@stroke"> ← </tspan>
+                        <tspan id="@(ButtonConfig.GetIdTextSpan2(id))" x="@x" dy=@dySpan2 font-size=@fontSizeSpan2>@(val7.Item1.valueOriginal)</tspan>
+                        <tspan id="@(ButtonConfig.GetIdTextSpan3(id))" x="@(x+20)" dy=@dySpan3 fill="grey">@(val7.Item1.valueModified)</tspan>
+                    </text>
+                </g>
+
+                @{
+                    var side8 = "svgLeft";
+                    var c8 = 12;
+                    var r8 = 4;
+                    id = $"{c8}_{r8}";
+                    var val8 = FillButtonValue(side8, c8, r8);
+                    x = 530;
+                    y = 110;
+                }
+                <g @onclick="()=>clickButton(c8, r8, side8)" class="svg_button @(isPressedClass(c8, r8, side8))" id="cirle3buttonsTurnRight">
+                    <rect x="@(x-50)" y="@y" width="100" height="100" rx="10" stroke="@stroke" stroke-width="1px"
+                          fill="white">
+                    </rect>
+
+                    <text id="@(ButtonConfig.GetIdText(id))" y="@y" dominant-baseline="middle" text-anchor="middle"
+                          font-size="1.5em">
+                        <tspan id="@(ButtonConfig.GetIdTextSpan1(id))" x="@x" y="155" dy="-0.7em" style="font-size: 40px;" stroke="@stroke"> → </tspan>
+                        <tspan id="@(ButtonConfig.GetIdTextSpan2(id))" x="@x" dy=@dySpan2 font-size=@fontSizeSpan2>@(val8.Item1.valueOriginal)</tspan>
+                        <tspan id="@(ButtonConfig.GetIdTextSpan3(id))" x="@(x+20)" dy=@dySpan3 fill="grey">@(val8.Item1.valueModified)</tspan>
+                    </text>
+                </g>
+
+                @{
+                    var side9 = "svgLeft";
+                    var c9 = 13;
+                    var r9 = 0;
+                    id = $"{c9}_{r9}";
+                    var val9 = FillButtonValue(side9, c9, r9);
+                    x = 1130;
+                    stroke = "green";
+                }
+                <g @onclick="()=>clickButton(c9, r9, side9)" class="svg_button @(isPressedClass(c9, r9, side9))" id="cirle1button">
+                    <circle cx="@x" cy="100" r="70" fill="white" stroke="@stroke" />
+
+                    <text id="@(ButtonConfig.GetIdText(id))" y="50" dominant-baseline="middle" text-anchor="middle"
+                          font-size="1.5em">
+                        <tspan id="@(ButtonConfig.GetIdTextSpan2(id))" x="@x" dy="1.3em" font-size="1.3em">@(val9.Item1.valueOriginal)</tspan>
+                        <tspan id="@(ButtonConfig.GetIdTextSpan3(id))" x="@(x+20)" dy="0.7em" fill="grey">@(val9.Item1.valueModified)</tspan>
+                    </text>
+                </g>
+
+                @{
+                    var side10 = "svgLeft";
+                    var c10 = 13;
+                    var r10 = 1;
+                    id = $"{c10}_{r10}";
+                    var val10 = FillButtonValue(side10, c10, r10);
+                    x = 850;
+                    y = 110;
+                }
+                <g @onclick="()=>clickButton(c10, r10, side10)" class="svg_button @(isPressedClass(c10, r10, side10))" id="cirle1buttonTurnLeft">
+                    <rect x="@(x-50)" y="@y" width="100" height="100" rx="10" stroke="@stroke" stroke-width="1px"
+                          fill="white">
+                    </rect>
+
+                    <text id="@(ButtonConfig.GetIdText(id))" y="@y" dominant-baseline="middle" text-anchor="middle"
+                          font-size="1.5em">
+                        <tspan id="@(ButtonConfig.GetIdTextSpan1(id))" x="@x" y="155" dy="-0.7em" style="font-size: 40px;" stroke="@stroke"> ← </tspan>
+                        <tspan id="@(ButtonConfig.GetIdTextSpan2(id))" x="@x" dy=@dySpan2 font-size="1.3em">@(val10.Item1.valueOriginal)</tspan>
+                        <tspan id="@(ButtonConfig.GetIdTextSpan3(id))" x="@(x+20)" dy=@dySpan3 fill="grey">@(val10.Item1.valueModified)</tspan>
+                    </text>
+                </g>
+
+                @{
+                    var side11 = "svgLeft";
+                    var c11 = 13;
+                    var r11 = 2;
+                    id = $"{c11}_{r11}";
+                    var val11 = FillButtonValue(side11, c11, r11);
+                    x = 960;
+                    y = 110;
+                }
+                <g @onclick="()=>clickButton(c11, r11, side11)" class="svg_button @(isPressedClass(c11, r11, side11))" id="cirle1buttonTurnRight">
+                    <rect x="@(x-50)" y="@y" width="100" height="100" rx="10" stroke="@stroke" stroke-width="1px"
+                          fill="white">
+                    </rect>
+
+                    <text id="@(ButtonConfig.GetIdText(id))" y="@y" dominant-baseline="middle" text-anchor="middle"
+                          font-size="1.5em">
+                        <tspan id="@(ButtonConfig.GetIdTextSpan1(id))" x="@x" y="155" dy="-0.7em" style="font-size: 40px;" stroke="@stroke"> → </tspan>
+                        <tspan id="@(ButtonConfig.GetIdTextSpan2(id))" x="@x" dy=@dySpan2 font-size="1.3em">@(val11.Item1.valueOriginal)</tspan>
+                        <tspan id="@(ButtonConfig.GetIdTextSpan3(id))" x="@(x+20)" dy=@dySpan3 fill="grey">@(val11.Item1.valueModified)</tspan>
+                    </text>
+                </g>
+            </svg>
+        </svg>
+    </div>
+
+    <!-- Info: Right -->
+    <div class="w-100 p-3 d-@State.DisplayRightPart" style="min-width: 400px;max-width:1200px;">
+        <svg version="1.1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1300 1030">
+            <linearGradient id="gradientRight" x1="0%" y1="0%" x2="100%" y2="0%">
+                <stop offset="0%" stop-color="green" />
+                <stop offset="100%" stop-color="red" />
+            </linearGradient>
+
+            <path d="M1270,40
+                     l -300 -34
+                     h -190
+                     l -320 40
+                     a150 150, 0, 0 0, -60 40
+                     l -360 420
+                     a100 100, 0, 0 0, -35 70
+                     v 300
+                     a130 130, 0, 0 0, 140 140
+                     h 1002
+                     a135 135, 0, 0 0, 150 -150
+                     v -780
+                     a45 45, 0, 0 0,-45 -48
+                     " stroke-width="5px" fill="none" stroke="url(#gradientRight)">
+            </path>
+
+            @{
+                x = 50;
+                stroke = "purple";
+
+            }
+            @*11 colomns*@
+            @for (int c = 11; c > 0; c--)
+            {
+                @*rows*@
+                for (int r = 0; r < ButtonConfig.GetR(11 - c).lengthColumns + 1; r++)
+                {
+
+                    id = $"{11 - c}_{r}";
+                    var c1 = 11 - c;
+                    var r1 = r;
+                    var side = "svgRight";
+                    var val = FillButtonValue(side, c1, r1);
+
+                    if (id.Equals("3_0"))
+                    {
+                        <svg @onclick="()=>clickButton(c1, r1, side)" class="" x="@(c*x1 + c*k - ButtonConfig.GetR(11-c).x + ButtonConfig.GetR(id).x)"
+                             y="@(r*x1 + r*k + ButtonConfig.GetR(11-c).y + ButtonConfig.GetR(id).y)">
+
+                            <rect id="@(ButtonConfig.GetIdRect(id))" width="@(x1+ButtonConfig.GetR(id).width)"
+                                  height="@(x1+ButtonConfig.GetR(id).height)" rx="10" stroke="@stroke" stroke-width="1px"
+                                  fill="white">
+                            </rect>
+
+                            <text id="@(ButtonConfig.GetIdText(id))" y="@x" dominant-baseline="middle" text-anchor="middle"
+                                  font-size="1.5em">
+                                <tspan id="@(ButtonConfig.GetIdTextSpan1(id))" x="75" y="@x" dy="-1.5em" font-size="0.9em">@DateTime.Now.ToString("MM/dd/yyyy")</tspan>
+                                <tspan id="@(ButtonConfig.GetIdTextSpan2(id))" x="75" dy="0.9em" font-size="0.9em"> @DateTime.Now.ToString("HH:mm:ss")</tspan>
+                                <tspan id="@(ButtonConfig.GetIdTextSpan3(id))" x="70" dy="0.9em" fill="grey" stroke="green" font-size="0.9em">
+                                    @State.UserSettings?.layer.Where(x => x.id == State.CurrentLayer).FirstOrDefault(new Layer() { title = "Example" }).title
+                                </tspan>
+
+                                <tspan id="@(ButtonConfig.GetIdTextSpan2(id))" x="75" dy="1.5em" font-size="0.6em"> eCO2: 887 ppm &nbsp;  1/7</tspan>
+                                <tspan id="@(ButtonConfig.GetIdTextSpan2(id))" x="75" dy="1em" font-size="0.6em"> TVOC: 537 ppm   &nbsp; &nbsp;&nbsp; &nbsp;</tspan>
+                                <tspan id="@(ButtonConfig.GetIdTextSpan2(id))" x="75" dy="1em" font-size="0.6em"> hPa  &nbsp;&nbsp;: 963.16   &nbsp; &nbsp;&nbsp; &nbsp;&nbsp;&nbsp;</tspan>
+                                <tspan id="@(ButtonConfig.GetIdTextSpan2(id))" x="75" dy="1em" font-size="0.6em"> q &nbsp; &nbsp;&nbsp; &nbsp;: 42.7%   &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp;</tspan>
+                                <tspan id="@(ButtonConfig.GetIdTextSpan2(id))" x="75" dy="1em" font-size="0.6em"> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp;v1.1.2</tspan>
+
+                                <tspan id="@(ButtonConfig.GetIdTextSpan2(id))" x="130" y="95" font-size="0.9em" stroke="green"> c </tspan>
+                                <tspan id="@(ButtonConfig.GetIdTextSpan2(id))" x="127" y="110" font-size="0.9em" stroke="green"> n </tspan>
+                            </text>
+                        </svg>
+                    }
+                    else
+                    {
+                        <svg @onclick="()=>clickButton(c1, r1, side)" class="svg_button @(isPressedClass(c1, r1, side))" x="@(c*x1 + c*k - ButtonConfig.GetR(11-c).x + ButtonConfig.GetR(id).x)"
+                             y="@(r*x1 + r*k + ButtonConfig.GetR(11-c).y + ButtonConfig.GetR(id).y)">
+
+                            <rect id="@(ButtonConfig.GetIdRect(id))" width="@(x1+ButtonConfig.GetR(id).width)"
+                                  height="@(x1+ButtonConfig.GetR(id).height)" rx="10" stroke="@stroke" stroke-width="1px"
+                                  fill="white">
+                            </rect>
+
+                            <text id="@(ButtonConfig.GetIdText(id))" y="@x" dominant-baseline="middle" text-anchor="middle"
+                                  font-size="1.5em">
+                                <tspan id="@(ButtonConfig.GetIdTextSpan1(id))" x="@x" y="@x" dy="-1.5em">@id</tspan>
+                                <tspan id="@(ButtonConfig.GetIdTextSpan2(id))" x="@x" dy=@dySpan2 font-size=@fontSizeSpan2>@(val.Item1.valueOriginal)</tspan>
+                                <tspan id="@(ButtonConfig.GetIdTextSpan3(id))" x="@(x+20)" dy=@dySpan3 fill="grey">@(val.Item1.valueModified)</tspan>
+                            </text>
+                        </svg>
+                    }
+                }
+            }
+
+            @{
+                var side20 = "svgRight";
+                var c20 = 11;
+                var r20 = 0;
+                id = $"{c20}_{r20}";
+                var val20 = FillButtonValue(side20, c20, r20);
+                x = 130;
+            }
+            <svg @onclick="()=>clickButton(c20, r20, side20)" class="svg_button @(isPressedClass(c20, r20, side20))" x="125" y="625">
+                <rect id="@(ButtonConfig.GetIdRect(id))" x="80" y="130" width="100" height="150" rx="10"
+                      stroke="purple" stroke-width="1px" fill="white" transform="rotate(-35)"></rect>
+
+                <text id="@(ButtonConfig.GetIdText(id))" dominant-baseline="middle" text-anchor="middle"
+                      font-size="1.5em" transform="rotate(-35)">
+                    <tspan id="@(ButtonConfig.GetIdTextSpan1(id))" x="@x" y="200" dy="-0.7em">@id</tspan>
+                    <tspan id="@(ButtonConfig.GetIdTextSpan2(id))" x="@x" dy=@dySpan2 font-size=@fontSizeSpan2>@(val20.Item1.valueOriginal)</tspan>
+                    <tspan id="@(ButtonConfig.GetIdTextSpan3(id))" x="@(x+20)" dy=@dySpan3 fill="grey">@(val20.Item1.valueModified)</tspan>
+                </text>
+            </svg>
+
+            @{
+                var side21 = "svgRight";
+                var c21 = 11;
+                var r21 = 1;
+                id = $"{c21}_{r21}";
+                var val21 = FillButtonValue(side21, c21, r21);
+                x = 100;
+            }
+            <svg @onclick="()=>clickButton(c21, r21, side21)" class="svg_button @(isPressedClass(c21, r21, side21))" x="65" y="670">
+                <rect id="@(ButtonConfig.GetIdRect(id))" x="45" y="130" width="100" height="150" rx="10"
+                      stroke="purple" stroke-width="1px" fill="white" transform="rotate(-35)"></rect>
+
+                <text id="@(ButtonConfig.GetIdText(id))" dominant-baseline="middle" text-anchor="middle"
+                      font-size="1.5em" transform="rotate(-35)">
+                    <tspan id="@(ButtonConfig.GetIdTextSpan1(id))" x="@x" y="200" dy="-0.7em">@id</tspan>
+                    <tspan id="@(ButtonConfig.GetIdTextSpan2(id))" x="@x" dy=@dySpan2 font-size=@fontSizeSpan2>@(val21.Item1.valueOriginal)</tspan>
+                    <tspan id="@(ButtonConfig.GetIdTextSpan3(id))" x="@(x+20)" dy=@dySpan3 fill="grey">@(val21.Item1.valueModified)</tspan>
+                </text>
+            </svg>
+
+            <!-- Info: Right knobs -->
+            <svg x="0" y="800" xmlns="http://www.w3.org/2000/svg">
+                @{
+                    stroke = "blue";
+                }
+                <g class="" id="cirle3buttons">
+                    <circle cx="1170" cy="100" r="100" fill="white" stroke="@stroke" />
+
+                    <text y="50" dominant-baseline="middle" text-anchor="middle" font-size="1.5em">
+                        <tspan x="1110" y="120" dy="-0.7em" stroke="@stroke">Left</tspan>
+                        <tspan x="1230" y="100" dy="-0.7em" stroke="@stroke">Right</tspan>
+                        <tspan x="1150" y="0" dy="1.5em" stroke="@stroke">Up</tspan>
+                    </text>
+                </g>
+
+                @{
+                    var side22 = "svgRight";
+                    var c22 = 12;
+                    var r22 = 0;
+                    id = $"{c22}_{r22}";
+                    var val22 = FillButtonValue(side22, c22, r22);
+                    x = 740;
+                    y = 0;
+                }
+                <g @onclick="()=>clickButton(c22, r22, side22)" class="svg_button @(isPressedClass(c22, r22, side22))" id="cirle3buttonsLeft">
+                    <rect x="@(x-50)" y="@y" width="100" height="100" rx="10" stroke="@stroke" stroke-width="1px"
+                          fill="white">
+                    </rect>
+
+                    <text id="@(ButtonConfig.GetIdText(id))" y="@y" dominant-baseline="middle" text-anchor="middle"
+                          font-size="1.5em">
+                        <tspan id="@(ButtonConfig.GetIdTextSpan1(id))" x="@x" y="35" dy="-0.7em" stroke="@stroke">Left</tspan>
+                        <tspan id="@(ButtonConfig.GetIdTextSpan2(id))" x="@x" dy=@dySpan2 font-size=@fontSizeSpan2>@(val22.Item1.valueOriginal)</tspan>
+                        <tspan id="@(ButtonConfig.GetIdTextSpan3(id))" x="@(x+20)" dy=@dySpan3 fill="grey">@(val22.Item1.valueModified)</tspan>
+                    </text>
+                </g>
+
+                @{
+                    var side23 = "svgRight";
+                    var c23 = 12;
+                    var r23 = 1;
+                    id = $"{c23}_{r23}";
+                    var val23 = FillButtonValue(side23, c23, r23);
+                    x = 850;
+                    y = 0;
+                }
+                <g @onclick="()=>clickButton(c23, r23, side23)" class="svg_button @(isPressedClass(c23, r23, side23))" id="cirle3buttonsUp">
+                    <rect x="@(x-50)" y="@y" width="100" height="100" rx="10" stroke="@stroke" stroke-width="1px"
+                          fill="white">
+                    </rect>
+
+                    <text id="@(ButtonConfig.GetIdText(id))" y="@y" dominant-baseline="middle" text-anchor="middle"
+                          font-size="1.5em">
+                        <tspan id="@(ButtonConfig.GetIdTextSpan1(id))" x="@x" y="35" dy="-0.7em" stroke="@stroke">Up</tspan>
+                        <tspan id="@(ButtonConfig.GetIdTextSpan2(id))" x="@x" dy=@dySpan2 font-size=@fontSizeSpan2>@(val23.Item1.valueOriginal)</tspan>
+                        <tspan id="@(ButtonConfig.GetIdTextSpan3(id))" x="@(x+20)" dy=@dySpan3 fill="grey">@(val23.Item1.valueModified)</tspan>
+                    </text>
+                </g>
+
+                @{
+                    var side24 = "svgRight";
+                    var c24 = 12;
+                    var r24 = 2;
+                    id = $"{c24}_{r24}";
+                    var val24 = FillButtonValue(side24, c24, r24);
+                    x = 960;
+                    y = 0;
+                }
+                <g @onclick="()=>clickButton(c24, r24, side24)" class="svg_button @(isPressedClass(c24, r24, side24))" id="cirle3buttonsRight">
+                    <rect x="@(x-50)" y="@y" width="100" height="100" rx="10" stroke="@stroke" stroke-width="1px"
+                          fill="white">
+                    </rect>
+
+                    <text id="@(ButtonConfig.GetIdText(id))" y="@y" dominant-baseline="middle" text-anchor="middle"
+                          font-size="1.5em">
+                        <tspan id="@(ButtonConfig.GetIdTextSpan1(id))" x="@x" y="35" dy="-0.7em" stroke="@stroke">Right</tspan>
+                        <tspan id="@(ButtonConfig.GetIdTextSpan2(id))" x="@x" dy=@dySpan2 font-size=@fontSizeSpan2>@(val24.Item1.valueOriginal)</tspan>
+                        <tspan id="@(ButtonConfig.GetIdTextSpan3(id))" x="@(x+20)" dy=@dySpan3 fill="grey">@(val24.Item1.valueModified)</tspan>
+                    </text>
+                </g>
+
+                @{
+                    var side25 = "svgRight";
+                    var c25 = 12;
+                    var r25 = 3;
+                    id = $"{c25}_{r25}";
+                    var val25 = FillButtonValue(side25, c25, r25);
+                    x = 740;
+                    y = 110;
+                }
+                <g @onclick="()=>clickButton(c25, r25, side25)" class="svg_button @(isPressedClass(c25, r25, side25))" id="cirle3buttonsTurnLeft">
+                    <rect x="@(x-50)" y="@y" width="100" height="100" rx="10" stroke="@stroke" stroke-width="1px"
+                          fill="white">
+                    </rect>
+
+                    <text id="@(ButtonConfig.GetIdText(id))" y="@y" dominant-baseline="middle" text-anchor="middle"
+                          font-size="1.5em">
+                        <tspan id="@(ButtonConfig.GetIdTextSpan1(id))" x="@x" y="155" dy="-0.7em" style="font-size: 40px;" stroke="@stroke"> ← </tspan>
+                        <tspan id="@(ButtonConfig.GetIdTextSpan2(id))" x="@x" dy=@dySpan2 font-size=@fontSizeSpan2>@(val25.Item1.valueOriginal)</tspan>
+                        <tspan id="@(ButtonConfig.GetIdTextSpan3(id))" x="@(x+20)" dy=@dySpan3 fill="grey">@(val25.Item1.valueModified)</tspan>
+                    </text>
+                </g>
+
+                @{
+                    var side26 = "svgRight";
+                    var c26 = 12;
+                    var r26 = 4;
+                    id = $"{c26}_{r26}";
+                    var val26 = FillButtonValue(side26, c26, r26);
+                    x = 960;
+                    y = 110;
+                }
+                <g @onclick="()=>clickButton(c26, r26, side26)" class="svg_button @(isPressedClass(c26, r26, side26))" id="cirle3buttonsTurnRight">
+                    <rect x="@(x-50)" y="@y" width="100" height="100" rx="10" stroke="@stroke" stroke-width="1px"
+                          fill="white">
+                    </rect>
+
+                    <text id="@(ButtonConfig.GetIdText(id))" y="@y" dominant-baseline="middle" text-anchor="middle"
+                          font-size="1.5em">
+                        <tspan id="@(ButtonConfig.GetIdTextSpan1(id))" x="@x" y="155" dy="-0.7em" style="font-size: 40px;" stroke="@stroke"> → </tspan>
+                        <tspan id="@(ButtonConfig.GetIdTextSpan2(id))" x="@x" dy="1.3em" font-size=@fontSizeSpan2>@(val26.Item1.valueOriginal)</tspan>
+                        <tspan id="@(ButtonConfig.GetIdTextSpan3(id))" x="@(x+20)" dy="0.7em" fill="grey">@(val26.Item1.valueModified)</tspan>
+                    </text>
+                </g>
+
+                @{
+                    var side27 = "svgRight";
+                    var c27 = 13;
+                    var r27 = 0;
+                    id = $"{c27}_{r27}";
+                    var val27 = FillButtonValue(side27, c27, r27);
+                    x = 140;
+                    stroke = "green";
+                }
+                <g @onclick="()=>clickButton(c27, r27, side27)" class="svg_button @(isPressedClass(c27, r27, side27))" id="cirle1button">
+                    <circle cx="@x" cy="100" r="70" fill="white" stroke="@stroke" />
+
+                    <text id="@(ButtonConfig.GetIdText(id))" y="50" dominant-baseline="middle" text-anchor="middle"
+                          font-size="1.5em">
+                        <tspan id="@(ButtonConfig.GetIdTextSpan2(id))" x="@x" dy="1.3em" font-size="1.3em">@(val27.Item1.valueOriginal)</tspan>
+                        <tspan id="@(ButtonConfig.GetIdTextSpan3(id))" x="@(x+20)" dy="0.7em" fill="grey">@(val27.Item1.valueModified)</tspan>
+                    </text>
+                </g>
+
+                @{
+                    var side28 = "svgRight";
+                    var c28 = 13;
+                    var r28 = 1;
+                    id = $"{c28}_{r28}";
+                    var val28 = FillButtonValue(side28, c28, r28);
+                    x = 310;
+                    y = 110;
+                }
+                <g @onclick="()=>clickButton(c28, r28, side28)" class="svg_button @(isPressedClass(c28, r28, side28))" id="cirle1buttonTurnLeft">
+                    <rect x="@(x-50)" y="@y" width="100" height="100" rx="10" stroke="@stroke" stroke-width="1px"
+                          fill="white">
+                    </rect>
+
+                    <text id="@(ButtonConfig.GetIdText(id))" y="@y" dominant-baseline="middle" text-anchor="middle"
+                          font-size="1.5em">
+                        <tspan id="@(ButtonConfig.GetIdTextSpan1(id))" x="@x" y="155" dy="-0.7em" style="font-size: 40px;" stroke="@stroke"> ← </tspan>
+                        <tspan id="@(ButtonConfig.GetIdTextSpan2(id))" x="@x" dy=@dySpan2 font-size="1.3em">@(val28.Item1.valueOriginal)</tspan>
+                        <tspan id="@(ButtonConfig.GetIdTextSpan3(id))" x="@(x+20)" dy=@dySpan3 fill="grey">@(val28.Item1.valueModified)</tspan>
+                    </text>
+                </g>
+
+                @{
+                    var side29 = "svgRight";
+                    var c29 = 13;
+                    var r29 = 2;
+                    id = $"{c29}_{r29}";
+                    var val29 = FillButtonValue(side29, c29, r29);
+                    x = 420;
+                    y = 110;
+                }
+                <g @onclick="()=>clickButton(c29, r29, side29)" class="svg_button @(isPressedClass(c29, r29, side29))" id="cirle1buttonTurnRight">
+                    <rect x="@(x-50)" y="@y" width="100" height="100" rx="10" stroke="@stroke" stroke-width="1px"
+                          fill="white">
+                    </rect>
+
+                    <text id="@(ButtonConfig.GetIdText(id))" y="@y" dominant-baseline="middle" text-anchor="middle"
+                          font-size="1.5em">
+                        <tspan id="@(ButtonConfig.GetIdTextSpan1(id))" x="@x" y="155" dy="-0.7em" style="font-size: 40px;" stroke="@stroke"> → </tspan>
+                        <tspan id="@(ButtonConfig.GetIdTextSpan2(id))" x="@x" dy=@dySpan2 font-size="1.3em">@(val29.Item1.valueOriginal)</tspan>
+                        <tspan id="@(ButtonConfig.GetIdTextSpan3(id))" x="@(x+20)" dy=@dySpan3 fill="grey">@(val29.Item1.valueModified)</tspan>
+                    </text>
+                </g>
+
+            </svg>
+
+        </svg>
+    </div>
+</div>
+
+

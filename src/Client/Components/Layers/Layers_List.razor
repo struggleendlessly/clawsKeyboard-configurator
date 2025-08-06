@@ -1,0 +1,120 @@
+﻿@inject StateContainer State
+@inherits AuthenticatedAbstract;
+<!-- Card -->
+<div class="card d-@State.DisplayLayersList">
+    <div class="card-header border-bottom">
+        <h4 class="card-header-title">Layers</h4>
+    </div>
+
+    <!-- Body -->
+    <div class="card-body">
+        <div class="row mb-3">
+            <div class="col-sm">
+                @if (isUserAuthenticated)
+                {
+                    <!-- List Checked -->
+                    <ul class="nav nav-sm nav-tabs nav-vertical">
+                        @if (State.UserSettings.layer.Count() > 0)
+                        {
+                            foreach (var item in State.UserSettings.layer)
+                            {
+                                var isActive = "";
+
+                                if (item.id == State.CurrentLayer)
+                                {
+                                    isActive = "active";
+                                }
+
+                                <li class="nav-item">
+                                    <a class="nav-link @isActive" href="#!" @onclick="()=>clickSetCurrentLayer(item.id)" @onclick:preventDefault="true">
+                                        @item.title
+                                    </a>
+                                </li>
+                            }
+                        }
+                        else
+                        {
+                            <li class="nav-item">
+                                You don't have any layers. Please add new layer
+                            </li>
+                        }
+
+                    </ul>
+                    <!-- End List Checked -->
+                }
+                else
+                {
+
+                    <div class="alert alert-warning mt-3" role="alert">
+                        You must be logged in to manage layers.
+                    </div>
+
+                }
+
+            </div>
+
+            <div class="col-sm">
+                <!-- List Checked -->
+                <ul class="nav nav-sm nav-tabs nav-vertical">
+                    @if (State.LanguagesModel.languages.Count() > 0)
+                    {
+                        foreach (var item in State.LanguagesModel.languages)
+                        {
+                            var isActive = "";
+
+                            if (item.id == State.CurrentLanguage)
+                            {
+                                isActive = "active";
+                            }
+
+                            var flagUrl = $"https://flagcdn.com/{item.iso_639_1.ToLower()}.svg";
+
+                            <li class="nav-item">
+                                <a class="nav-link @isActive" href="#!" @onclick="()=>clickSetCurrentLang(item.id)" @onclick:preventDefault="true">
+                                    <img src=@flagUrl class="flagImg nav-icon me-1" /> @item.native_name
+                                </a>
+                            </li>
+                        }
+                    }
+                </ul>
+                <!-- End List Checked -->
+            </div>
+
+        </div>
+        <!-- Dropdown -->
+        @{
+            var isVisible = StaticValues.displayNone;
+
+            if (State.DisplayLayersList.Equals(StaticValues.displayInline) &&
+            State.DisplaySetKeys.Equals(StaticValues.displayNone) &&
+            State.DisplayComboPressKeys.Equals(StaticValues.displayNone) &&
+            State.DisplayMultiplyPressKeys.Equals(StaticValues.displayNone) &&
+            isUserAuthenticated)
+            {
+                isVisible = StaticValues.displayInline;
+            }
+
+            var disabled = StaticValues.displayDisabled;
+
+            if (State.UserSettings.layer.Count > 0)
+            {
+                disabled = "";
+            }
+        }
+
+        <div class="dropdown mt-1 d-@isVisible">
+            <button class="btn btn-primary dropdown-toggle" type="button" id="dropdownMenuButton" data-bs-toggle="dropdown" aria-expanded="false">
+                Add new layer
+            </button>
+            <div class="dropdown-menu" aria-labelledby="dropdownMenuButton">
+                <a class="dropdown-item" href="#!" @onclick="clickNewLayerEmpty">Empty</a>
+                <a class="dropdown-item @disabled" href="#!" @onclick="clickLayerCopyFrom">Copy from</a>
+                <a class="dropdown-item" href="#!">Chose predefined</a>
+            </div>
+        </div>
+        <!-- End Dropdown -->
+        <!-- End Row -->
+    </div>
+    <!-- End Body -->
+</div>
+<!-- End Card -->

@@ -1,0 +1,181 @@
+﻿@inject StateContainer State
+@inherits AuthenticatedAbstract;
+
+<!-- Card -->
+<div class="card d-@State.DisplayMultiplyPressKeysSettings">
+    <div class="card-header border-bottom">
+        <h4 class="card-header-title">Multiply press settings</h4>
+    </div>
+
+    <!-- Body -->
+    <div class="card-body">
+        @if (isUserAuthenticated)
+        {
+            <EditForm Model="@tempModel">
+                <div class="row">
+                    <div class="col-sm">
+
+                        <div class="mb-3">
+                            <label class="form-label">Title</label>
+                            <InputText @bind-Value="tempModel.title" type="text" class="form-control" placeholder="Title"></InputText>
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label">You chose this button as trigger</label>
+                            <br />
+                            <svg class="svg_button " style="width:100px; height:100px;" x="470" y="60" b-vyos1fuzv8="">
+                                <rect id="svgLeft_rect_6_0" width="100" height="100" rx="10" stroke="purple" stroke-width="1px" fill="white" b-vyos1fuzv8=""></rect><!--!-->
+
+                                <text id="svgLeft_text_6_0" y="50" dominant-baseline="middle" text-anchor="middle" font-size="1.5em" b-vyos1fuzv8="">
+                                    <tspan id="svgLeft_textSpan1_6_0" x="50" y="50" dy="-2em" font-size=".8em" b-vyos1fuzv8="">@($"{State.CurrentButton.c}_{State.CurrentButton.r}")</tspan><!--!-->
+                                    <tspan id="svgLeft_textSpan2_6_0" x="50" dy="1em" font-size="1.em" b-vyos1fuzv8="">@State.CurrentButton.languageValues.valueOriginal</tspan><!--!-->
+                                    <tspan id="svgLeft_textSpan3_6_0" x="70" dy="1em" fill="grey" font-size="1.em" b-vyos1fuzv8="">@State.CurrentButton.languageValues.valueModified</tspan>
+                                    <tspan id="svgLeft_textSpan3_6_0" x="50" dy="1.5em" fill="" font-size=".8em" b-vyos1fuzv8="">@State.CurrentButton.side?.Replace("svg", "")</tspan>
+                                </text>
+                            </svg>
+                        </div>
+
+                        <div class="mb-3 d-grid">
+                            <div class="mb-3">
+                                <label class="form-label">You chose this key as value for trigger</label>
+                                <br />
+                                <svg class="svg_button " style="width:100px; height:100px;" x="470" y="60" b-vyos1fuzv8="">
+                                    <rect id="svgLeft_rect_6_0" width="100" height="100" rx="10" stroke="purple" stroke-width="1px" fill="white" b-vyos1fuzv8=""></rect><!--!-->
+
+                                    <text id="svgLeft_text_6_0" y="40" dominant-baseline="middle" text-anchor="middle" font-size="1.5em" b-vyos1fuzv8="">
+                                        <tspan id="svgLeft_textSpan2_6_0" x="50" dy="0em" font-size="1.em" b-vyos1fuzv8="">@tempButtonResult.valueOriginal</tspan><!--!-->
+                                        <tspan id="svgLeft_textSpan3_6_0" x="70" dy="1em" fill="grey" font-size="1.em" b-vyos1fuzv8="">@tempButtonResult.valueModified</tspan>
+                                    </text>
+                                </svg>
+                            </div>
+
+                            @if (State.IsSetValueKeyForCombo)
+                            {
+                                <button class="btn btn-secondary" @onclick="()=>clickCancelTriggerValue()">
+                                    Turn of trigger value mode
+                                </button>
+                            }
+                            else
+                            {
+                                <button class="btn btn-primary" @onclick="()=>clickSetValueKeyForCombo()">
+                                    Turn on trigger value mode
+                                </button>
+                            }
+                        </div>
+
+                        <div class="mb-3">
+                            @{
+                                <div class="row">
+
+                                    <div class="col-3 col-3">
+                                        <button class="btn btn-primary" @onclick="()=>clickSave()">
+                                            Save
+                                        </button>
+                                    </div>
+
+                                    <div class="col-3">
+                                        <button class="btn btn-secondary" @onclick="()=>clickCancel()">
+                                            Cancel
+                                        </button>
+                                    </div>
+
+                                    @if (isEdit)
+                                    {
+
+                                        <div class="col-3 offset-3">
+                                            <button class="btn btn-danger" @onclick="()=>clickDelete()">
+                                                Delete
+                                            </button>
+                                        </div>
+                                    }
+
+                                </div>
+                            }
+                        </div>
+
+                    </div>
+
+                    <div class="col-sm">
+                        <!-- Form Check -->
+                        <div class="form-check form-check-inline mb-3">
+                            <InputRadioGroup @bind-Value="tempModel.IsUsePosition">
+                                <label class="form-label">Choose if trigger will be applied to position or value</label>
+                                <label class="form-check-label">
+                                    <InputRadio Value="true" />
+                                    Position
+                                </label>
+                                <br />
+                                <label class="form-check-label">
+                                    <InputRadio Value="false" />
+                                    Value
+                                </label>
+                            </InputRadioGroup>
+                        </div>
+
+                        <div class="form-check form-check-inline mb-3">
+                            <InputRadioGroup @bind-Value="tempModel.ShowInstant">
+                                <label class="form-label">Choose if trigger will apply the initial value on the first click</label>
+                                <label class="form-check-label">
+                                    <InputRadio Value="0" />
+                                    Yes
+                                </label>
+                                <br />
+                                <label class="form-check-label">
+                                    <InputRadio Value="1" />
+                                    No
+                                </label>
+                            </InputRadioGroup>
+                        </div>
+
+                        <!-- Pagination -->
+                        <label class="form-label">Choose how many clicks to press to trigger</label>
+                        <nav aria-label="..." class="mb-3">
+                            <ul class="pagination">
+
+                                @foreach (var item in Enumerable.Range(1, 6).ToList())
+                                {
+                                    var isActive = "";
+                                    if (item == tempModel.NumberOfClicks)
+                                    {
+                                        isActive = "active";
+                                    }
+
+                                    <li class="page-item @isActive">
+                                        <button class="page-link" href="#" @onclick="()=>clickSetNumberOfClicks(item)">
+                                            @item
+                                        </button>
+                                    </li>
+                                }
+                            </ul>
+                        </nav>
+                        <!-- End Pagination -->
+
+                        <div class="mb-3">
+                            <label class="form-label">Choose the max delay between clicks in milliseconds</label>
+                            <InputNumber @bind-Value="tempModel.TimeoutBetweenClicks" type="number" min="50" max="1000" class="form-control"></InputNumber>
+                        </div>
+                    </div>
+                </div>
+            </EditForm>
+        }
+        else
+        {
+            <div class="row">
+                <div class="col-sm mt-1">
+
+                    <div class="alert alert-warning mt-3" role="alert">
+                        You must be logged in to manage layers.
+                    </div>
+
+                </div>
+            </div>
+        }
+
+
+
+
+        <!-- End Row -->
+    </div>
+    <!-- End Body -->
+</div>
+<!-- End Card -->

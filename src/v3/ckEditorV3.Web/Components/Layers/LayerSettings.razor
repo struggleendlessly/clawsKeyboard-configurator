@@ -1,0 +1,104 @@
+﻿@inject StateContainer State
+
+@{
+    var isVisible = StaticValues.displayNone;
+
+    if (State.DisplayLayersList.Equals(StaticValues.displayInline) &&
+    State.DisplayLayersSettings.Equals(StaticValues.displayInline) &&
+    State.DisplayMultiplyPressKeys.Equals(StaticValues.displayNone) &&
+    State.DisplayComboPressKeys.Equals(StaticValues.displayNone) &&
+    State.DisplaySetKeys.Equals(StaticValues.displayNone)
+    )
+    {
+        isVisible = StaticValues.displayInline;
+    }
+}
+<!-- Card -->
+<div class="card d-@isVisible">
+    <div class="card-header border-bottom">
+        <h4 class="card-header-title">Layer settings </h4>
+    </div>
+
+    <!-- Body -->
+    <div class="card-body">
+        <div class="col-sm mb-3">
+            <label for="basic-url" class="form-label">Title</label>
+            <EditForm Model="@TempLayer">
+                <div class="input-card input-card-sm">
+                    <div class="input-card-form">
+                        <InputText @bind-Value="TempLayer.title" id="currentLayerTitle" type="text" class="form-control" placeholder="Type here new layer name" />
+                    </div>
+                    <button @onclick="clickUpdateLayerName" type="button" class="btn btn-primary btn">Update the name</button>
+                </div>
+            </EditForm>
+        </div>
+        <div class="col-sm mb-3">
+            <label for="basic-url" class="form-label">Chose the layer to switch with</label>
+            <div class="input-card input-card-sm">
+                <div class="input-card-form">
+                    <select id="inputGroupMergeGenderSelect" class="form-select">
+                        <option>Layer 1</option>
+                        <option>Layer 2</option>
+                        <option>Layer 3</option>
+                    </select>
+                </div>
+                <button type="button" class="btn btn-primary btn">Switch</button>
+            </div>
+        </div>
+        <div class="col-sm mb-3">
+            <label for="basic-url" class="form-label">Chose the light effect of the perimetr</label>
+            <div class="input-card input-card-sm">
+                <div class="input-card-form">
+                    <select id="inputGroupMergeGenderSelect" class="form-select">
+                        <option>Off</option>
+                        <option>Global configuration</option>
+                        <option>Rainbow moving</option>
+                        <option>Rainbow static</option>
+                        <option>Static color</option>
+                    </select>
+                </div>
+                <button type="button" class="btn btn-primary btn">Save</button>
+            </div>
+        </div>
+        <div class="col-sm mb-3">
+            <label for="basic-url" class="form-label">Chose the light effect of the not pressed buttons</label>
+            <div class="input-card input-card-sm">
+                <div class="input-card-form">
+                    <select id="inputGroupMergeGenderSelect" class="form-select">
+                        <option>Off</option>
+                        <option>Global configuration</option>
+                        <option>Rainbow moving</option>
+                        <option>Rainbow static</option>
+                        <option>Static color</option>
+                    </select>
+                </div>
+                <button type="button" class="btn btn-primary btn">Save</button>
+            </div>
+        </div>
+        <div class="col-sm mb-3">
+            <label for="basic-url" class="form-label">Chose the light effect of the pressed buttons</label>
+            <div class="input-card input-card-sm">
+                <div class="input-card-form">
+                    <select id="inputGroupMergeGenderSelect" class="form-select">
+                        <option>Off</option>
+                        <option>Global configuration</option>
+                        <option>Rainbow moving</option>
+                        <option>Rainbow static</option>
+                        <option>Static color</option>
+                    </select>
+                </div>
+                <button type="button" class="btn btn-primary btn" @onclick="clickSave">Save</button>
+            </div>
+        </div>
+
+        <button type="button" class="btn btn-danger mt-1" data-bs-toggle="modal" data-bs-target="#signupModal">Delete</button>
+
+        <ckEditorV3.Web.Components.Modals.ModalDelete Parent="this" Question="Are you shure you want to delete the layer?">
+
+        </ckEditorV3.Web.Components.Modals.ModalDelete>
+
+        <!-- End Row -->
+    </div>
+    <!-- End Body -->
+</div>
+<!-- End Card -->

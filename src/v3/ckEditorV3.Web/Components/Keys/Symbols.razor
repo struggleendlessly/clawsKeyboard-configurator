@@ -1,0 +1,52 @@
+﻿@using ckEditor2.Shared.ButtonConfigs;
+@inherits ComponentKeyGroupAbstract;
+
+@if (buttons.Count > 0)
+{
+    <div class="row">
+        <ckEditorV3.Web.Components.RenderSingleSvgButton @ref="child"
+                                                           buttonsCount="@(buttons.Count - 1)"
+                                                           displayedButtons="@displayedButtons"
+                                                           keyGroup="@keyGroup"
+                                                           lengthColumns="@param.lengthColumns"
+                                                           lengthRows="@lengthRows"
+                                                           stroke="@stroke"
+                                                           width="@param.width"
+                                                           height="@param.height"
+                                                           x="@param.x"
+                                                           k="@k"
+                                                           Parent="this">
+            @{
+                var id = $"{child.c}_{child.r}";
+            }
+
+            @if (State.CurrentLanguage != 1)
+            {
+
+                <tspan id="@(ButtonConfigGroups.GetIdTextSpan1(keyGroup,id))" x="25" y="25" font-size="">
+                    @buttons[child.displayedButtons].languages.Where(l => l.languageId == State.CurrentLanguage).First().valueOriginal
+                </tspan>
+                <tspan id="@(ButtonConfigGroups.GetIdTextSpan2(keyGroup,id))" x="30" y="45" font-size="">
+                    @buttons[child.displayedButtons].languages.Where(l => l.languageId == State.CurrentLanguage).First().valueModified
+                </tspan>
+
+                <tspan id="@(ButtonConfigGroups.GetIdTextSpan1(keyGroup,id))" x="55" y="25" font-size="" fill="grey">
+                    @buttons[child.displayedButtons].languages.Where(l => l.languageId == 1).First().valueOriginal
+                </tspan>
+                <tspan id="@(ButtonConfigGroups.GetIdTextSpan2(keyGroup,id))" x="60" y="45" font-size="" fill="grey">
+                    @buttons[child.displayedButtons].languages.Where(l => l.languageId == 1).First().valueModified
+                </tspan>
+            }
+            else
+            {
+                <tspan id="@(ButtonConfigGroups.GetIdTextSpan1(keyGroup,id))" x="30" y="25" font-size="1em">
+                    @buttons[child.displayedButtons].languages.Where(l => l.languageId == State.CurrentLanguage).First().valueOriginal
+                </tspan>
+                <tspan id="@(ButtonConfigGroups.GetIdTextSpan2(keyGroup,id))" x="50" y="45" font-size="1em" fill="grey">
+                    @buttons[child.displayedButtons].languages.Where(l => l.languageId == State.CurrentLanguage).First().valueModified
+                </tspan>
+            }
+        </ckEditorV3.Web.Components.RenderSingleSvgButton>
+    </div>
+}
+

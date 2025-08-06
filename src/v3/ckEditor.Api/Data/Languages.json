@@ -1,0 +1,22 @@
+﻿{
+  "languages": [
+    {
+      "id": 1,
+      "iso_name": "English",
+      "native_name": "English",
+      "iso_639_1": "us"
+    },
+    {
+      "id": 2,
+      "iso_name": "Russian",
+      "native_name": "русский",
+      "iso_639_1": "ru"
+    },
+    {
+      "id": 3,
+      "iso_name": "Ukrainian",
+      "native_name": "Українська",
+      "iso_639_1": "ua"
+    }
+  ]
+}

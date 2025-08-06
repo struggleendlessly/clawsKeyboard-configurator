@@ -1,0 +1,109 @@
+﻿@using ckEditor2.Shared.Logic;
+@inject StateContainer State
+
+@{
+    var isVisible = StaticValues.displayNone;
+
+    if (State.DisplayMacros.Equals(StaticValues.displayInline) && State.DisplayMacrosText.Equals(StaticValues.displayInline))
+    {
+        isVisible = StaticValues.displayInline;
+    }
+}
+<!-- Card -->
+<div class="card d-@isVisible">
+    <div class="card-header border-bottom">
+        <h4 class="card-header-title">
+            Text macros
+
+            @if (isEdit)
+            {
+                <span class="text-primary">: edit mode</span>
+            }
+        </h4>
+    </div>
+
+    <!-- Body -->
+    <div class="card-body">
+        <EditForm Model="@tempModel">
+            <div class="row">
+                <div class="col-5 mb-3">
+                    <label for="basic-url" class="form-label">Title</label>
+                    <div class="input-card input-card-sm">
+                        <div class="input-card-form">
+                            <InputText @bind-Value="tempModel.textMacros.button.titleLong" type="text" class="form-control" placeholder="Title" aria-label="Title">
+
+                            </InputText>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-2">
+                    <label for="basic-url" class="form-label">Delay (ms)</label>
+                    <div class="input-card input-card-sm">
+                        <div class="input-card-form">
+                            <InputNumber @bind-Value="tempModel.textMacros.tapDelay" class="form-control" placeholder="Delay" aria-label="Delay">
+
+                            </InputNumber>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-3">
+                    <label for="basic-url" class="form-label">Language</label>
+                    <div class="input-card input-card-sm">
+                        <div class="input-card-form">
+                            <InputSelect @bind-Value="tempModel.textMacrosLanguage" class="form-select" aria-label="General Macros language">
+                                @{
+                                    var listOfLanguagesToShow = ProcessLanguages.GetListOfLanguagesToShow(State);
+                                }
+                                @if (listOfLanguagesToShow.Count > 0)
+                                {
+                                    @foreach (var item in listOfLanguagesToShow)
+                                    {
+                                        <option value="@item?.id">@item?.iso_name</option>
+                                    }
+                                }
+                            </InputSelect>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-2">
+                    <label for="basic-url" class="form-label" data-bs-toggle="tooltip" data-bs-placement="top" title="Make a force change to the selected language with the start of macros execution. Works only if you have linked a combination to switch the language of the system">
+                        Force lang
+                        <i class="bi-patch-question" style=""></i>
+                    </label>
+                    <div class="input-card input-card-sm">
+                        <div class="input-card-form">
+                            <div class="input-group-text">
+                                <InputCheckbox @bind-Value="tempModel.textMacros.forceLanguageChange" class="form-check-input">
+
+                                </InputCheckbox>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+            <div class="row" style="height:200px;">
+                <InputTextArea @bind-Value="tempModel.textMacros.macrosBody[0].value" class="form-control" />
+            </div>
+        </EditForm>
+        <div class="mt-3">
+            <button type="button" class="btn btn-primary mt-1" @onclick="clickSave">
+                @if (isEdit)
+                {
+                    @:Update
+                }
+                else
+                {
+                    @:Save
+                }
+            </button>
+            <button type="button" class="btn btn-secondary mt-1" @onclick="clickCancel">Cancel</button>
+        </div>
+        <!-- End Row -->
+    </div>
+    <!-- End Body -->
+</div>
+<!-- End Card -->

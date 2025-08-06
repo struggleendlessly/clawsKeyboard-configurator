@@ -1,0 +1,43 @@
+﻿@inject StateContainer State
+<!-- Card -->
+<div class="card d-@State.DisplayDownloads">
+    <div class="card-header border-bottom">
+        <h4 class="card-header-title">General settings </h4>
+    </div>
+
+    <!-- Body -->
+    <div class="card-body">
+        <AuthorizeView>
+            <Authorized>
+                <label for="basic-url" class="form-label">That is an archive which should be extracted into the forlder \config on the keyboard's flash drive</label>
+                <div class="">
+                    <button type="button" class="btn btn-success mt-1" @onclick="clickDownloadSettingsForKeyboard">Download settings for keyboard</button>
+                </div>
+                <!-- End Checkbox Switch -->
+
+                <label for="basic-url" class="form-label pt-5">That is a json file to backup or share all the settings between the accounts</label>
+                <div>
+                    <button type="button" class="btn btn-primary mt-1" @onclick="clickDownloadSettingsForBackup">Dowload settings for backup</button>
+                </div>
+            </Authorized>
+            <NotAuthorized>
+                <div class="alert alert-warning mt-3" role="alert">
+                    You need to authorize to download personalised settings
+                </div>
+            </NotAuthorized>
+        </AuthorizeView>
+
+        <label for="basic-url" class="form-label pt-5">KeyBoardOS (also known as firmware) binaries</label>
+        <div class="">
+            <button type="button" class="btn btn-primary mt-1" @onclick="clickDownloadKeyboardOS">Dowload KeyBoardOS</button>
+        </div>
+
+        <label for="basic-url" class="form-label pt-5">KeyBoardOS Loader (firmware Loader) binaries</label>
+        <div class="">
+            <button type="button" class="btn btn-primary mt-1" @onclick="clickDownloadKeyboardOSLoader">Dowload KeyBoardOS Loader</button>
+        </div>
+        <!-- End Row -->
+    </div>
+    <!-- End Body -->
+</div>
+<!-- End Card -->

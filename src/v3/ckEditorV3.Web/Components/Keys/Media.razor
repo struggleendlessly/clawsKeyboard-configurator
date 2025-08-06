@@ -1,0 +1,55 @@
+﻿@using ckEditor2.Shared.ButtonConfigs;
+@inherits ComponentKeyGroupAbstract;
+
+@{
+    var isVisible = StaticValues.displayNone;
+
+    if (State.DisplayMediaKeys.Equals(StaticValues.displayInline) && State.DisplayMediaKeys.Equals(StaticValues.displayInline))
+    {
+        isVisible = StaticValues.displayInline;
+    }
+}
+<!-- Card -->
+<div class="card d-@isVisible">
+    <div class="card-header border-bottom">
+        <h4 class="card-header-title">Media keys</h4>
+    </div>
+
+    <!-- Body -->
+    <div class="card-body">
+        @if (buttons.Count > 0)
+        {
+            <div class="row">
+                <ckEditorV3.Web.Components.RenderSingleSvgButton @ref="child"
+                                                                   buttonsCount="@(buttons.Count - 1)"
+                                                                   displayedButtons="@displayedButtons"
+                                                                   keyGroup="@keyGroup"
+                                                                   lengthColumns="@param.lengthColumns"
+                                                                   lengthRows="@lengthRows"
+                                                                   stroke="@stroke"
+                                                                   width="@param.width"
+                                                                   height="@param.height"
+                                                                   x="@param.x"
+                                                                   k="@k"
+                                                                   Parent="this">
+                    @{
+                        var id = $"{child.c}_{child.r}";
+                    }
+
+                    <tspan id="@(ButtonConfigGroups.GetIdTextSpan1(keyGroup,id))" x="@x" y="20">@id</tspan>
+                    <tspan id="@(ButtonConfigGroups.GetIdTextSpan2(keyGroup,id))" x="@x" y="@x" font-size="1em">
+                        @buttons[child.displayedButtons].titleShort
+                    </tspan>
+
+                    @*  <tspan id="@(ButtonConfigGroups.GetIdTextSpan3(keyGroup,id))" x="@(x+30)" y="80" fill="grey">
+                         @buttons[child.displayedButtons].titleLong
+                     </tspan> *@
+
+
+                </ckEditorV3.Web.Components.RenderSingleSvgButton>
+            </div>
+        }
+    </div>
+    <!-- End Body -->
+</div>
+<!-- End Card -->

@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Include="endpoints\mapHidDataEndpoint.fs" />
+    <Compile Include="endpoints\mapUserDataEndpoint.fs" />
+    <Compile Include="endpoints\mapGroups.fs" />
+    <Compile Include="Program.fs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Identity.Web" Version="3.8.2" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\Shared\ckEditor2.Shared.csproj" />
+  </ItemGroup>
+
+</Project>

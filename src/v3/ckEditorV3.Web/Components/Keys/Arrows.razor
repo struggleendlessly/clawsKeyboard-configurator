@@ -1,0 +1,82 @@
+﻿@using ckEditor2.Shared.ButtonConfigs;
+@inherits ComponentKeyGroupAbstract;
+
+@{
+    var isVisible = StaticValues.displayNone;
+
+    if (State.DisplayArrows.Equals(StaticValues.displayInline) && State.DisplayArrows.Equals(StaticValues.displayInline))
+    {
+        isVisible = StaticValues.displayInline;
+    }
+}
+<!-- Card -->
+<div class="card d-@isVisible">
+    <div class="card-header border-bottom">
+        <h4 class="card-header-title">Arrows</h4>
+    </div>
+
+    <!-- Body -->
+    <div class="card-body">
+        @if (buttons.Count > 0)
+        {
+
+        }
+
+        <svg viewBox="0 0 1000 250" xmlns="http://www.w3.org/2000/svg">
+            @{
+                var buttonsArrows = State.DisplayFunctionalArrows_Buttons;
+                var id1 = "0_0";
+                var buttonEnglishLang1 = buttonsArrows.Where(l => l.position.Equals(id1, StringComparison.InvariantCultureIgnoreCase)).FirstOrDefault(new ckEditor2.Shared.Models.Button());
+            }
+            <svg x="450" y="0" class="svg_button" @onclick="()=>clickButton(id1)">
+                <rect id="svg_numbers_rect_0_0" width="100" height="100" rx="10" stroke="green" stroke-width="1px" fill="white"></rect><!--!-->
+
+                <text id="svg_numbers_text_0_0" y="50" dominant-baseline="middle" text-anchor="middle" font-size="1.5em">
+                    <tspan id="svg_numbers_textSpan1_0_0" x="50" y="50" dy="-0.7em">0_0</tspan><!--!-->
+                    <tspan id="svg_numbers_textSpan2_0_0" x="50" dy="1.5em">@buttonEnglishLang1.titleShort</tspan>
+                </text>
+            </svg>
+
+            @{
+                var id2 = "1_0";
+                var buttonEnglishLang2 = buttonsArrows.Where(l => l.position.Equals(id2, StringComparison.InvariantCultureIgnoreCase)).FirstOrDefault(new ckEditor2.Shared.Models.Button());
+            }
+            <svg x="340" y="110" class="svg_button" @onclick="()=>clickButton(id2)">
+                <rect id="svg_numbers_rect_0_0" width="100" height="100" rx="10" stroke="green" stroke-width="1px" fill="white"></rect><!--!-->
+
+                <text id="svg_numbers_text_0_0" y="50" dominant-baseline="middle" text-anchor="middle" font-size="1.5em">
+                    <tspan id="svg_numbers_textSpan1_0_0" x="50" y="50" dy="-0.7em">1_0</tspan><!--!-->
+                    <tspan id="svg_numbers_textSpan2_0_0" x="50" dy="1.5em">@buttonEnglishLang2.titleShort</tspan>
+                </text>
+            </svg>
+
+            @{
+                var id3 = "2_0";
+                var buttonEnglishLang3 = buttonsArrows.Where(l => l.position.Equals(id3, StringComparison.InvariantCultureIgnoreCase)).FirstOrDefault(new ckEditor2.Shared.Models.Button());
+            }
+            <svg x="450" y="110" class="svg_button" @onclick="()=>clickButton(id3)">
+                <rect id="svg_numbers_rect_0_0" width="100" height="100" rx="10" stroke="green" stroke-width="1px" fill="white"></rect><!--!-->
+
+                <text id="svg_numbers_text_0_0" y="50" dominant-baseline="middle" text-anchor="middle" font-size="1.5em">
+                    <tspan id="svg_numbers_textSpan1_0_0" x="50" y="50" dy="-0.7em">2_0</tspan><!--!-->
+                    <tspan id="svg_numbers_textSpan2_0_0" x="50" dy="1.5em">@buttonEnglishLang3.titleShort</tspan>
+                </text>
+            </svg>
+
+            @{
+                var id4 = "3_0";
+                var buttonEnglishLang4 = buttonsArrows.Where(l => l.position.Equals(id4, StringComparison.InvariantCultureIgnoreCase)).FirstOrDefault(new ckEditor2.Shared.Models.Button());
+            }
+            <svg x="560" y="110" class="svg_button" @onclick="()=>clickButton(id4)">
+                <rect id="svg_numbers_rect_0_0" width="100" height="100" rx="10" stroke="green" stroke-width="1px" fill="white"></rect><!--!-->
+
+                <text id="svg_numbers_text_0_0" y="50" dominant-baseline="middle" text-anchor="middle" font-size="1.5em">
+                    <tspan id="svg_numbers_textSpan1_0_0" x="50" y="50" dy="-0.7em">3_0</tspan><!--!-->
+                    <tspan id="svg_numbers_textSpan2_0_0" x="50" dy="1.5em">@buttonEnglishLang4.titleShort</tspan>
+                </text>
+            </svg>
+        </svg>
+    </div>
+    <!-- End Body -->
+</div>
+<!-- End Card -->

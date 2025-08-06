@@ -1,0 +1,4617 @@
+﻿{
+  "pages": [
+    {
+      "hidPageNumber": "0x07",
+      "title": "HID Keyboard and Keypad 0x07",
+      "buttons": [
+        {
+          "titleShort": "NONE",
+          "titleLong": "No key pressed",
+          "linuxKeyCodeName": "KEY_NONE",
+          "hidId": 0,
+          "hidCode": "0x00",
+          "groupType": ""
+
+        },
+        {
+          "titleShort": "RollOver",
+          "titleLong": "ErrorRollOver",
+          "linuxKeyCodeName": "",
+          "hidId": 1,
+          "hidCode": "0x0001"
+        },
+        {
+          "titleShort": "POSTFail",
+          "titleLong": "POSTFail",
+          "linuxKeyCodeName": "",
+          "hidId": 2,
+          "hidCode": "0x0002"
+        },
+        {
+          "titleShort": "Undefined",
+          "titleLong": "ErrorUndefined",
+          "linuxKeyCodeName": "",
+          "hidId": 3,
+          "hidCode": "0x0003"
+        },
+        {
+          "titleShort": "A",
+          "titleLong": "a and A",
+          "linuxKeyCodeName": "KEY_A",
+          "hidId": 4,
+          "hidCode": "0x0004",
+          "groupType": "abc",
+          "languages": [
+            {
+              "languageId": 1,
+              "valueOriginal": "a",
+              "valueModified": "A"
+            },
+            {
+              "languageId": 2,
+              "valueOriginal": "ф",
+              "valueModified": "Ф",
+              "order": 22
+            },
+            {
+              "languageId": 3,
+              "valueOriginal": "ф",
+              "valueModified": "Ф",
+              "order": 25
+            }
+          ]
+        },
+        {
+          "titleShort": "B",
+          "titleLong": "b and B",
+          "linuxKeyCodeName": "KEY_B",
+          "hidId": 5,
+          "hidCode": "0x0005",
+          "groupType": "abc",
+          "languages": [
+            {
+              "languageId": 1,
+              "valueOriginal": "b",
+              "valueModified": "B"
+            },
+            {
+              "languageId": 2,
+              "valueOriginal": "и",
+              "valueModified": "И",
+              "order": 10
+            },
+            {
+              "languageId": 3,
+              "valueOriginal": "и",
+              "valueModified": "И",
+              "order": 11
+            }
+          ]
+        },
+        {
+          "titleShort": "C",
+          "titleLong": "c and C",
+          "linuxKeyCodeName": "KEY_C",
+          "hidId": 6,
+          "hidCode": "0x0006",
+          "groupType": "abc",
+          "languages": [
+            {
+              "languageId": 1,
+              "valueOriginal": "c",
+              "valueModified": "C"
+            },
+            {
+              "languageId": 2,
+              "valueOriginal": "с",
+              "valueModified": "С",
+              "order": 19
+            },
+            {
+              "languageId": 3,
+              "valueOriginal": "с",
+              "valueModified": "С",
+              "order": 22
+            }
+          ]
+        },
+        {
+          "titleShort": "D",
+          "titleLong": "d and D",
+          "linuxKeyCodeName": "KEY_D",
+          "hidId": 7,
+          "hidCode": "0x0007",
+          "groupType": "abc",
+          "languages": [
+            {
+              "languageId": 1,
+              "valueOriginal": "d",
+              "valueModified": "D"
+            },
+            {
+              "languageId": 2,
+              "valueOriginal": "в",
+              "valueModified": "В",
+              "order": 3
+            },
+            {
+              "languageId": 3,
+              "valueOriginal": "в",
+              "valueModified": "В",
+              "order": 3
+            }
+          ]
+        },
+        {
+          "titleShort": "E",
+          "titleLong": "e and E",
+          "linuxKeyCodeName": "KEY_E",
+          "hidId": 8,
+          "hidCode": "0x0008",
+          "groupType": "abc",
+          "languages": [
+            {
+              "languageId": 1,
+              "valueOriginal": "e",
+              "valueModified": "E"
+            },
+            {
+              "languageId": 2,
+              "valueOriginal": "у",
+              "valueModified": "У",
+              "order": 21
+            },
+            {
+              "languageId": 3,
+              "valueOriginal": "у",
+              "valueModified": "У",
+              "order": 24
+            }
+          ]
+        },
+        {
+          "titleShort": "F",
+          "titleLong": "f and F",
+          "linuxKeyCodeName": "KEY_F",
+          "hidId": 9,
+          "hidCode": "0x0009",
+          "groupType": "abc",
+          "languages": [
+            {
+              "languageId": 1,
+              "valueOriginal": "f",
+              "valueModified": "F"
+            },
+            {
+              "languageId": 2,
+              "valueOriginal": "а",
+              "valueModified": "А",
+              "order": 1
+            },
+            {
+              "languageId": 3,
+              "valueOriginal": "а",
+              "valueModified": "А",
+              "order": 1
+            }
+          ]
+        },
+        {
+          "titleShort": "G",
+          "titleLong": "g and G",
+          "linuxKeyCodeName": "KEY_G",
+          "hidId": 10,
+          "hidCode": "0x000a",
+          "groupType": "abc",
+          "languages": [
+            {
+              "languageId": 1,
+              "valueOriginal": "g",
+              "valueModified": "G"
+            },
+            {
+              "languageId": 2,
+              "valueOriginal": "п",
+              "valueModified": "П",
+              "order": 17
+            },
+            {
+              "languageId": 3,
+              "valueOriginal": "п",
+              "valueModified": "П",
+              "order": 20
+            }
+          ]
+        },
+        {
+          "titleShort": "H",
+          "titleLong": "h and H",
+          "linuxKeyCodeName": "KEY_H",
+          "hidId": 11,
+          "hidCode": "0x000b",
+          "groupType": "abc",
+          "languages": [
+            {
+              "languageId": 1,
+              "valueOriginal": "h",
+              "valueModified": "H"
+            },
+            {
+              "languageId": 2,
+              "valueOriginal": "р",
+              "valueModified": "Р",
+              "order": 18
+            },
+            {
+              "languageId": 3,
+              "valueOriginal": "р",
+              "valueModified": "Р",
+              "order": 21
+            }
+          ]
+        },
+        {
+          "titleShort": "I",
+          "titleLong": "i and I",
+          "linuxKeyCodeName": "KEY_I",
+          "hidId": 12,
+          "hidCode": "0x000c",
+          "groupType": "abc",
+          "languages": [
+            {
+              "languageId": 1,
+              "valueOriginal": "i",
+              "valueModified": "I"
+            },
+            {
+              "languageId": 2,
+              "valueOriginal": "ш",
+              "valueModified": "Ш",
+              "order": 26
+            },
+            {
+              "languageId": 3,
+              "valueOriginal": "ш",
+              "valueModified": "Ш",
+              "order": 29
+            }
+          ]
+        },
+        {
+          "titleShort": "J",
+          "titleLong": "j and J",
+          "linuxKeyCodeName": "KEY_J",
+          "hidId": 13,
+          "hidCode": "0x000d",
+          "groupType": "abc",
+          "languages": [
+            {
+              "languageId": 1,
+              "valueOriginal": "j",
+              "valueModified": "J"
+            },
+            {
+              "languageId": 2,
+              "valueOriginal": "о",
+              "valueModified": "О",
+              "order": 16
+            },
+            {
+              "languageId": 3,
+              "valueOriginal": "о",
+              "valueModified": "О",
+              "order": 19
+            }
+          ]
+        },
+        {
+          "titleShort": "K",
+          "titleLong": "k and K",
+          "linuxKeyCodeName": "KEY_K",
+          "hidId": 14,
+          "hidCode": "0x000e",
+          "groupType": "abc",
+          "languages": [
+            {
+              "languageId": 1,
+              "valueOriginal": "k",
+              "valueModified": "K"
+            },
+            {
+              "languageId": 2,
+              "valueOriginal": "л",
+              "valueModified": "Л",
+              "order": 13
+            },
+            {
+              "languageId": 3,
+              "valueOriginal": "л",
+              "valueModified": "Л",
+              "order": 16
+            }
+          ]
+        },
+        {
+          "titleShort": "L",
+          "titleLong": "l and L",
+          "linuxKeyCodeName": "KEY_L",
+          "hidId": 15,
+          "hidCode": "0x000f",
+          "groupType": "abc",
+          "languages": [
+            {
+              "languageId": 1,
+              "valueOriginal": "l",
+              "valueModified": "L"
+            },
+            {
+              "languageId": 2,
+              "valueOriginal": "д",
+              "valueModified": "Д",
+              "order": 5
+            },
+            {
+              "languageId": 3,
+              "valueOriginal": "д",
+              "valueModified": "Д",
+              "order": 6
+            }
+          ]
+        },
+        {
+          "titleShort": "M",
+          "titleLong": "m and M",
+          "linuxKeyCodeName": "KEY_M",
+          "hidId": 16,
+          "hidCode": "0x0010",
+          "groupType": "abc",
+          "languages": [
+            {
+              "languageId": 1,
+              "valueOriginal": "m",
+              "valueModified": "M"
+            },
+            {
+              "languageId": 2,
+              "valueOriginal": "ь",
+              "valueModified": "Ь",
+              "order": 30
+            },
+            {
+              "languageId": 3,
+              "valueOriginal": "ь",
+              "valueModified": "Ь",
+              "order": 31
+            }
+          ]
+        },
+        {
+          "titleShort": "N",
+          "titleLong": "n and N",
+          "linuxKeyCodeName": "KEY_N",
+          "hidId": 17,
+          "hidCode": "0x0011",
+          "groupType": "abc",
+          "languages": [
+            {
+              "languageId": 1,
+              "valueOriginal": "n",
+              "valueModified": "N"
+            },
+            {
+              "languageId": 2,
+              "valueOriginal": "т",
+              "valueModified": "Т",
+              "order": 20
+            },
+            {
+              "languageId": 3,
+              "valueOriginal": "т",
+              "valueModified": "Т",
+              "order": 23
+            }
+          ]
+        },
+        {
+          "titleShort": "O",
+          "titleLong": "o and O",
+          "linuxKeyCodeName": "KEY_O",
+          "hidId": 18,
+          "hidCode": "0x0012",
+          "groupType": "abc",
+          "languages": [
+            {
+              "languageId": 1,
+              "valueOriginal": "o",
+              "valueModified": "O"
+            },
+            {
+              "languageId": 2,
+              "valueOriginal": "щ",
+              "valueModified": "Щ",
+              "order": 27
+            },
+            {
+              "languageId": 3,
+              "valueOriginal": "щ",
+              "valueModified": "Щ",
+              "order": 30
+            }
+          ]
+        },
+        {
+          "titleShort": "P",
+          "titleLong": "p and P",
+          "linuxKeyCodeName": "KEY_P",
+          "hidId": 19,
+          "hidCode": "0x0013",
+          "groupType": "abc",
+          "languages": [
+            {
+              "languageId": 1,
+              "valueOriginal": "p",
+              "valueModified": "P"
+            },
+            {
+              "languageId": 2,
+              "valueOriginal": "з",
+              "valueModified": "З",
+              "order": 9
+            },
+            {
+              "languageId": 3,
+              "valueOriginal": "з",
+              "valueModified": "З",
+              "order": 10
+            }
+          ]
+        },
+        {
+          "titleShort": "Q",
+          "titleLong": "q and Q",
+          "linuxKeyCodeName": "KEY_Q",
+          "hidId": 20,
+          "hidCode": "0x0014",
+          "groupType": "abc",
+          "languages": [
+            {
+              "languageId": 1,
+              "valueOriginal": "q",
+              "valueModified": "Q"
+            },
+            {
+              "languageId": 2,
+              "valueOriginal": "й",
+              "valueModified": "Й",
+              "order": 11
+            },
+            {
+              "languageId": 3,
+              "valueOriginal": "й",
+              "valueModified": "Й",
+              "order": 14
+            }
+          ]
+        },
+        {
+          "titleShort": "R",
+          "titleLong": "r and R",
+          "linuxKeyCodeName": "KEY_R",
+          "hidId": 21,
+          "hidCode": "0x0015",
+          "groupType": "abc",
+          "languages": [
+            {
+              "languageId": 1,
+              "valueOriginal": "r",
+              "valueModified": "R"
+            },
+            {
+              "languageId": 2,
+              "valueOriginal": "к",
+              "valueModified": "К",
+              "order": 12
+            },
+            {
+              "languageId": 3,
+              "valueOriginal": "к",
+              "valueModified": "К",
+              "order": 15
+            }
+          ]
+        },
+        {
+          "titleShort": "S",
+          "titleLong": "s and S",
+          "linuxKeyCodeName": "KEY_S",
+          "hidId": 22,
+          "hidCode": "0x0016",
+          "groupType": "abc",
+          "languages": [
+            {
+              "languageId": 1,
+              "valueOriginal": "s",
+              "valueModified": "S"
+            },
+            {
+              "languageId": 2,
+              "valueOriginal": "ы",
+              "valueModified": "Ы",
+              "order": 29
+            },
+            {
+              "languageId": 3,
+              "valueOriginal": "і",
+              "valueModified": "І",
+              "order": 12
+            }
+          ]
+        },
+        {
+          "titleShort": "T",
+          "titleLong": "t and T",
+          "linuxKeyCodeName": "KEY_T",
+          "hidId": 23,
+          "hidCode": "0x0017",
+          "groupType": "abc",
+          "languages": [
+            {
+              "languageId": 1,
+              "valueOriginal": "t",
+              "valueModified": "T"
+            },
+            {
+              "languageId": 2,
+              "valueOriginal": "е",
+              "valueModified": "Е",
+              "order": 6
+            },
+            {
+              "languageId": 3,
+              "valueOriginal": "е",
+              "valueModified": "Е",
+              "order": 7
+            }
+          ]
+        },
+        {
+          "titleShort": "U",
+          "titleLong": "u and U",
+          "linuxKeyCodeName": "KEY_U",
+          "hidId": 24,
+          "hidCode": "0x0018",
+          "groupType": "abc",
+          "languages": [
+            {
+              "languageId": 1,
+              "valueOriginal": "u",
+              "valueModified": "U"
+            },
+            {
+              "languageId": 2,
+              "valueOriginal": "г",
+              "valueModified": "Г",
+              "order": 4
+            },
+            {
+              "languageId": 3,
+              "valueOriginal": "г",
+              "valueModified": "Г",
+              "order": 4
+            }
+          ]
+        },
+        {
+          "titleShort": "V",
+          "titleLong": "v and V",
+          "linuxKeyCodeName": "KEY_V",
+          "hidId": 25,
+          "hidCode": "0x0019",
+          "groupType": "abc",
+          "languages": [
+            {
+              "languageId": 1,
+              "valueOriginal": "v",
+              "valueModified": "V"
+            },
+            {
+              "languageId": 2,
+              "valueOriginal": "м",
+              "valueModified": "М",
+              "order": 14
+            },
+            {
+              "languageId": 3,
+              "valueOriginal": "м",
+              "valueModified": "М",
+              "order": 17
+            }
+          ]
+        },
+        {
+          "titleShort": "W",
+          "titleLong": "w and W",
+          "linuxKeyCodeName": "KEY_W",
+          "hidId": 26,
+          "hidCode": "0x001a",
+          "groupType": "abc",
+          "languages": [
+            {
+              "languageId": 1,
+              "valueOriginal": "w",
+              "valueModified": "W"
+            },
+            {
+              "languageId": 2,
+              "valueOriginal": "ц",
+              "valueModified": "Ц",
+              "order": 24
+            },
+            {
+              "languageId": 3,
+              "valueOriginal": "ц",
+              "valueModified": "Ц",
+              "order": 27
+            }
+          ]
+        },
+        {
+          "titleShort": "X",
+          "titleLong": "x and X",
+          "linuxKeyCodeName": "KEY_X",
+          "hidId": 27,
+          "hidCode": "0x001b",
+          "groupType": "abc",
+          "languages": [
+            {
+              "languageId": 1,
+              "valueOriginal": "x",
+              "valueModified": "X"
+            },
+            {
+              "languageId": 2,
+              "valueOriginal": "ч",
+              "valueModified": "Ч",
+              "order": 25
+            },
+            {
+              "languageId": 3,
+              "valueOriginal": "ч",
+              "valueModified": "Ч",
+              "order": 28
+            }
+          ]
+        },
+        {
+          "titleShort": "Y",
+          "titleLong": "y and Y",
+          "linuxKeyCodeName": "KEY_Y",
+          "hidId": 28,
+          "hidCode": "0x001c",
+          "groupType": "abc",
+          "languages": [
+            {
+              "languageId": 1,
+              "valueOriginal": "y",
+              "valueModified": "Y"
+            },
+            {
+              "languageId": 2,
+              "valueOriginal": "н",
+              "valueModified": "Н",
+              "order": 15
+            },
+            {
+              "languageId": 3,
+              "valueOriginal": "н",
+              "valueModified": "Н",
+              "order": 18
+            }
+          ]
+        },
+        {
+          "titleShort": "Z",
+          "titleLong": "z and Z",
+          "linuxKeyCodeName": "KEY_Z",
+          "hidId": 29,
+          "hidCode": "0x001d",
+          "groupType": "abc",
+          "languages": [
+            {
+              "languageId": 1,
+              "valueOriginal": "z",
+              "valueModified": "Z"
+            },
+            {
+              "languageId": 2,
+              "valueOriginal": "я",
+              "valueModified": "Я",
+              "order": 33
+            },
+            {
+              "languageId": 3,
+              "valueOriginal": "я",
+              "valueModified": "Я",
+              "order": 33
+            }
+          ]
+        },
+        {
+          "titleShort": "1",
+          "titleLong": "1 and !",
+          "linuxKeyCodeName": "KEY_1",
+          "hidId": 30,
+          "hidCode": "0x001e",
+          "groupType": "numbers",
+          "languages": [
+            {
+              "languageId": 1,
+              "valueOriginal": "1",
+              "valueModified": "!"
+            },
+            {
+              "languageId": 2,
+              "valueOriginal": "1",
+              "valueModified": "!",
+              "order": 1
+            },
+            {
+              "languageId": 3,
+              "valueOriginal": "1",
+              "valueModified": "!",
+              "order": 1
+            }
+          ]
+        },
+        {
+          "titleShort": "2",
+          "titleLong": "2 and @",
+          "linuxKeyCodeName": "KEY_2",
+          "hidId": 31,
+          "hidCode": "0x001f",
+          "groupType": "numbers",
+          "languages": [
+            {
+              "languageId": 1,
+              "valueOriginal": "2",
+              "valueModified": "@"
+            },
+            {
+              "languageId": 2,
+              "valueOriginal": "2",
+              "valueModified": "\""
+            },
+            {
+              "languageId": 3,
+              "valueOriginal": "2",
+              "valueModified": "\""
+            }
+          ]
+        },
+        {
+          "titleShort": "3",
+          "titleLong": "3 and #",
+          "linuxKeyCodeName": "KEY_3",
+          "hidId": 32,
+          "hidCode": "0x0020",
+          "groupType": "numbers",
+          "languages": [
+            {
+              "languageId": 1,
+              "valueOriginal": "3",
+              "valueModified": "#"
+            },
+            {
+              "languageId": 2,
+              "valueOriginal": "3",
+              "valueModified": "№"
+            },
+            {
+              "languageId": 3,
+              "valueOriginal": "3",
+              "valueModified": "№"
+            }
+          ]
+        },
+        {
+          "titleShort": "4",
+          "titleLong": "4 and $",
+          "linuxKeyCodeName": "KEY_4",
+          "hidId": 33,
+          "hidCode": "0x0021",
+          "groupType": "numbers",
+          "languages": [
+            {
+              "languageId": 1,
+              "valueOriginal": "4",
+              "valueModified": "$"
+            },
+            {
+              "languageId": 2,
+              "valueOriginal": "4",
+              "valueModified": ";"
+            },
+            {
+              "languageId": 3,
+              "valueOriginal": "4",
+              "valueModified": ";"
+            }
+          ]
+        },
+        {
+          "titleShort": "5",
+          "titleLong": "5 and %",
+          "linuxKeyCodeName": "KEY_5",
+          "hidId": 34,
+          "hidCode": "0x0022",
+          "groupType": "numbers",
+          "languages": [
+            {
+              "languageId": 1,
+              "valueOriginal": "5",
+              "valueModified": "%"
+            },
+            {
+              "languageId": 2,
+              "valueOriginal": "5",
+              "valueModified": "%"
+            },
+            {
+              "languageId": 3,
+              "valueOriginal": "5",
+              "valueModified": "%"
+            }
+          ]
+        },
+        {
+          "titleShort": "6",
+          "titleLong": "6 and ^",
+          "linuxKeyCodeName": "KEY_6",
+          "hidId": 35,
+          "hidCode": "0x0023",
+          "groupType": "numbers",
+          "languages": [
+            {
+              "languageId": 1,
+              "valueOriginal": "6",
+              "valueModified": "^"
+            },
+            {
+              "languageId": 2,
+              "valueOriginal": "6",
+              "valueModified": ":"
+            },
+            {
+              "languageId": 3,
+              "valueOriginal": "6",
+              "valueModified": ":"
+            }
+          ]
+        },
+        {
+          "titleShort": "7",
+          "titleLong": "7 and &",
+          "linuxKeyCodeName": "KEY_7",
+          "hidId": 36,
+          "hidCode": "0x0024",
+          "groupType": "numbers",
+          "languages": [
+            {
+              "languageId": 1,
+              "valueOriginal": "7",
+              "valueModified": "&"
+            },
+            {
+              "languageId": 2,
+              "valueOriginal": "7",
+              "valueModified": "?"
+            },
+            {
+              "languageId": 3,
+              "valueOriginal": "7",
+              "valueModified": "?"
+            }
+          ]
+        },
+        {
+          "titleShort": "8",
+          "titleLong": "8 and *",
+          "linuxKeyCodeName": "KEY_8",
+          "hidId": 37,
+          "hidCode": "0x0025",
+          "groupType": "numbers",
+          "languages": [
+            {
+              "languageId": 1,
+              "valueOriginal": "8",
+              "valueModified": "*"
+            },
+            {
+              "languageId": 2,
+              "valueOriginal": "8",
+              "valueModified": "*"
+            },
+            {
+              "languageId": 3,
+              "valueOriginal": "8",
+              "valueModified": "*"
+            }
+          ]
+        },
+        {
+          "titleShort": "9",
+          "titleLong": "9 and (",
+          "linuxKeyCodeName": "KEY_9",
+          "hidId": 38,
+          "hidCode": "0x0026",
+          "groupType": "numbers",
+          "languages": [
+            {
+              "languageId": 1,
+              "valueOriginal": "9",
+              "valueModified": "("
+            },
+            {
+              "languageId": 2,
+              "valueOriginal": "9",
+              "valueModified": "("
+            },
+            {
+              "languageId": 3,
+              "valueOriginal": "9",
+              "valueModified": "("
+            }
+          ]
+        },
+        {
+          "titleShort": "0",
+          "titleLong": "0 and )",
+          "linuxKeyCodeName": "KEY_0",
+          "hidId": 39,
+          "hidCode": "0x0027",
+          "groupType": "numbers",
+          "languages": [
+            {
+              "languageId": 1,
+              "valueOriginal": "0",
+              "valueModified": ")"
+            },
+            {
+              "languageId": 2,
+              "valueOriginal": "0",
+              "valueModified": ")"
+            },
+            {
+              "languageId": 3,
+              "valueOriginal": "0",
+              "valueModified": ")"
+            }
+          ]
+        },
+        {
+          "titleShort": "Enter",
+          "titleLong": "Enter",
+          "linuxKeyCodeName": "KEY_ENTER",
+          "hidId": 40,
+          "hidCode": "0x0028",
+          "groupType": "functional",
+          "position": "2_0"
+        },
+        {
+          "titleShort": "ESC",
+          "titleLong": "ESCAPE",
+          "linuxKeyCodeName": "KEY_ESC",
+          "hidId": 41,
+          "hidCode": "0x0029",
+          "groupType": "functional",
+          "position": "1_0"
+        },
+        {
+          "titleShort": "Backspace",
+          "titleLong": "Backspace",
+          "linuxKeyCodeName": "KEY_BACKSPACE",
+          "hidId": 42,
+          "hidCode": "0x002a",
+          "groupType": "functional",
+          "position": "2_1"
+        },
+        {
+          "titleShort": "Tab",
+          "titleLong": "Tab",
+          "linuxKeyCodeName": "KEY_TABKEY_TAB",
+          "hidId": 43,
+          "hidCode": "0x002b",
+          "groupType": "functional",
+          "position": "2_2",
+          "languages": [
+            {
+              "languageId": 1,
+              "valueOriginal": "tab"
+            }
+          ]
+        },
+        {
+          "titleShort": "Space",
+          "titleLong": "Spacebar",
+          "linuxKeyCodeName": "KEY_SPACE",
+          "hidId": 44,
+          "hidCode": "0x002c",
+          "groupType": "functional",
+          "position": "3_1"
+        },
+        {
+          "titleShort": "-",
+          "titleLong": "- and _",
+          "linuxKeyCodeName": "KEY_MINUS",
+          "hidId": 45,
+          "hidCode": "0x002d",
+          "groupType": "symbols",
+          "languages": [
+            {
+              "languageId": 1,
+              "valueOriginal": "-",
+              "valueModified": "_"
+            },
+            {
+              "languageId": 2,
+              "valueOriginal": "-",
+              "valueModified": "_"
+            },
+            {
+              "languageId": 3,
+              "valueOriginal": "-",
+              "valueModified": "_"
+            }
+          ]
+        },
+        {
+          "titleShort": "=",
+          "titleLong": "= and +",
+          "linuxKeyCodeName": "KEY_EQUAL",
+          "hidId": 46,
+          "hidCode": "0x002e",
+          "groupType": "symbols",
+          "languages": [
+            {
+              "languageId": 1,
+              "valueOriginal": "=",
+              "valueModified": "+"
+            },
+            {
+              "languageId": 2,
+              "valueOriginal": "=",
+              "valueModified": "+"
+            },
+            {
+              "languageId": 3,
+              "valueOriginal": "=",
+              "valueModified": "+"
+            }
+          ]
+        },
+        {
+          "titleShort": "[",
+          "titleLong": "[ and {",
+          "linuxKeyCodeName": "KEY_LEFTBRACE",
+          "hidId": 47,
+          "hidCode": "0x002f",
+          "languages": [
+            {
+              "languageId": 1,
+              "valueOriginal": "[",
+              "valueModified": "{",
+              "groupType": "symbols"
+            },
+            {
+              "languageId": 2,
+              "valueOriginal": "х",
+              "valueModified": "Х",
+              "groupType": "abc",
+              "order": 23
+            },
+            {
+              "languageId": 3,
+              "valueOriginal": "х",
+              "valueModified": "Х",
+              "groupType": "abc",
+              "order": 26
+            }
+          ]
+        },
+        {
+          "titleShort": "]",
+          "titleLong": "] and }",
+          "linuxKeyCodeName": "KEY_RIGHTBRACE",
+          "hidId": 48,
+          "hidCode": "0x0030",
+          "languages": [
+            {
+              "languageId": 1,
+              "valueOriginal": "]",
+              "valueModified": "}",
+              "groupType": "symbols"
+            },
+            {
+              "languageId": 2,
+              "valueOriginal": "ъ",
+              "valueModified": "Ъ",
+              "groupType": "abc",
+              "order": 28
+            },
+            {
+              "languageId": 3,
+              "valueOriginal": "ї",
+              "valueModified": "Ї",
+              "groupType": "abc",
+              "order": 13
+            }
+          ]
+        },
+        {
+          "titleShort": "\\",
+          "titleLong": "\\ and |",
+          "linuxKeyCodeName": "KEY_BACKSLASH",
+          "hidId": 49,
+          "hidCode": "0x0031",
+          "groupType": "symbols",
+          "languages": [
+            {
+              "languageId": 1,
+              "valueOriginal": "\\",
+              "valueModified": "|"
+            },
+            {
+              "languageId": 2,
+              "valueOriginal": "\\",
+              "valueModified": "/"
+            },
+            {
+              "languageId": 3,
+              "valueOriginal": "\\",
+              "valueModified": "/"
+            }
+          ]
+        },
+        {
+          "titleShort": "#",
+          "titleLong": "Non-US # and ~",
+          "linuxKeyCodeName": "KEY_BACKSLASH",
+          "hidId": 50,
+          "hidCode": "0x0032",
+          "groupType": "functional",
+          "position": "6_0",
+          "languages": [
+            {
+              "languageId": 1,
+              "valueOriginal": "",
+              "valueModified": ""
+            },
+            {
+              "languageId": 2,
+              "valueOriginal": "",
+              "valueModified": ""
+            },
+            {
+              "languageId": 3,
+              "valueOriginal": "",
+              "valueModified": ""
+            }
+          ]
+        },
+        {
+          "titleShort": ";",
+          "titleLong": "; and :",
+          "linuxKeyCodeName": "KEY_SEMICOLON",
+          "hidId": 51,
+          "hidCode": "0x0033",
+          "languages": [
+            {
+              "languageId": 1,
+              "valueOriginal": ";",
+              "valueModified": ":",
+              "groupType": "symbols"
+            },
+            {
+              "languageId": 2,
+              "valueOriginal": "ж",
+              "valueModified": "Ж",
+              "groupType": "abc",
+              "order": 8
+            },
+            {
+              "languageId": 3,
+              "valueOriginal": "ж",
+              "valueModified": "Ж",
+              "groupType": "abc",
+              "order": 9
+            }
+          ]
+        },
+        {
+          "titleShort": "&#8220;",
+          "titleLong": "' and &#8220;",
+          "linuxKeyCodeName": "KEY_APOSTROPHE",
+          "hidId": 52,
+          "hidCode": "0x0034",
+          "languages": [
+            {
+              "languageId": 1,
+              "valueOriginal": "'",
+              "valueModified": "\"",
+              "groupType": "symbols"
+            },
+            {
+              "languageId": 2,
+              "valueOriginal": "э",
+              "valueModified": "Э",
+              "groupType": "abc",
+              "order": 31
+            },
+            {
+              "languageId": 3,
+              "valueOriginal": "є",
+              "valueModified": "Є",
+              "groupType": "abc",
+              "order": 8
+            }
+          ]
+        },
+        {
+          "titleShort": "`",
+          "titleLong": "` and ~",
+          "linuxKeyCodeName": "KEY_GRAVE",
+          "hidId": 53,
+          "hidCode": "0x0035",
+          "languages": [
+            {
+              "languageId": 1,
+              "valueOriginal": "`",
+              "valueModified": "~",
+              "groupType": "symbols"
+            },
+            {
+              "languageId": 2,
+              "valueOriginal": "ё",
+              "valueModified": "Ё",
+              "groupType": "abc",
+              "order": 7
+            },
+            {
+              "languageId": 3,
+              "valueOriginal": "'",
+              "valueModified": "₴",
+              "groupType": "specialSymbol",
+              "order": 1
+            }
+          ]
+        },
+        {
+          "titleShort": ",",
+          "titleLong": ", and <",
+          "linuxKeyCodeName": "KEY_COMMA",
+          "hidId": 54,
+          "hidCode": "0x0036",
+          "languages": [
+            {
+              "languageId": 1,
+              "valueOriginal": ",",
+              "valueModified": "<",
+              "groupType": "symbols"
+            },
+            {
+              "languageId": 2,
+              "valueOriginal": "б",
+              "valueModified": "Б",
+              "groupType": "abc",
+              "order": 2
+            },
+            {
+              "languageId": 3,
+              "valueOriginal": "б",
+              "valueModified": "Б",
+              "groupType": "abc",
+              "order": 2
+            }
+          ]
+        },
+        {
+          "titleShort": ".",
+          "titleLong": ". and >",
+          "linuxKeyCodeName": "KEY_DOT",
+          "hidId": 55,
+          "hidCode": "0x0037",
+          "languages": [
+            {
+              "languageId": 1,
+              "valueOriginal": ".",
+              "valueModified": ">",
+              "groupType": "symbols"
+            },
+            {
+              "languageId": 2,
+              "valueOriginal": "ю",
+              "valueModified": "Ю",
+              "groupType": "abc",
+              "order": 32
+            },
+            {
+              "languageId": 3,
+              "valueOriginal": "ю",
+              "valueModified": "Ю",
+              "groupType": "abc",
+              "order": 32
+            }
+          ]
+        },
+        {
+          "titleShort": "/",
+          "titleLong": "/ and ?",
+          "linuxKeyCodeName": "KEY_SLASH",
+          "hidId": 56,
+          "hidCode": "0x0038",
+          "groupType": "symbols",
+          "languages": [
+            {
+              "languageId": 1,
+              "valueOriginal": "/",
+              "valueModified": "?"
+            },
+            {
+              "languageId": 2,
+              "valueOriginal": ".",
+              "valueModified": ","
+            },
+            {
+              "languageId": 3,
+              "valueOriginal": ".",
+              "valueModified": ","
+            }
+          ]
+        },
+        {
+          "titleShort": "Caps",
+          "titleLong": "Caps Lock",
+          "linuxKeyCodeName": "KEY_CAPSLOCK",
+          "hidId": 57,
+          "hidCode": "0x0039",
+          "groupType": "functional",
+          "position": "3_2"
+        },
+        {
+          "titleShort": "F1",
+          "titleLong": "F1",
+          "linuxKeyCodeName": "KEY_F1",
+          "hidId": 58,
+          "hidCode": "0x003a",
+          "groupType": "functional f"
+        },
+        {
+          "titleShort": "F2",
+          "titleLong": "F2",
+          "linuxKeyCodeName": "KEY_F2",
+          "hidId": 999,
+          "hidCode": "0x003b",
+          "groupType": "functional f"
+        },
+        {
+          "titleShort": "F3",
+          "titleLong": "F3",
+          "linuxKeyCodeName": "KEY_F3",
+          "hidId": 59,
+          "hidCode": "0x003c",
+          "groupType": "functional f"
+        },
+        {
+          "titleShort": "F4",
+          "titleLong": "F4",
+          "linuxKeyCodeName": "KEY_F4",
+          "hidId": 60,
+          "hidCode": "0x003d",
+          "groupType": "functional f"
+        },
+        {
+          "titleShort": "F5",
+          "titleLong": "F5",
+          "linuxKeyCodeName": "KEY_F5",
+          "hidId": 61,
+          "hidCode": "0x003e",
+          "groupType": "functional f"
+        },
+        {
+          "titleShort": "F6",
+          "titleLong": "F6",
+          "linuxKeyCodeName": "KEY_F6",
+          "hidId": 62,
+          "hidCode": "0x003f",
+          "groupType": "functional f"
+        },
+        {
+          "titleShort": "F7",
+          "titleLong": "F7",
+          "linuxKeyCodeName": "F7",
+          "hidId": 63,
+          "hidCode": "0x0040",
+          "groupType": "functional f"
+        },
+        {
+          "titleShort": "F8",
+          "titleLong": "F8",
+          "linuxKeyCodeName": "KEY_F8",
+          "hidId": 64,
+          "hidCode": "0x0041",
+          "groupType": "functional f"
+        },
+        {
+          "titleShort": "F9",
+          "titleLong": "F9",
+          "linuxKeyCodeName": "KEY_F9",
+          "hidId": 65,
+          "hidCode": "0x0042",
+          "groupType": "functional f"
+        },
+        {
+          "titleShort": "F10",
+          "titleLong": "F10",
+          "linuxKeyCodeName": "KEY_F10",
+          "hidId": 66,
+          "hidCode": "0x0043",
+          "groupType": "functional f"
+        },
+        {
+          "titleShort": "F11",
+          "titleLong": "F11",
+          "linuxKeyCodeName": "KEY_F11",
+          "hidId": 67,
+          "hidCode": "0x0044",
+          "groupType": "functional f"
+        },
+        {
+          "titleShort": "F12",
+          "titleLong": "F12",
+          "linuxKeyCodeName": "KEY_F12",
+          "hidId": 68,
+          "hidCode": "0x0045",
+          "groupType": "functional f"
+        },
+        {
+          "titleShort": "PS",
+          "titleLong": "Print Screen",
+          "linuxKeyCodeName": "KEY_SYSRQ",
+          "hidId": 69,
+          "hidCode": "0x0046",
+          "groupType": "functional",
+          "position": "4_0"
+        },
+        {
+          "titleShort": "SL",
+          "titleLong": "Scroll Lock",
+          "linuxKeyCodeName": "KEY_SCROLLLOCK",
+          "hidId": 70,
+          "hidCode": "0x0047",
+          "groupType": "functional",
+          "position": "1_3"
+        },
+        {
+          "titleShort": "Pause",
+          "titleLong": "Pause",
+          "linuxKeyCodeName": "KEY_PAUSE",
+          "hidId": 71,
+          "hidCode": "0x0048",
+          "groupType": "functional",
+          "position": "2_3"
+        },
+        {
+          "titleShort": "Insert",
+          "titleLong": "Insert",
+          "linuxKeyCodeName": "KEY_INSERT",
+          "hidId": 72,
+          "hidCode": "0x0049",
+          "groupType": "functional",
+          "position": "4_3"
+        },
+        {
+          "titleShort": "Home",
+          "titleLong": "Home",
+          "linuxKeyCodeName": "KEY_HOME",
+          "hidId": 73,
+          "hidCode": "0x004a",
+          "groupType": "functional",
+          "position": "4_1"
+        },
+        {
+          "titleShort": "PU",
+          "titleLong": "Page Up",
+          "linuxKeyCodeName": "KEY_PAGEUP",
+          "hidId": 74,
+          "hidCode": "0x004b",
+          "groupType": "functional",
+          "position": "1_1"
+        },
+        {
+          "titleShort": "Del",
+          "titleLong": "Delete",
+          "linuxKeyCodeName": "KEY_DELETE",
+          "hidId": 75,
+          "hidCode": "0x004c",
+          "groupType": "functional",
+          "position": "3_0"
+        },
+        {
+          "titleShort": "End",
+          "titleLong": "End",
+          "linuxKeyCodeName": "KEY_END",
+          "hidId": 76,
+          "hidCode": "0x004d",
+          "groupType": "functional",
+          "position": "4_2"
+        },
+        {
+          "titleShort": "PD",
+          "titleLong": "Page Down",
+          "linuxKeyCodeName": "KEY_PAGEDOWN",
+          "hidId": 77,
+          "hidCode": "0x004e",
+          "groupType": "functional",
+          "position": "1_2"
+        },
+        {
+          "titleShort": "→",
+          "titleLong": "Right Arrow",
+          "linuxKeyCodeName": "KEY_RIGHT",
+          "hidId": 78,
+          "hidCode": "0x004f",
+          "groupType": "functional ar",
+          "position": "3_0",
+          "languages": [
+            {
+              "languageId": 1,
+              "valueOriginal": "→"
+            }
+          ]
+        },
+        {
+          "titleShort": "←",
+          "titleLong": "Left Arrow",
+          "linuxKeyCodeName": "KEY_LEFT",
+          "hidId": 79,
+          "hidCode": "0x0050",
+          "groupType": "functional ar",
+          "position": "1_0",
+          "languages": [
+            {
+              "languageId": 1,
+              "valueOriginal": "←"
+            }
+          ]
+        },
+        {
+          "titleShort": "↓",
+          "titleLong": "Down Arrow",
+          "linuxKeyCodeName": "KEY_DOWN",
+          "hidId": 80,
+          "hidCode": "0x0051",
+          "groupType": "functional ar",
+          "position": "2_0",
+          "languages": [
+            {
+              "languageId": 1,
+              "valueOriginal": "↓"
+            }
+          ]
+        },
+        {
+          "titleShort": "↑",
+          "titleLong": "Up Arrow",
+          "linuxKeyCodeName": "KEY_UP",
+          "hidId": 81,
+          "hidCode": "0x0052",
+          "groupType": "functional ar",
+          "position": "0_0",
+          "languages": [
+            {
+              "languageId": 1,
+              "valueOriginal": "↑"
+            }
+          ]
+        },
+        {
+          "titleShort": "Num",
+          "titleLong": "Num Lock and Clear",
+          "linuxKeyCodeName": "KEY_NUMLOCK",
+          "hidId": 82,
+          "hidCode": "0x0053",
+          "groupType": "numpad"
+        },
+        {
+          "titleShort": "Num /",
+          "titleLong": "Keypad /",
+          "linuxKeyCodeName": "KEY_KPSLASH",
+          "hidId": 83,
+          "hidCode": "0x0054",
+          "groupType": "numpad"
+        },
+        {
+          "titleShort": "Num *",
+          "titleLong": "Keypad *",
+          "linuxKeyCodeName": "KEY_KPASTERISK",
+          "hidId": 84,
+          "hidCode": "0x0055",
+          "groupType": "numpad"
+        },
+        {
+          "titleShort": "Num -",
+          "titleLong": "Keypad -",
+          "linuxKeyCodeName": "KEY_KPMINUS",
+          "hidId": 85,
+          "hidCode": "0x0056",
+          "groupType": "numpad"
+        },
+        {
+          "titleShort": "Num +",
+          "titleLong": "Keypad +",
+          "linuxKeyCodeName": "KEY_KPPLUS",
+          "hidId": 86,
+          "hidCode": "0x0057",
+          "groupType": "numpad"
+        },
+        {
+          "titleShort": "Num Ent",
+          "titleLong": "Keypad Enter",
+          "linuxKeyCodeName": "KEY_KPENTER",
+          "hidId": 87,
+          "hidCode": "0x0058",
+          "groupType": "numpad"
+        },
+        {
+          "titleShort": "Num 1",
+          "titleLong": "Keypad 1 and End",
+          "linuxKeyCodeName": "KEY_KP1",
+          "hidId": 88,
+          "hidCode": "0x0059",
+          "groupType": "numpad"
+        },
+        {
+          "titleShort": "Num 2",
+          "titleLong": "Keypad 2 and Down Arrow",
+          "linuxKeyCodeName": "KEY_KP2",
+          "hidId": 89,
+          "hidCode": "0x005a",
+          "groupType": "numpad"
+        },
+        {
+          "titleShort": "Num 3",
+          "titleLong": "Keypad 3 and PageDn",
+          "linuxKeyCodeName": "KEY_KP3",
+          "hidId": 90,
+          "hidCode": "0x005b",
+          "groupType": "numpad"
+        },
+        {
+          "titleShort": "Num 4",
+          "titleLong": "Keypad 4 and Left Arrow",
+          "linuxKeyCodeName": "KEY_KP4",
+          "hidId": 91,
+          "hidCode": "0x005c",
+          "groupType": "numpad"
+        },
+        {
+          "titleShort": "Num 5",
+          "titleLong": "Keypad 5",
+          "linuxKeyCodeName": "KEY_KP5",
+          "hidId": 92,
+          "hidCode": "0x005d",
+          "groupType": "numpad"
+        },
+        {
+          "titleShort": "Num 6",
+          "titleLong": "Keypad 6 and Right Arrow",
+          "linuxKeyCodeName": "KEY_KP6",
+          "hidId": 93,
+          "hidCode": "0x005e",
+          "groupType": "numpad"
+        },
+        {
+          "titleShort": "Num 7",
+          "titleLong": "Keypad 7 and Home",
+          "linuxKeyCodeName": "KEY_KP7",
+          "hidId": 94,
+          "hidCode": "0x005f",
+          "groupType": "numpad"
+        },
+        {
+          "titleShort": "Num 8",
+          "titleLong": "Keypad 8 and Up Arrow",
+          "linuxKeyCodeName": "KEY_KP8",
+          "hidId": 95,
+          "hidCode": "0x0060",
+          "groupType": "numpad"
+        },
+        {
+          "titleShort": "Num 9",
+          "titleLong": "Keypad 9 and Page Up",
+          "linuxKeyCodeName": "KEY_KP9",
+          "hidId": 96,
+          "hidCode": "0x0061",
+          "groupType": "numpad"
+        },
+        {
+          "titleShort": "Num 0",
+          "titleLong": "Keypad 0 and Insert",
+          "linuxKeyCodeName": "KEY_KP0",
+          "hidId": 97,
+          "hidCode": "0x0062",
+          "groupType": "numpad"
+        },
+        {
+          "titleShort": "Num Del",
+          "titleLong": "Keypad . and Delete",
+          "linuxKeyCodeName": "KEY_KPDOT",
+          "hidId": 98,
+          "hidCode": "0x0063",
+          "groupType": "numpad"
+        },
+        {
+          "titleShort": "\\",
+          "titleLong": "Non-US \\ and |",
+          "linuxKeyCodeName": "KEY_102ND",
+          "hidId": 99,
+          "hidCode": "0x0064",
+          "groupType": "specialSymbol"
+        },
+        {
+          "titleShort": "App",
+          "titleLong": "Application",
+          "linuxKeyCodeName": "KEY_COMPOSE",
+          "hidId": 100,
+          "hidCode": "0x0065"
+        },
+        {
+          "titleShort": "PWR",
+          "titleLong": "Power",
+          "linuxKeyCodeName": "KEY_POWER",
+          "hidId": 101,
+          "hidCode": "0x0066",
+          "groupType": "functional",
+          "position": "3_3"
+        },
+        {
+          "titleShort": "Num =",
+          "titleLong": "Keypad  =",
+          "linuxKeyCodeName": "KEY_KPEQUAL",
+          "hidId": 102,
+          "hidCode": "0x0067",
+          "groupType": "numpad"
+        },
+        {
+          "titleShort": "F13",
+          "titleLong": "F13",
+          "linuxKeyCodeName": "KEY_F13",
+          "hidId": 103,
+          "hidCode": "0x0068",
+          "groupType": "functional f"
+        },
+        {
+          "titleShort": "F14",
+          "titleLong": "F14",
+          "linuxKeyCodeName": "KEY_F14",
+          "hidId": 104,
+          "hidCode": "0x0069",
+          "groupType": "functional f"
+        },
+        {
+          "titleShort": "F15",
+          "titleLong": "F15",
+          "linuxKeyCodeName": "KEY_F15",
+          "hidId": 105,
+          "hidCode": "0x006a",
+          "groupType": "functional f"
+        },
+        {
+          "titleShort": "F16",
+          "titleLong": "F16",
+          "linuxKeyCodeName": "KEY_F16",
+          "hidId": 106,
+          "hidCode": "0x006b",
+          "groupType": "functional f"
+        },
+        {
+          "titleShort": "F17",
+          "titleLong": "F17",
+          "linuxKeyCodeName": "KEY_F17",
+          "hidId": 107,
+          "hidCode": "0x006c",
+          "groupType": "functional f"
+        },
+        {
+          "titleShort": "F18",
+          "titleLong": "F18",
+          "linuxKeyCodeName": "KEY_F18",
+          "hidId": 108,
+          "hidCode": "0x006d",
+          "groupType": "functional f"
+        },
+        {
+          "titleShort": "F19",
+          "titleLong": "F19",
+          "linuxKeyCodeName": "KEY_F19",
+          "hidId": 109,
+          "hidCode": "0x006e",
+          "groupType": "functional f"
+        },
+        {
+          "titleShort": "F20",
+          "titleLong": "F20",
+          "linuxKeyCodeName": "KEY_F20",
+          "hidId": 110,
+          "hidCode": "0x006f",
+          "groupType": "functional f"
+        },
+        {
+          "titleShort": "F21",
+          "titleLong": "F21",
+          "linuxKeyCodeName": "KEY_F21",
+          "hidId": 111,
+          "hidCode": "0x0070",
+          "groupType": "functional f"
+        },
+        {
+          "titleShort": "F22",
+          "titleLong": "F22",
+          "linuxKeyCodeName": "KEY_F22",
+          "hidId": 112,
+          "hidCode": "0x0071",
+          "groupType": "functional f"
+        },
+        {
+          "titleShort": "F23",
+          "titleLong": "F23",
+          "linuxKeyCodeName": "KEY_F23",
+          "hidId": 113,
+          "hidCode": "0x0072",
+          "groupType": "functional f"
+        },
+        {
+          "titleShort": "F24",
+          "titleLong": "F24",
+          "linuxKeyCodeName": "KEY_F24",
+          "hidId": 114,
+          "hidCode": "0x0073",
+          "groupType": "functional f"
+        },
+        {
+          "titleShort": "Execute",
+          "titleLong": "Execute",
+          "linuxKeyCodeName": "KEY_OPEN",
+          "hidId": 115,
+          "hidCode": "0x0074"
+        },
+        {
+          "titleShort": "Help",
+          "titleLong": "Help",
+          "linuxKeyCodeName": "KEY_HELP",
+          "hidId": 116,
+          "hidCode": "0x0075"
+        },
+        {
+          "titleShort": "Menu",
+          "titleLong": "Menu",
+          "linuxKeyCodeName": "KEY_PROPS",
+          "hidId": 117,
+          "hidCode": "0x0076"
+        },
+        {
+          "titleShort": "Select",
+          "titleLong": "Select",
+          "linuxKeyCodeName": "KEY_FRONT",
+          "hidId": 118,
+          "hidCode": "0x0077"
+        },
+        {
+          "titleShort": "Stop",
+          "titleLong": "Stop",
+          "linuxKeyCodeName": "KEY_STOP",
+          "hidId": 119,
+          "hidCode": "0x0078"
+        },
+        {
+          "titleShort": "Again",
+          "titleLong": "Again",
+          "linuxKeyCodeName": "KEY_AGAIN",
+          "hidId": 120,
+          "hidCode": "0x0079"
+        },
+        {
+          "titleShort": "Undo",
+          "titleLong": "Undo",
+          "linuxKeyCodeName": "KEY_UNDO",
+          "hidId": 121,
+          "hidCode": "0x007a"
+        },
+        {
+          "titleShort": "Cut",
+          "titleLong": "Cut",
+          "linuxKeyCodeName": "KEY_CUT",
+          "hidId": 122,
+          "hidCode": "0x007b"
+        },
+        {
+          "titleShort": "Copy",
+          "titleLong": "Copy",
+          "linuxKeyCodeName": "KEY_COPY",
+          "hidId": 123,
+          "hidCode": "0x007c"
+        },
+        {
+          "titleShort": "Paste",
+          "titleLong": "Paste",
+          "linuxKeyCodeName": "KEY_PASTE",
+          "hidId": 124,
+          "hidCode": "0x007d"
+        },
+        {
+          "titleShort": "Find",
+          "titleLong": "Find",
+          "linuxKeyCodeName": "KEY_FIND",
+          "hidId": 125,
+          "hidCode": "0x007e"
+        },
+        {
+          "titleShort": "Mute",
+          "titleLong": "Mute",
+          "linuxKeyCodeName": "KEY_MUTE",
+          "hidId": 126,
+          "hidCode": "0x007f"
+        },
+        {
+          "titleShort": "vup",
+          "titleLong": "Volume Up",
+          "linuxKeyCodeName": "KEY_VOLUMEUP",
+          "hidId": 127,
+          "hidCode": "0x0080"
+        },
+        {
+          "titleShort": "vdown",
+          "titleLong": "Volume Down",
+          "linuxKeyCodeName": "KEY_VOLUMEDOWN",
+          "hidId": 128,
+          "hidCode": "0x0081"
+        },
+        {
+          "titleShort": "LCL",
+          "titleLong": "Locking Caps Lock",
+          "linuxKeyCodeName": "",
+          "hidId": 129,
+          "hidCode": "0x0082"
+        },
+        {
+          "titleShort": "LNL",
+          "titleLong": "Keyboard Locking Num Lock",
+          "linuxKeyCodeName": "",
+          "hidId": 130,
+          "hidCode": "0x0083"
+        },
+        {
+          "titleShort": "LSL",
+          "titleLong": "Keyboard Locking Scroll Lock",
+          "linuxKeyCodeName": "",
+          "hidId": 131,
+          "hidCode": "0x0084"
+        },
+        {
+          "titleShort": "Comma",
+          "titleLong": "Comma",
+          "linuxKeyCodeName": "KEY_KPCOMMA",
+          "hidId": 132,
+          "hidCode": "0x0085"
+        },
+        {
+          "titleShort": "=",
+          "titleLong": "Equal Sign",
+          "linuxKeyCodeName": "",
+          "hidId": 133,
+          "hidCode": "0x0086"
+        },
+        {
+          "titleShort": "Int1",
+          "titleLong": "International1",
+          "linuxKeyCodeName": "KEY_RO",
+          "hidId": 134,
+          "hidCode": "0x0087"
+        },
+        {
+          "titleShort": "Int2",
+          "titleLong": "International2",
+          "linuxKeyCodeName": "KEY_KATAKANAHIRAGANA",
+          "hidId": 135,
+          "hidCode": "0x0088"
+        },
+        {
+          "titleShort": "Int3",
+          "titleLong": "International3",
+          "linuxKeyCodeName": "KEY_YEN",
+          "hidId": 136,
+          "hidCode": "0x0089"
+        },
+        {
+          "titleShort": "Int4",
+          "titleLong": "International4",
+          "linuxKeyCodeName": "KEY_HENKAN",
+          "hidId": 137,
+          "hidCode": "0x008a"
+        },
+        {
+          "titleShort": "Int5",
+          "titleLong": "International5",
+          "linuxKeyCodeName": "KEY_MUHENKAN",
+          "hidId": 138,
+          "hidCode": "0x008b"
+        },
+        {
+          "titleShort": "Int6",
+          "titleLong": "International6",
+          "linuxKeyCodeName": "KEY_KPJPCOMMA",
+          "hidId": 139,
+          "hidCode": "0x008c"
+        },
+        {
+          "titleShort": "Int7",
+          "titleLong": "International7",
+          "linuxKeyCodeName": "",
+          "hidId": 140,
+          "hidCode": "0x008d"
+        },
+        {
+          "titleShort": "Int8",
+          "titleLong": "International8",
+          "linuxKeyCodeName": "",
+          "hidId": 141,
+          "hidCode": "0x008e"
+        },
+        {
+          "titleShort": "Int9",
+          "titleLong": "International9",
+          "linuxKeyCodeName": "",
+          "hidId": 142,
+          "hidCode": "0x008f"
+        },
+        {
+          "titleShort": "LANG1",
+          "titleLong": "LANG1",
+          "linuxKeyCodeName": "KEY_HANGEUL",
+          "hidId": 143,
+          "hidCode": "0x0090"
+        },
+        {
+          "titleShort": "LANG2",
+          "titleLong": "LANG2",
+          "linuxKeyCodeName": "KEY_HANJA",
+          "hidId": 144,
+          "hidCode": "0x0091"
+        },
+        {
+          "titleShort": "LANG3",
+          "titleLong": "LANG3",
+          "linuxKeyCodeName": "KEY_KATAKANA",
+          "hidId": 145,
+          "hidCode": "0x0092"
+        },
+        {
+          "titleShort": "LANG4",
+          "titleLong": "LANG4",
+          "linuxKeyCodeName": "KEY_HIRAGANA",
+          "hidId": 146,
+          "hidCode": "0x0093"
+        },
+        {
+          "titleShort": "LANG5",
+          "titleLong": "LANG5",
+          "linuxKeyCodeName": "KEY_ZENKAKUHANKAKU",
+          "hidId": 147,
+          "hidCode": "0x0094"
+        },
+        {
+          "titleShort": "LANG6",
+          "titleLong": "LANG6",
+          "linuxKeyCodeName": "",
+          "hidId": 148,
+          "hidCode": "0x0095"
+        },
+        {
+          "titleShort": "LANG7",
+          "titleLong": "LANG7",
+          "linuxKeyCodeName": "",
+          "hidId": 149,
+          "hidCode": "0x0096"
+        },
+        {
+          "titleShort": "LANG8",
+          "titleLong": "LANG8",
+          "linuxKeyCodeName": "",
+          "hidId": 150,
+          "hidCode": "0x0097"
+        },
+        {
+          "titleShort": "LANG9",
+          "titleLong": "LANG9",
+          "linuxKeyCodeName": "",
+          "hidId": 151,
+          "hidCode": "0x0098"
+        },
+        {
+          "titleShort": "Al Er",
+          "titleLong": "Alternate Erase",
+          "linuxKeyCodeName": "",
+          "hidId": 152,
+          "hidCode": "0x0099"
+        },
+        {
+          "titleShort": "SysReq",
+          "titleLong": "SysReq/Attention",
+          "linuxKeyCodeName": "",
+          "hidId": 153,
+          "hidCode": "0x009a"
+        },
+        {
+          "titleShort": "Cancel",
+          "titleLong": "Cancel",
+          "linuxKeyCodeName": "",
+          "hidId": 154,
+          "hidCode": "0x009b"
+        },
+        {
+          "titleShort": "Clear",
+          "titleLong": "Clear",
+          "linuxKeyCodeName": "",
+          "hidId": 155,
+          "hidCode": "0x009c"
+        },
+        {
+          "titleShort": "Prior",
+          "titleLong": "Prior",
+          "linuxKeyCodeName": "",
+          "hidId": 156,
+          "hidCode": "0x009d"
+        },
+        {
+          "titleShort": "Return",
+          "titleLong": "Return",
+          "linuxKeyCodeName": "",
+          "hidId": 157,
+          "hidCode": "0x0096e"
+        },
+        {
+          "titleShort": "Separator",
+          "titleLong": "Separator",
+          "linuxKeyCodeName": "",
+          "hidId": 158,
+          "hidCode": "0x009f"
+        },
+        {
+          "titleShort": "Out",
+          "titleLong": "Out",
+          "linuxKeyCodeName": "",
+          "hidId": 159,
+          "hidCode": "0x00a0"
+        },
+        {
+          "titleShort": "Oper",
+          "titleLong": "Oper",
+          "linuxKeyCodeName": "",
+          "hidId": 160,
+          "hidCode": "0x00a1"
+        },
+        {
+          "titleShort": "Again",
+          "titleLong": "Clear/Again",
+          "linuxKeyCodeName": "",
+          "hidId": 161,
+          "hidCode": "0x00a2"
+        },
+        {
+          "titleShort": "CrSel",
+          "titleLong": "CrSel/Props",
+          "linuxKeyCodeName": "",
+          "hidId": 162,
+          "hidCode": "0x00a3"
+        },
+        {
+          "titleShort": "ExSel",
+          "titleLong": "ExSel",
+          "linuxKeyCodeName": "",
+          "hidId": 163,
+          "hidCode": "0x00a4"
+        },
+        {
+          "titleShort": "00",
+          "titleLong": "Keypad 00",
+          "linuxKeyCodeName": "",
+          "hidId": 164,
+          "hidCode": "0x00b0"
+        },
+        {
+          "titleShort": "000",
+          "titleLong": "Keypad 000",
+          "linuxKeyCodeName": "",
+          "hidId": 165,
+          "hidCode": "0x00b1"
+        },
+        {
+          "titleShort": "Thou Sep",
+          "titleLong": "Keypad Thousands Separator",
+          "linuxKeyCodeName": "",
+          "hidId": 166,
+          "hidCode": "0x00b2"
+        },
+        {
+          "titleShort": "Dec Sep",
+          "titleLong": "Keypad Decimal Separator",
+          "linuxKeyCodeName": "",
+          "hidId": 167,
+          "hidCode": "0x00b3"
+        },
+        {
+          "titleShort": "Cur Unit",
+          "titleLong": "Keypad Currency Unit",
+          "linuxKeyCodeName": "",
+          "hidId": 168,
+          "hidCode": "0x00b4"
+        },
+        {
+          "titleShort": "Cur SUnit",
+          "titleLong": "Keypad Currency Sub-unit",
+          "linuxKeyCodeName": "",
+          "hidId": 169,
+          "hidCode": "0x00b5"
+        },
+        {
+          "titleShort": "(",
+          "titleLong": "Keypad (",
+          "linuxKeyCodeName": "KEY_KPLEFTPAREN",
+          "hidId": 170,
+          "hidCode": "0x00b6"
+        },
+        {
+          "titleShort": ")",
+          "titleLong": "Keypad )",
+          "linuxKeyCodeName": "KEY_KPRIGHTPAREN",
+          "hidId": 171,
+          "hidCode": "0x00b7"
+        },
+        {
+          "titleShort": "{",
+          "titleLong": "Keypad {",
+          "linuxKeyCodeName": "",
+          "hidId": 172,
+          "hidCode": "0x00b8"
+        },
+        {
+          "titleShort": "}",
+          "titleLong": "Keypad }",
+          "linuxKeyCodeName": "",
+          "hidId": 173,
+          "hidCode": "0x00b9"
+        },
+        {
+          "titleShort": "Tab",
+          "titleLong": "Keypad Tab",
+          "linuxKeyCodeName": "",
+          "hidId": 174,
+          "hidCode": "0x00ba"
+        },
+        {
+          "titleShort": "BKSPS",
+          "titleLong": "Keypad Backspace",
+          "linuxKeyCodeName": "",
+          "hidId": 175,
+          "hidCode": "0x00bb",
+          "languages": [
+            {
+              "languageId": 1,
+              "valueOriginal": "backspace"
+            }
+          ]
+        },
+        {
+          "titleShort": "A",
+          "titleLong": "Keypad A",
+          "linuxKeyCodeName": "",
+          "hidId": 176,
+          "hidCode": "0x00bc"
+        },
+        {
+          "titleShort": "B",
+          "titleLong": "Keypad B",
+          "linuxKeyCodeName": "",
+          "hidId": 177,
+          "hidCode": "0x00bd"
+        },
+        {
+          "titleShort": "C",
+          "titleLong": "Keypad C",
+          "linuxKeyCodeName": "",
+          "hidId": 178,
+          "hidCode": "0x00be"
+        },
+        {
+          "titleShort": "D",
+          "titleLong": "Keypad D",
+          "linuxKeyCodeName": "",
+          "hidId": 179,
+          "hidCode": "0x00bf"
+        },
+        {
+          "titleShort": "E",
+          "titleLong": "Keypad E",
+          "linuxKeyCodeName": "",
+          "hidId": 180,
+          "hidCode": "0x00c0"
+        },
+        {
+          "titleShort": "F",
+          "titleLong": "Keypad F",
+          "linuxKeyCodeName": "",
+          "hidId": 181,
+          "hidCode": "0x00c1"
+        },
+        {
+          "titleShort": "XOR",
+          "titleLong": "Keypad XOR",
+          "linuxKeyCodeName": "",
+          "hidId": 182,
+          "hidCode": "0x00c2"
+        },
+        {
+          "titleShort": "^",
+          "titleLong": "Keypad ^",
+          "linuxKeyCodeName": "",
+          "hidId": 183,
+          "hidCode": "0x00c3"
+        },
+        {
+          "titleShort": "%",
+          "titleLong": "Keypad %",
+          "linuxKeyCodeName": "",
+          "hidId": 184,
+          "hidCode": "0x00c4"
+        },
+        {
+          "titleShort": "<",
+          "titleLong": "Keypad <",
+          "linuxKeyCodeName": "",
+          "hidId": 185,
+          "hidCode": "0x00c5"
+        },
+        {
+          "titleShort": ">",
+          "titleLong": "Keypad >",
+          "linuxKeyCodeName": "",
+          "hidId": 186,
+          "hidCode": "0x00c6"
+        },
+        {
+          "titleShort": "&",
+          "titleLong": "Keypad &",
+          "linuxKeyCodeName": "",
+          "hidId": 187,
+          "hidCode": "0x00c7"
+        },
+        {
+          "titleShort": "&&",
+          "titleLong": "Keypad &&",
+          "linuxKeyCodeName": "",
+          "hidId": 188,
+          "hidCode": "0x00c8"
+        },
+        {
+          "titleShort": "|",
+          "titleLong": "Keypad |",
+          "linuxKeyCodeName": "",
+          "hidId": 189,
+          "hidCode": "0x00c9"
+        },
+        {
+          "titleShort": "||",
+          "titleLong": "Keypad ||",
+          "linuxKeyCodeName": "",
+          "hidId": 190,
+          "hidCode": "0x00ca"
+        },
+        {
+          "titleShort": ":",
+          "titleLong": "Keypad :",
+          "linuxKeyCodeName": "",
+          "hidId": 191,
+          "hidCode": "0x00cb"
+        },
+        {
+          "titleShort": "#",
+          "titleLong": "Keypad #",
+          "linuxKeyCodeName": "",
+          "hidId": 192,
+          "hidCode": "0x00cc"
+        },
+        {
+          "titleShort": "Space",
+          "titleLong": "Keypad Space",
+          "linuxKeyCodeName": "",
+          "hidId": 193,
+          "hidCode": "0x00cd"
+        },
+        {
+          "titleShort": "@",
+          "titleLong": "Keypad @",
+          "linuxKeyCodeName": "",
+          "hidId": 194,
+          "hidCode": "0x00ce"
+        },
+        {
+          "titleShort": "!",
+          "titleLong": "Keypad !",
+          "linuxKeyCodeName": "",
+          "hidId": 195,
+          "hidCode": "0x00cf"
+        },
+        {
+          "titleShort": "M Sto",
+          "titleLong": "Keypad Memory Store",
+          "linuxKeyCodeName": "",
+          "hidId": 196,
+          "hidCode": "0x00d0"
+        },
+        {
+          "titleShort": "M Reca",
+          "titleLong": "Keypad Memory Recall",
+          "linuxKeyCodeName": "",
+          "hidId": 197,
+          "hidCode": "0x00d1"
+        },
+        {
+          "titleShort": "M Clr",
+          "titleLong": "Keypad Memory Clear",
+          "linuxKeyCodeName": "",
+          "hidId": 198,
+          "hidCode": "0x00d2"
+        },
+        {
+          "titleShort": "M Add",
+          "titleLong": "Keypad Memory Add",
+          "linuxKeyCodeName": "",
+          "hidId": 199,
+          "hidCode": "0x00d3"
+        },
+        {
+          "titleShort": "M Subt",
+          "titleLong": "Keypad Memory Subtract",
+          "linuxKeyCodeName": "",
+          "hidId": 200,
+          "hidCode": "0x00d4"
+        },
+        {
+          "titleShort": "M Mult",
+          "titleLong": "Keypad Memory Multiply",
+          "linuxKeyCodeName": "",
+          "hidId": 201,
+          "hidCode": "0x00d5"
+        },
+        {
+          "titleShort": "M Div",
+          "titleLong": "Keypad Memory Divide",
+          "linuxKeyCodeName": "",
+          "hidId": 202,
+          "hidCode": "0x00d6"
+        },
+        {
+          "titleShort": "+/-",
+          "titleLong": "Keypad +/-",
+          "linuxKeyCodeName": "",
+          "hidId": 203,
+          "hidCode": "0x00d7"
+        },
+        {
+          "titleShort": "Clear",
+          "titleLong": "Keypad Clear",
+          "linuxKeyCodeName": "",
+          "hidId": 204,
+          "hidCode": "0x00d8"
+        },
+        {
+          "titleShort": "Clr Entr",
+          "titleLong": "Keypad Clear Entry",
+          "linuxKeyCodeName": "",
+          "hidId": 205,
+          "hidCode": "0x00d9"
+        },
+        {
+          "titleShort": "Binary",
+          "titleLong": "Keypad Binary",
+          "linuxKeyCodeName": "",
+          "hidId": 206,
+          "hidCode": "0x00da"
+        },
+        {
+          "titleShort": "Octal",
+          "titleLong": "Keypad Octal",
+          "linuxKeyCodeName": "",
+          "hidId": 207,
+          "hidCode": "0x00db"
+        },
+        {
+          "titleShort": "Decimal",
+          "titleLong": "Keypad Decimal",
+          "linuxKeyCodeName": "",
+          "hidId": 208,
+          "hidCode": "0x00dc"
+        },
+        {
+          "titleShort": "Hexadecimal",
+          "titleLong": "Keypad Hexadecimal",
+          "linuxKeyCodeName": "",
+          "hidId": 209,
+          "hidCode": "0x00dd"
+        },
+        {
+          "titleShort": "L ctrl",
+          "titleLong": "L ctrl",
+          "linuxKeyCodeName": "KEY_LEFTCTRL",
+          "hidId": 210,
+          "hidCode": "0x00e0",
+          "groupType": "functional",
+          "position": "0_1",
+          "languages": [
+            {
+              "languageId": 1,
+              "valueOriginal": "ctrl"
+            }
+          ]
+        },
+        {
+          "titleShort": "L shft",
+          "titleLong": "Left Shift",
+          "linuxKeyCodeName": "KEY_LEFTSHIFT",
+          "hidId": 211,
+          "hidCode": "0x00e1",
+          "groupType": "functional",
+          "position": "0_2",
+          "languages": [
+            {
+              "languageId": 1,
+              "valueOriginal": "shift"
+            }
+          ]
+        },
+        {
+          "titleShort": "L alt",
+          "titleLong": "Left Alt",
+          "linuxKeyCodeName": "KEY_LEFTALT",
+          "hidId": 212,
+          "hidCode": "0x00e2",
+          "groupType": "functional",
+          "position": "0_0",
+          "languages": [
+            {
+              "languageId": 1,
+              "valueOriginal": "alt"
+            }
+          ]
+        },
+        {
+          "titleShort": "L gui",
+          "titleLong": "L GUI",
+          "linuxKeyCodeName": "KEY_LEFTMETA",
+          "hidId": 213,
+          "hidCode": "0x00e3",
+          "groupType": "functional",
+          "position": "0_3",
+          "languages": [
+            {
+              "languageId": 1,
+              "valueOriginal": "L win"
+            }
+          ]
+        },
+        {
+          "titleShort": "R ctrl",
+          "titleLong": "R ctrl",
+          "linuxKeyCodeName": "KEY_RIGHTCTRL",
+          "hidId": 214,
+          "hidCode": "0x00e4",
+          "groupType": "functional",
+          "position": "5_1"
+        },
+        {
+          "titleShort": "R shft",
+          "titleLong": "Right Shift",
+          "linuxKeyCodeName": "KEY_RIGHTSHIFT",
+          "hidId": 215,
+          "hidCode": "0x00e5",
+          "groupType": "functional",
+          "position": "5_2"
+        },
+        {
+          "titleShort": "R alt",
+          "titleLong": "Right Alt",
+          "linuxKeyCodeName": "KEY_RIGHTALT",
+          "hidId": 216,
+          "hidCode": "0x00e6",
+          "groupType": "functional",
+          "position": "5_0"
+        },
+        {
+          "titleShort": "R gui",
+          "titleLong": "R GUI",
+          "linuxKeyCodeName": "KEY_RIGHTMETA",
+          "hidId": 217,
+          "hidCode": "0x00e7",
+          "groupType": "functional",
+          "position": "5_3",
+          "languages": [
+            {
+              "languageId": 1,
+              "valueOriginal": "R win"
+            }
+          ]
+        },
+        {
+          "titleShort": "PLAYPAUSE",
+          "titleLong": "Media PLAYPAUSE",
+          "linuxKeyCodeName": "KEY_PLAYPAUSE",
+          "hidId": 218,
+          "hidCode": "0x00e8"
+        },
+        {
+          "titleShort": "STOPCD",
+          "titleLong": "Media STOPCD",
+          "linuxKeyCodeName": "KEY_STOPCD",
+          "hidId": 219,
+          "hidCode": "0x00e9"
+        },
+        {
+          "titleShort": "PREVIOUSSONG",
+          "titleLong": "Media PREVIOUSSONG",
+          "linuxKeyCodeName": "KEY_PREVIOUSSONG",
+          "hidId": 220,
+          "hidCode": "0x00ea",
+          "groupType": "media"
+        },
+        {
+          "titleShort": "NEXTSONG",
+          "titleLong": "Media NEXTSONG",
+          "linuxKeyCodeName": "KEY_NEXTSONG",
+          "hidId": 221,
+          "hidCode": "0x00eb",
+          "groupType": "media"
+        },
+        {
+          "titleShort": "EJECTCD",
+          "titleLong": "Media EJECTCD",
+          "linuxKeyCodeName": "KEY_EJECTCD",
+          "hidId": 222,
+          "hidCode": "0x00ec"
+        },
+        {
+          "titleShort": "VOLUMEUP",
+          "titleLong": "Media VOLUMEUP",
+          "linuxKeyCodeName": "KEY_VOLUMEUP",
+          "hidId": 223,
+          "hidCode": "0x00ed"
+        },
+        {
+          "titleShort": "VOLUMEDOWN",
+          "titleLong": "Media VOLUMEDOWN",
+          "linuxKeyCodeName": "KEY_VOLUMEDOWN",
+          "hidId": 224,
+          "hidCode": "0x00ee"
+        },
+        {
+          "titleShort": "MUTE",
+          "titleLong": "Media MUTE",
+          "linuxKeyCodeName": "KEY_MUTE",
+          "hidId": 225,
+          "hidCode": "0x00ef"
+        },
+        {
+          "titleShort": "WWW",
+          "titleLong": "Media WWW",
+          "linuxKeyCodeName": "KEY_WWW",
+          "hidId": 226,
+          "hidCode": "0x00f0"
+        },
+        {
+          "titleShort": "BACK",
+          "titleLong": "Media BACK",
+          "linuxKeyCodeName": "KEY_BACK",
+          "hidId": 227,
+          "hidCode": "0x00f1"
+        },
+        {
+          "titleShort": "FORWARD",
+          "titleLong": "Media FORWARD",
+          "linuxKeyCodeName": "KEY_FORWARD",
+          "hidId": 228,
+          "hidCode": "0x00f2"
+        },
+        {
+          "titleShort": "STOP",
+          "titleLong": "Media STOP",
+          "linuxKeyCodeName": "KEY_STOP",
+          "hidId": 229,
+          "hidCode": "0x00f3"
+        },
+        {
+          "titleShort": "FIND",
+          "titleLong": "Media FIND",
+          "linuxKeyCodeName": "KEY_FIND",
+          "hidId": 230,
+          "hidCode": "0x00f4"
+        },
+        {
+          "titleShort": "SCROLLUP",
+          "titleLong": "Media SCROLLUP",
+          "linuxKeyCodeName": "KEY_SCROLLUP",
+          "hidId": 231,
+          "hidCode": "0x00f5"
+        },
+        {
+          "titleShort": "SCROLLDOWN",
+          "titleLong": "Media SCROLLDOWN",
+          "linuxKeyCodeName": "KEY_SCROLLDOWN",
+          "hidId": 232,
+          "hidCode": "0x00f6"
+        },
+        {
+          "titleShort": "EDIT",
+          "titleLong": "Media EDIT",
+          "linuxKeyCodeName": "KEY_EDIT",
+          "hidId": 233,
+          "hidCode": "0x00f7"
+        },
+        {
+          "titleShort": "SLEEP",
+          "titleLong": "Media SLEEP",
+          "linuxKeyCodeName": "KEY_SLEEP",
+          "hidId": 234,
+          "hidCode": "0x00f8"
+        },
+        {
+          "titleShort": "COFFEE",
+          "titleLong": "Media COFFEE",
+          "linuxKeyCodeName": "KEY_COFFEE",
+          "hidId": 235,
+          "hidCode": "0x00f9"
+        },
+        {
+          "titleShort": "REFRESH",
+          "titleLong": "Media REFRESH",
+          "linuxKeyCodeName": "KEY_REFRESH",
+          "hidId": 236,
+          "hidCode": "0x00fa"
+        },
+        {
+          "titleShort": "CALC",
+          "titleLong": "Media CALC",
+          "linuxKeyCodeName": "KEY_CALC",
+          "hidId": 237,
+          "hidCode": "0x00fb"
+        }
+      ]
+    },
+    {
+      "hidPageNumber": "0x01",
+      "title": "HID Generic Desktop Page 0x01",
+      "buttons": [
+        {
+          "titleShort": "S pwr d",
+          "titleLong": "System Power Down",
+          "linuxKeyCodeName": "KEY_POWER",
+          "hidId": 1000,
+          "hidCode": "0x0081"
+        },
+        {
+          "titleShort": "S slp",
+          "titleLong": "System Sleep",
+          "linuxKeyCodeName": "KEY_SLEEP",
+          "hidId": 1001,
+          "hidCode": "0x0082"
+        },
+        {
+          "titleShort": "S wk up",
+          "titleLong": "System Wake Up",
+          "linuxKeyCodeName": "KEY_WAKEUP",
+          "hidId": 1002,
+          "hidCode": "0x0083"
+        },
+        {
+          "titleShort": "S cnt m",
+          "titleLong": "System Context Menu",
+          "linuxKeyCodeName": "",
+          "hidId": 1003,
+          "hidCode": "0x0084"
+        },
+        {
+          "titleShort": "S main m",
+          "titleLong": "System Main Menu",
+          "linuxKeyCodeName": "",
+          "hidId": 1004,
+          "hidCode": "0x0085"
+        },
+        {
+          "titleShort": "S app m",
+          "titleLong": "System App Menu",
+          "linuxKeyCodeName": "",
+          "hidId": 1005,
+          "hidCode": "0x0086"
+        },
+        {
+          "titleShort": "S menu h",
+          "titleLong": "System Menu Help",
+          "linuxKeyCodeName": "",
+          "hidId": 1006,
+          "hidCode": "0x0087"
+        },
+        {
+          "titleShort": "S menu ext",
+          "titleLong": "System Menu Exit",
+          "linuxKeyCodeName": "",
+          "hidId": 1007,
+          "hidCode": "0x0088"
+        },
+        {
+          "titleShort": "S menu sel",
+          "titleLong": "System Menu Select",
+          "linuxKeyCodeName": "",
+          "hidId": 1008,
+          "hidCode": "0x0089"
+        },
+        {
+          "titleShort": "S menu r",
+          "titleLong": "System Menu Right",
+          "linuxKeyCodeName": "",
+          "hidId": 1009,
+          "hidCode": "0x008a"
+        },
+        {
+          "titleShort": "S menu l",
+          "titleLong": "System Menu Left",
+          "linuxKeyCodeName": "",
+          "hidId": 1010,
+          "hidCode": "0x008b"
+        },
+        {
+          "titleShort": "S menu up",
+          "titleLong": "System Menu Up",
+          "linuxKeyCodeName": "",
+          "hidId": 1011,
+          "hidCode": "0x008c"
+        },
+        {
+          "titleShort": "S menu do",
+          "titleLong": "System Menu Down",
+          "linuxKeyCodeName": "",
+          "hidId": 1012,
+          "hidCode": "0x008d"
+        },
+        {
+          "titleShort": "S cold res",
+          "titleLong": "System Cold Restart",
+          "linuxKeyCodeName": "",
+          "hidId": 1013,
+          "hidCode": "0x008e"
+        },
+        {
+          "titleShort": "S warm res",
+          "titleLong": "System Warm Restart",
+          "linuxKeyCodeName": "",
+          "hidId": 1014,
+          "hidCode": "0x008f"
+        },
+        {
+          "titleShort": "S Dock",
+          "titleLong": "System Dock",
+          "linuxKeyCodeName": "",
+          "hidId": 1015,
+          "hidCode": "0x00a0"
+        },
+        {
+          "titleShort": "S Undock",
+          "titleLong": "System Undock",
+          "linuxKeyCodeName": "",
+          "hidId": 1016,
+          "hidCode": "0x00a1"
+        },
+        {
+          "titleShort": "S Setup",
+          "titleLong": "System Setup",
+          "linuxKeyCodeName": "",
+          "hidId": 1017,
+          "hidCode": "0x00a2"
+        },
+        {
+          "titleShort": "S Break",
+          "titleLong": "System Break",
+          "linuxKeyCodeName": "",
+          "hidId": 1018,
+          "hidCode": "0x00a3"
+        },
+        {
+          "titleShort": "S deb brk",
+          "titleLong": "System Debugger Break",
+          "linuxKeyCodeName": "",
+          "hidId": 1019,
+          "hidCode": "0x00a4"
+        },
+        {
+          "titleShort": "App brk",
+          "titleLong": "Application Break",
+          "linuxKeyCodeName": "",
+          "hidId": 1020,
+          "hidCode": "0x00a5"
+        },
+        {
+          "titleShort": "App deb brk",
+          "titleLong": "Application Debugger Break",
+          "linuxKeyCodeName": "",
+          "hidId": 1021,
+          "hidCode": "0x00a6"
+        },
+        {
+          "titleShort": "S Mute",
+          "titleLong": "System Speaker Mute",
+          "linuxKeyCodeName": "",
+          "hidId": 1022,
+          "hidCode": "0x00a7"
+        },
+        {
+          "titleShort": "S Hibernate",
+          "titleLong": "System Hibernate",
+          "linuxKeyCodeName": "",
+          "hidId": 1023,
+          "hidCode": "0x00a8"
+        },
+        {
+          "titleShort": "S disp inv",
+          "titleLong": "System Display Invert",
+          "linuxKeyCodeName": "",
+          "hidId": 1024,
+          "hidCode": "0x00b0"
+        },
+        {
+          "titleShort": "S disp int",
+          "titleLong": "System Display Internal",
+          "linuxKeyCodeName": "",
+          "hidId": 1025,
+          "hidCode": "0x00b1"
+        },
+        {
+          "titleShort": "S disp ext",
+          "titleLong": "System Display External",
+          "linuxKeyCodeName": "",
+          "hidId": 1026,
+          "hidCode": "0x00b2"
+        },
+        {
+          "titleShort": "S disp both",
+          "titleLong": "System Display Both",
+          "linuxKeyCodeName": "",
+          "hidId": 1027,
+          "hidCode": "0x00b3"
+        },
+        {
+          "titleShort": "S disp dual",
+          "titleLong": "System Display Dual",
+          "linuxKeyCodeName": "",
+          "hidId": 1028,
+          "hidCode": "0x00b4"
+        },
+        {
+          "titleShort": "S disp Int/Ext",
+          "titleLong": "System Display Toggle Int/Ext",
+          "linuxKeyCodeName": "",
+          "hidId": 1029,
+          "hidCode": "0x00b5"
+        },
+        {
+          "titleShort": "S Prim/Sec",
+          "titleLong": "System Display Swap Prim/Sec",
+          "linuxKeyCodeName": "",
+          "hidId": 1030,
+          "hidCode": "0x00b6"
+        },
+        {
+          "titleShort": "S dips atscl",
+          "titleLong": "System Display LCD Autoscale",
+          "linuxKeyCodeName": "",
+          "hidId": 1031,
+          "hidCode": "0x00b7"
+        }
+      ]
+    },
+    {
+      "hidPageNumber": "0xFF04",
+      "title": "Layers",
+      "buttons": [
+        {
+          "titleShort": "L up",
+          "titleLong": "Layer up",
+          "linuxKeyCodeName": "",
+          "hidId": 2000,
+          "hidCode": "0xb002",
+          "groupType": "claws"
+        },
+        {
+          "titleShort": "l dwn",
+          "titleLong": "Layer Down",
+          "linuxKeyCodeName": "",
+          "hidId": 2001,
+          "hidCode": "0xb003",
+          "groupType": "claws"
+        },
+        {
+          "titleShort": "L 0",
+          "titleLong": "Layer jump to #0",
+          "linuxKeyCodeName": "",
+          "hidId": 2010,
+          "hidCode": "0x3000",
+          "groupType": "claws"
+        },
+        {
+          "titleShort": "L 1",
+          "titleLong": "Layer jump to #1",
+          "linuxKeyCodeName": "",
+          "hidId": 2011,
+          "hidCode": "0x3001",
+          "groupType": "claws"
+        },
+        {
+          "titleShort": "L 2",
+          "titleLong": "Layer jump to #2",
+          "linuxKeyCodeName": "",
+          "hidId": 2012,
+          "hidCode": "0x3002",
+          "groupType": "claws"
+        },
+        {
+          "titleShort": "L 3",
+          "titleLong": "Layer jump to #3",
+          "linuxKeyCodeName": "",
+          "hidId": 2013,
+          "hidCode": "0x3003",
+          "groupType": "claws"
+        },
+        {
+          "titleShort": "L 4",
+          "titleLong": "Layer jump to #4",
+          "linuxKeyCodeName": "",
+          "hidId": 2014,
+          "hidCode": "0x3004",
+          "groupType": "claws"
+        },
+        {
+          "titleShort": "L 5",
+          "titleLong": "Layer jump to #5",
+          "linuxKeyCodeName": "",
+          "hidId": 2015,
+          "hidCode": "0x3005",
+          "groupType": "claws"
+        },
+        {
+          "titleShort": "L 6",
+          "titleLong": "Layer jump to #6",
+          "linuxKeyCodeName": "",
+          "hidId": 2016,
+          "hidCode": "0x3006",
+          "groupType": "claws"
+        },
+        {
+          "titleShort": "L 7",
+          "titleLong": "Layer jump to #7",
+          "linuxKeyCodeName": "",
+          "hidId": 2017,
+          "hidCode": "0x3007",
+          "groupType": "claws"
+        },
+        {
+          "titleShort": "L 8",
+          "titleLong": "Layer jump to #8",
+          "linuxKeyCodeName": "",
+          "hidId": 2018,
+          "hidCode": "0x3008",
+          "groupType": "claws"
+        },
+        {
+          "titleShort": "L 9",
+          "titleLong": "Layer jump to #9",
+          "linuxKeyCodeName": "",
+          "hidId": 2019,
+          "hidCode": "0x3009",
+          "groupType": "claws"
+        },
+        {
+          "titleShort": "L 10",
+          "titleLong": "Layer jump to #10",
+          "linuxKeyCodeName": "",
+          "hidId": 2020,
+          "hidCode": "0x3010",
+          "groupType": "claws"
+        },
+        {
+          "titleShort": "L 11",
+          "titleLong": "Layer jump to #11",
+          "linuxKeyCodeName": "",
+          "hidId": 2021,
+          "hidCode": "0x30111",
+          "groupType": "claws"
+        },
+        {
+          "titleShort": "L 12",
+          "titleLong": "Layer jump to #12",
+          "linuxKeyCodeName": "",
+          "hidId": 2022,
+          "hidCode": "0x3012",
+          "groupType": "claws"
+        }
+      ]
+    },
+    {
+      "hidPageNumber": "0x0c",
+      "title": "HID Consumer Page 0x0c",
+      "buttons": [
+        {
+          "titleShort": "Power",
+          "titleLong": "Power",
+          "linuxKeyCodeName": "",
+          "hidId": 3010,
+          "hidCode": "0x0030"
+        },
+        {
+          "titleShort": "Reset",
+          "titleLong": "Reset",
+          "linuxKeyCodeName": "",
+          "hidId": 3020,
+          "hidCode": "0x0031"
+        },
+        {
+          "titleShort": "Sleep",
+          "titleLong": "Sleep",
+          "linuxKeyCodeName": "",
+          "hidId": 3030,
+          "hidCode": "0x0032"
+        },
+        {
+          "titleShort": "Sleep After",
+          "titleLong": "Sleep After",
+          "linuxKeyCodeName": "",
+          "hidId": 3040,
+          "hidCode": "0x0033"
+        },
+        {
+          "titleShort": "Sleep Mode",
+          "titleLong": "Sleep Mode",
+          "linuxKeyCodeName": "KEY_SLEEP",
+          "hidId": 3050,
+          "hidCode": "0x0034"
+        },
+        {
+          "titleShort": "Menu",
+          "titleLong": "Menu",
+          "linuxKeyCodeName": "KEY_MENU",
+          "hidId": 3060,
+          "hidCode": "0x0040"
+        },
+        {
+          "titleShort": "Menu Pick",
+          "titleLong": "Menu Pick",
+          "linuxKeyCodeName": "",
+          "hidId": 3070,
+          "hidCode": "0x0041"
+        },
+        {
+          "titleShort": "Menu Up",
+          "titleLong": "Menu Up",
+          "linuxKeyCodeName": "",
+          "hidId": 3080,
+          "hidCode": "0x0042"
+        },
+        {
+          "titleShort": "Menu Down",
+          "titleLong": "Menu Down",
+          "linuxKeyCodeName": "",
+          "hidId": 3090,
+          "hidCode": "0x0043"
+        },
+        {
+          "titleShort": "Menu Left",
+          "titleLong": "Menu Left",
+          "linuxKeyCodeName": "",
+          "hidId": 3100,
+          "hidCode": "0x0044"
+        },
+        {
+          "titleShort": "Menu Right",
+          "titleLong": "Menu Right",
+          "linuxKeyCodeName": "KEY_RIGHT",
+          "hidId": 3110,
+          "hidCode": "0x0045"
+        },
+        {
+          "titleShort": "Menu Escape",
+          "titleLong": "Menu Escape",
+          "linuxKeyCodeName": "",
+          "hidId": 3120,
+          "hidCode": "0x0046"
+        },
+        {
+          "titleShort": "Menu Value Increase",
+          "titleLong": "Menu Value Increase",
+          "linuxKeyCodeName": "",
+          "hidId": 3130,
+          "hidCode": "0x0047"
+        },
+        {
+          "titleShort": "Menu Value Decrease",
+          "titleLong": "Menu Value Decrease",
+          "linuxKeyCodeName": "",
+          "hidId": 3140,
+          "hidCode": "0x0048"
+        },
+        {
+          "titleShort": "Picture-in-Picture Toggle",
+          "titleLong": "Picture-in-Picture Toggle",
+          "linuxKeyCodeName": "",
+          "hidId": 3150,
+          "hidCode": "0x0067"
+        },
+        {
+          "titleShort": "Red Menu Button",
+          "titleLong": "Red Menu Button",
+          "linuxKeyCodeName": "KEY_RED",
+          "hidId": 3160,
+          "hidCode": "0x0069"
+        },
+        {
+          "titleShort": "Green Menu Button",
+          "titleLong": "Green Menu Button",
+          "linuxKeyCodeName": "KEY_GREEN",
+          "hidId": 3170,
+          "hidCode": "0x006a"
+        },
+        {
+          "titleShort": "Blue Menu Button",
+          "titleLong": "Blue Menu Button",
+          "linuxKeyCodeName": "KEY_BLUE",
+          "hidId": 3180,
+          "hidCode": "0x006b"
+        },
+        {
+          "titleShort": "Yellow Menu Button",
+          "titleLong": "Yellow Menu Button",
+          "linuxKeyCodeName": "KEY_YELLOW",
+          "hidId": 3190,
+          "hidCode": "0x006c"
+        },
+        {
+          "titleShort": "Assign Selection",
+          "titleLong": "Assign Selection",
+          "linuxKeyCodeName": "",
+          "hidId": 3200,
+          "hidCode": "0x0081"
+        },
+        {
+          "titleShort": "Mode Step",
+          "titleLong": "Mode Step",
+          "linuxKeyCodeName": "",
+          "hidId": 3210,
+          "hidCode": "0x0082"
+        },
+        {
+          "titleShort": "Recall Last",
+          "titleLong": "Recall Last",
+          "linuxKeyCodeName": "KEY_PC",
+          "hidId": 3220,
+          "hidCode": "0x0083"
+        },
+        {
+          "titleShort": "Enter Channel",
+          "titleLong": "Enter Channel",
+          "linuxKeyCodeName": "",
+          "hidId": 3230,
+          "hidCode": "0x0084"
+        },
+        {
+          "titleShort": "Order Movie",
+          "titleLong": "Order Movie",
+          "linuxKeyCodeName": "",
+          "hidId": 3240,
+          "hidCode": "0x0085"
+        },
+        {
+          "titleShort": "Media Select Computer",
+          "titleLong": "Media Select Computer",
+          "linuxKeyCodeName": "KEY_PC",
+          "hidId": 3250,
+          "hidCode": "0x0088"
+        },
+        {
+          "titleShort": "Media Select TV",
+          "titleLong": "Media Select TV",
+          "linuxKeyCodeName": "KEY_TV",
+          "hidId": 3260,
+          "hidCode": "0x0089"
+        },
+        {
+          "titleShort": "Media Select WWW",
+          "titleLong": "Media Select WWW",
+          "linuxKeyCodeName": "KEY_WWW",
+          "hidId": 3270,
+          "hidCode": "0x008a"
+        },
+        {
+          "titleShort": "Media Select DVD",
+          "titleLong": "Media Select DVD",
+          "linuxKeyCodeName": "KEY_DVD",
+          "hidId": 3280,
+          "hidCode": "0x008b"
+        },
+        {
+          "titleShort": "Media Select Telephone",
+          "titleLong": "Media Select Telephone",
+          "linuxKeyCodeName": "KEY_PHONE",
+          "hidId": 3290,
+          "hidCode": "0x008c"
+        },
+        {
+          "titleShort": "Media Select Program Guide",
+          "titleLong": "Media Select Program Guide",
+          "linuxKeyCodeName": "KEY_PROGRAM",
+          "hidId": 3300,
+          "hidCode": "0x008d"
+        },
+        {
+          "titleShort": "Media Select Video Phone",
+          "titleLong": "Media Select Video Phone",
+          "linuxKeyCodeName": "KEY_VIDEOPHONE",
+          "hidId": 3310,
+          "hidCode": "0x008e"
+        },
+        {
+          "titleShort": "Media Select Games",
+          "titleLong": "Media Select Games",
+          "linuxKeyCodeName": "KEY_GAMES",
+          "hidId": 3320,
+          "hidCode": "0x008f"
+        },
+        {
+          "titleShort": "Media Select Messages",
+          "titleLong": "Media Select Messages",
+          "linuxKeyCodeName": "KEY_MEMO",
+          "hidId": 3330,
+          "hidCode": "0x0090"
+        },
+        {
+          "titleShort": "Media Select CD",
+          "titleLong": "Media Select CD",
+          "linuxKeyCodeName": "KEY_CD",
+          "hidId": 3340,
+          "hidCode": "0x0091"
+        },
+        {
+          "titleShort": "Media Select VCR",
+          "titleLong": "Media Select VCR",
+          "linuxKeyCodeName": "KEY_VCR",
+          "hidId": 3350,
+          "hidCode": "0x0092"
+        },
+        {
+          "titleShort": "Media Select Tuner",
+          "titleLong": "Media Select Tuner",
+          "linuxKeyCodeName": "KEY_TUNER",
+          "hidId": 3360,
+          "hidCode": "0x0093"
+        },
+        {
+          "titleShort": "Quit",
+          "titleLong": "Quit",
+          "linuxKeyCodeName": "KEY_EXIT",
+          "hidId": 3370,
+          "hidCode": "0x0094"
+        },
+        {
+          "titleShort": "Help",
+          "titleLong": "Help",
+          "linuxKeyCodeName": "KEY_HELP",
+          "hidId": 3380,
+          "hidCode": "0x0095"
+        },
+        {
+          "titleShort": "Media Select Tape",
+          "titleLong": "Media Select Tape",
+          "linuxKeyCodeName": "KEY_TAPE",
+          "hidId": 3390,
+          "hidCode": "0x0096"
+        },
+        {
+          "titleShort": "Media Select Cable",
+          "titleLong": "Media Select Cable",
+          "linuxKeyCodeName": "KEY_TV2",
+          "hidId": 3400,
+          "hidCode": "0x0097"
+        },
+        {
+          "titleShort": "Media Select Satellite",
+          "titleLong": "Media Select Satellite",
+          "linuxKeyCodeName": "KEY_SAT",
+          "hidId": 3410,
+          "hidCode": "0x0098"
+        },
+        {
+          "titleShort": "Media Select Security",
+          "titleLong": "Media Select Security",
+          "linuxKeyCodeName": "",
+          "hidId": 3420,
+          "hidCode": "0x0099"
+        },
+        {
+          "titleShort": "Media Select Home",
+          "titleLong": "Media Select Home",
+          "linuxKeyCodeName": "KEY_PVR",
+          "hidId": 3430,
+          "hidCode": "0x009a"
+        },
+        {
+          "titleShort": "Closed caption",
+          "titleLong": "Closed caption",
+          "linuxKeyCodeName": "KEY_SUBTITLE",
+          "hidId": 3440,
+          "hidCode": "0x0061"
+        },
+        {
+          "titleShort": "Channel Increment",
+          "titleLong": "Channel Increment",
+          "linuxKeyCodeName": "KEY_CHANNELUP",
+          "hidId": 3450,
+          "hidCode": "0x009c"
+        },
+        {
+          "titleShort": "Channel Decrement",
+          "titleLong": "Channel Decrement",
+          "linuxKeyCodeName": "KEY_CHANNELDOWN",
+          "hidId": 3460,
+          "hidCode": "0x009d"
+        },
+        {
+          "titleShort": "Media Select SAP",
+          "titleLong": "Media Select SAP",
+          "linuxKeyCodeName": "",
+          "hidId": 3470,
+          "hidCode": "0x009e"
+        },
+        {
+          "titleShort": "VCR Plus",
+          "titleLong": "VCR Plus",
+          "linuxKeyCodeName": "KEY_VCR2",
+          "hidId": 3480,
+          "hidCode": "0x00a0"
+        },
+        {
+          "titleShort": "Once",
+          "titleLong": "Once",
+          "linuxKeyCodeName": "",
+          "hidId": 3490,
+          "hidCode": "0x00a1"
+        },
+        {
+          "titleShort": "Daily",
+          "titleLong": "Daily",
+          "linuxKeyCodeName": "",
+          "hidId": 3500,
+          "hidCode": "0x00a2"
+        },
+        {
+          "titleShort": "Weekly",
+          "titleLong": "Weekly",
+          "linuxKeyCodeName": "",
+          "hidId": 3510,
+          "hidCode": "0x00a3"
+        },
+        {
+          "titleShort": "Monthly",
+          "titleLong": "Monthly",
+          "linuxKeyCodeName": "",
+          "hidId": 3520,
+          "hidCode": "0x00a4"
+        },
+        {
+          "titleShort": "Play",
+          "titleLong": "Play",
+          "linuxKeyCodeName": "KEY_PLAY",
+          "hidId": 3530,
+          "hidCode": "0x00b0",
+          "groupType": "media"
+        },
+        {
+          "titleShort": "Pause",
+          "titleLong": "Pause",
+          "linuxKeyCodeName": "KEY_PAUSE",
+          "hidId": 3540,
+          "hidCode": "0x00b1",
+          "groupType": "media"
+        },
+        {
+          "titleShort": "Record",
+          "titleLong": "Record",
+          "linuxKeyCodeName": "KEY_RECORD",
+          "hidId": 3550,
+          "hidCode": "0x00b2"
+        },
+        {
+          "titleShort": "Fast Forward",
+          "titleLong": "Fast Forward",
+          "linuxKeyCodeName": "KEY_FASTFORWARD",
+          "hidId": 3560,
+          "hidCode": "0x00b3"
+        },
+        {
+          "titleShort": "Rewind",
+          "titleLong": "Rewind",
+          "linuxKeyCodeName": "KEY_REWIND",
+          "hidId": 3570,
+          "hidCode": "0x00b4"
+        },
+        {
+          "titleShort": "Scan Next Track",
+          "titleLong": "Scan Next Track",
+          "linuxKeyCodeName": "KEY_NEXTSONG",
+          "hidId": 3580,
+          "hidCode": "0x00b5",
+          "groupType": "media"
+        },
+        {
+          "titleShort": "Scan Previous Track",
+          "titleLong": "Scan Previous Track",
+          "linuxKeyCodeName": "KEY_PREVIOUSSONG",
+          "hidId": 3590,
+          "hidCode": "0x00b6",
+          "groupType": "media"
+        },
+        {
+          "titleShort": "Stop",
+          "titleLong": "Stop",
+          "linuxKeyCodeName": "KEY_STOPCD",
+          "hidId": 3600,
+          "hidCode": "0x00b7",
+          "groupType": "media"
+        },
+        {
+          "titleShort": "Eject",
+          "titleLong": "Eject",
+          "linuxKeyCodeName": "KEY_EJECTCD",
+          "hidId": 3610,
+          "hidCode": "0x00b8"
+        },
+        {
+          "titleShort": "Random Play",
+          "titleLong": "Random Play",
+          "linuxKeyCodeName": "",
+          "hidId": 3620,
+          "hidCode": "0x00b9"
+        },
+        {
+          "titleShort": "Select Disc",
+          "titleLong": "Select Disc",
+          "linuxKeyCodeName": "",
+          "hidId": 3630,
+          "hidCode": "0x00ba"
+        },
+        {
+          "titleShort": "Enter Disc",
+          "titleLong": "Enter Disc",
+          "linuxKeyCodeName": "",
+          "hidId": 3640,
+          "hidCode": "0x00bb"
+        },
+        {
+          "titleShort": "Repeat",
+          "titleLong": "Repeat",
+          "linuxKeyCodeName": "KEY_MEDIA_REPEAT",
+          "hidId": 3650,
+          "hidCode": "0x00bc"
+        },
+        {
+          "titleShort": "Track Normal",
+          "titleLong": "Track Normal",
+          "linuxKeyCodeName": "",
+          "hidId": 3660,
+          "hidCode": "0x00be"
+        },
+        {
+          "titleShort": "Frame Forward",
+          "titleLong": "Frame Forward",
+          "linuxKeyCodeName": "",
+          "hidId": 3670,
+          "hidCode": "0x00c0"
+        },
+        {
+          "titleShort": "Frame Back",
+          "titleLong": "Frame Back",
+          "linuxKeyCodeName": "KEY_NEXTSONG",
+          "hidId": 3680,
+          "hidCode": "0x00c1",
+          "groupType": "media"
+        },
+        {
+          "titleShort": "Mark",
+          "titleLong": "Mark",
+          "linuxKeyCodeName": "",
+          "hidId": 3690,
+          "hidCode": "0x00c2"
+        },
+        {
+          "titleShort": "Clear Mark",
+          "titleLong": "Clear Mark",
+          "linuxKeyCodeName": "",
+          "hidId": 3700,
+          "hidCode": "0x00c3"
+        },
+        {
+          "titleShort": "Repeat From Mark",
+          "titleLong": "Repeat From Mark",
+          "linuxKeyCodeName": "",
+          "hidId": 3710,
+          "hidCode": "0x00c4"
+        },
+        {
+          "titleShort": "Return To Mark",
+          "titleLong": "Return To Mark",
+          "linuxKeyCodeName": "",
+          "hidId": 3720,
+          "hidCode": "0x00c5"
+        },
+        {
+          "titleShort": "Search Mark Forward",
+          "titleLong": "Search Mark Forward",
+          "linuxKeyCodeName": "",
+          "hidId": 3730,
+          "hidCode": "0x00c6"
+        },
+        {
+          "titleShort": "Search Mark Backwards",
+          "titleLong": "Search Mark Backwards",
+          "linuxKeyCodeName": "",
+          "hidId": 3740,
+          "hidCode": "0x00c7"
+        },
+        {
+          "titleShort": "Counter Reset",
+          "titleLong": "Counter Reset",
+          "linuxKeyCodeName": "",
+          "hidId": 3750,
+          "hidCode": "0x00c8"
+        },
+        {
+          "titleShort": "Show Counter",
+          "titleLong": "Show Counter",
+          "linuxKeyCodeName": "",
+          "hidId": 3760,
+          "hidCode": "0x00c9"
+        },
+        {
+          "titleShort": "Tracking Increment",
+          "titleLong": "Tracking Increment",
+          "linuxKeyCodeName": "",
+          "hidId": 3770,
+          "hidCode": "0x00ca"
+        },
+        {
+          "titleShort": "Tracking Decrement",
+          "titleLong": "Tracking Decrement",
+          "linuxKeyCodeName": "KEY_NEXTSONG",
+          "hidId": 3780,
+          "hidCode": "0x00cb"
+        },
+        {
+          "titleShort": "Stop / Eject",
+          "titleLong": "Stop / Eject",
+          "linuxKeyCodeName": "",
+          "hidId": 3790,
+          "hidCode": "0x00cc",
+          "groupType": "media"
+        },
+        {
+          "titleShort": "Play / Pause",
+          "titleLong": "Play / Pause",
+          "linuxKeyCodeName": "KEY_PLAYPAUSE",
+          "hidId": 3800,
+          "hidCode": "0x00cd",
+          "groupType": "media"
+        },
+        {
+          "titleShort": "Play / Skip",
+          "titleLong": "Play / Skip",
+          "linuxKeyCodeName": "",
+          "hidId": 3810,
+          "hidCode": "0x00ce",
+          "groupType": "media"
+        },
+        {
+          "titleShort": "Mute",
+          "titleLong": "Mute",
+          "linuxKeyCodeName": "KEY_MUTE",
+          "hidId": 3820,
+          "hidCode": "0x00e2"
+        },
+        {
+          "titleShort": "Bass Boost",
+          "titleLong": "Bass Boost",
+          "linuxKeyCodeName": "KEY_BASSBOOST",
+          "hidId": 3830,
+          "hidCode": "0x00e5"
+        },
+        {
+          "titleShort": "Surround Mode",
+          "titleLong": "Surround Mode",
+          "linuxKeyCodeName": "",
+          "hidId": 3840,
+          "hidCode": "0x00e6"
+        },
+        {
+          "titleShort": "Loudness",
+          "titleLong": "Loudness",
+          "linuxKeyCodeName": "",
+          "hidId": 3850,
+          "hidCode": "0x00e7"
+        },
+        {
+          "titleShort": "MPX",
+          "titleLong": "MPX",
+          "linuxKeyCodeName": "",
+          "hidId": 3860,
+          "hidCode": "0x00e8"
+        },
+        {
+          "titleShort": "Volume Increment",
+          "titleLong": "Volume Increment",
+          "linuxKeyCodeName": "KEY_VOLUMEUP",
+          "hidId": 3870,
+          "hidCode": "0x00e9",
+          "groupType": "media"
+        },
+        {
+          "titleShort": "Volume Decrement",
+          "titleLong": "Volume Decrement",
+          "linuxKeyCodeName": "KEY_VOLUMEDOWN",
+          "hidId": 3880,
+          "hidCode": "0x00ea",
+          "groupType": "media"
+        },
+        {
+          "titleShort": "Alternate Audio Increment",
+          "titleLong": "Alternate Audio Increment",
+          "linuxKeyCodeName": "",
+          "hidId": 3890,
+          "hidCode": "0x0173"
+        },
+        {
+          "titleShort": "AL Launch Button Config. Tool",
+          "titleLong": "AL Launch Button Config. Tool",
+          "linuxKeyCodeName": "",
+          "hidId": 3900,
+          "hidCode": "0x0181"
+        },
+        {
+          "titleShort": "AL Programmable Button Config",
+          "titleLong": "AL Programmable Button Config",
+          "linuxKeyCodeName": "KEY_BOOKMARKS",
+          "hidId": 3910,
+          "hidCode": "0x0182"
+        },
+        {
+          "titleShort": "AL Consumer Control Config",
+          "titleLong": "AL Consumer Control Config",
+          "linuxKeyCodeName": "KEY_CONFIG",
+          "hidId": 3920,
+          "hidCode": "0x0183"
+        },
+        {
+          "titleShort": "AL Word Processor",
+          "titleLong": "AL Word Processor",
+          "linuxKeyCodeName": "KEY_WORDPROCESSOR",
+          "hidId": 3930,
+          "hidCode": "0x0184"
+        },
+        {
+          "titleShort": "AL Text Editor",
+          "titleLong": "AL Text Editor",
+          "linuxKeyCodeName": "KEY_EDITOR",
+          "hidId": 3940,
+          "hidCode": "0x0185"
+        },
+        {
+          "titleShort": "AL Spreadsheet",
+          "titleLong": "AL Spreadsheet",
+          "linuxKeyCodeName": "KEY_SPREADSHEET",
+          "hidId": 3950,
+          "hidCode": "0x0186"
+        },
+        {
+          "titleShort": "AL Graphics Editor",
+          "titleLong": "AL Graphics Editor",
+          "linuxKeyCodeName": "KEY_GRAPHICSEDITOR",
+          "hidId": 3960,
+          "hidCode": "0x0187"
+        },
+        {
+          "titleShort": "AL Presentation App",
+          "titleLong": "AL Presentation App",
+          "linuxKeyCodeName": "KEY_PRESENTATION",
+          "hidId": 3970,
+          "hidCode": "0x0188"
+        },
+        {
+          "titleShort": "AL Database App",
+          "titleLong": "AL Database App",
+          "linuxKeyCodeName": "KEY_DATABASE",
+          "hidId": 3980,
+          "hidCode": "0x0189"
+        },
+        {
+          "titleShort": "AL Email Reader",
+          "titleLong": "AL Email Reader",
+          "linuxKeyCodeName": "KEY_MAIL",
+          "hidId": 3990,
+          "hidCode": "0x018a"
+        },
+        {
+          "titleShort": "AL Newsreader",
+          "titleLong": "AL Newsreader",
+          "linuxKeyCodeName": "KEY_NEWS",
+          "hidId": 4000,
+          "hidCode": "0x018b"
+        },
+        {
+          "titleShort": "AL Voicemail",
+          "titleLong": "AL Voicemail",
+          "linuxKeyCodeName": "KEY_VOICEMAIL",
+          "hidId": 4010,
+          "hidCode": "0x018c"
+        },
+        {
+          "titleShort": "AL Contacts / Address Book",
+          "titleLong": "AL Contacts / Address Book",
+          "linuxKeyCodeName": "KEY_ADDRESSBOOK",
+          "hidId": 4020,
+          "hidCode": "0x018d"
+        },
+        {
+          "titleShort": "AL Calendar / Schedule",
+          "titleLong": "AL Calendar / Schedule",
+          "linuxKeyCodeName": "KEY_CALENDAR",
+          "hidId": 4030,
+          "hidCode": "0x018e"
+        },
+        {
+          "titleShort": "AL Task / Project Manager",
+          "titleLong": "AL Task / Project Manager",
+          "linuxKeyCodeName": "",
+          "hidId": 4040,
+          "hidCode": "0x018f"
+        },
+        {
+          "titleShort": "AL Log / Journal / Timecard",
+          "titleLong": "AL Log / Journal / Timecard",
+          "linuxKeyCodeName": "",
+          "hidId": 4050,
+          "hidCode": "0x0190"
+        },
+        {
+          "titleShort": "AL Checkbook / Finance",
+          "titleLong": "AL Checkbook / Finance",
+          "linuxKeyCodeName": "KEY_FINANCE",
+          "hidId": 4060,
+          "hidCode": "0x0191"
+        },
+        {
+          "titleShort": "AL Calculator",
+          "titleLong": "AL Calculator",
+          "linuxKeyCodeName": "KEY_CALC",
+          "hidId": 4070,
+          "hidCode": "0x0192",
+          "groupType": "media"
+        },
+        {
+          "titleShort": "AL A/V Capture / Playback",
+          "titleLong": "AL A/V Capture / Playback",
+          "linuxKeyCodeName": "",
+          "hidId": 4080,
+          "hidCode": "0x0193"
+        },
+        {
+          "titleShort": "AL Local Machine Browser",
+          "titleLong": "AL Local Machine Browser",
+          "linuxKeyCodeName": "KEY_FILE",
+          "hidId": 4090,
+          "hidCode": "0x0194"
+        },
+        {
+          "titleShort": "AL LAN/WAN",
+          "titleLong": "AL LAN/WAN",
+          "linuxKeyCodeName": "",
+          "hidId": 4100,
+          "hidCode": "0x0195"
+        },
+        {
+          "titleShort": "AL Internet Browser",
+          "titleLong": "AL Internet Browser",
+          "linuxKeyCodeName": "KEY_WWW",
+          "hidId": 4110,
+          "hidCode": "0x0196",
+          "groupType": "media"
+        },
+        {
+          "titleShort": "AL Remote Networking/ISP Connect",
+          "titleLong": "AL Remote Networking/ISP Connect",
+          "linuxKeyCodeName": "",
+          "hidId": 4120,
+          "hidCode": "0x0197"
+        },
+        {
+          "titleShort": "AL Network Conference",
+          "titleLong": "AL Network Conference",
+          "linuxKeyCodeName": "",
+          "hidId": 4130,
+          "hidCode": "0x0198"
+        },
+        {
+          "titleShort": "AL Network Chat",
+          "titleLong": "AL Network Chat",
+          "linuxKeyCodeName": "KEY_CHAT",
+          "hidId": 4141,
+          "hidCode": "0x0199"
+        },
+        {
+          "titleShort": "AL Telephony / Dialer",
+          "titleLong": "AL Telephony / Dialer",
+          "linuxKeyCodeName": "",
+          "hidId": 4150,
+          "hidCode": "0x019a"
+        },
+        {
+          "titleShort": "AL Logon",
+          "titleLong": "AL Logon",
+          "linuxKeyCodeName": "",
+          "hidId": 4160,
+          "hidCode": "0x019b"
+        },
+        {
+          "titleShort": "AL Logoff",
+          "titleLong": "AL Logoff",
+          "linuxKeyCodeName": "KEY_LOGOFF",
+          "hidId": 4170,
+          "hidCode": "0x019c"
+        },
+        {
+          "titleShort": "AL Logon / Logoff",
+          "titleLong": "AL Logon / Logoff",
+          "linuxKeyCodeName": "",
+          "hidId": 4180,
+          "hidCode": "0x019d"
+        },
+        {
+          "titleShort": "AL Terminal Lock / Screensaver",
+          "titleLong": "AL Terminal Lock / Screensaver",
+          "linuxKeyCodeName": "KEY_COFFEE",
+          "hidId": 4190,
+          "hidCode": "0x019e"
+        },
+        {
+          "titleShort": "AL Control Panel",
+          "titleLong": "AL Control Panel",
+          "linuxKeyCodeName": "",
+          "hidId": 4200,
+          "hidCode": "0x019f"
+        },
+        {
+          "titleShort": "AL Command Line Processor / Run",
+          "titleLong": "AL Command Line Processor / Run",
+          "linuxKeyCodeName": "",
+          "hidId": 4210,
+          "hidCode": "0x01a0"
+        },
+        {
+          "titleShort": "AL Process / Task Manager",
+          "titleLong": "AL Process / Task Manager",
+          "linuxKeyCodeName": "",
+          "hidId": 4220,
+          "hidCode": "0x01a1"
+        },
+        {
+          "titleShort": "AL Select Task / Application",
+          "titleLong": "AL Select Task / Application",
+          "linuxKeyCodeName": "",
+          "hidId": 4230,
+          "hidCode": "0x01a2"
+        },
+        {
+          "titleShort": "AL Next Task / Application",
+          "titleLong": "AL Next Task / Application",
+          "linuxKeyCodeName": "",
+          "hidId": 4240,
+          "hidCode": "0x01a3"
+        },
+        {
+          "titleShort": "AL Previous Task / Application",
+          "titleLong": "AL Previous Task / Application",
+          "linuxKeyCodeName": "",
+          "hidId": 4250,
+          "hidCode": "0x01a4"
+        },
+        {
+          "titleShort": "AL Preemptive Halt Task / App",
+          "titleLong": "AL Preemptive Halt Task / App",
+          "linuxKeyCodeName": "",
+          "hidId": 4260,
+          "hidCode": "0x01a5"
+        },
+        {
+          "titleShort": "AL Integrated Help Center",
+          "titleLong": "AL Integrated Help Center",
+          "linuxKeyCodeName": "KEY_HELP",
+          "hidId": 4270,
+          "hidCode": "0x01a6"
+        },
+        {
+          "titleShort": "AL Documents",
+          "titleLong": "AL Documents",
+          "linuxKeyCodeName": "KEY_DOCUMENTS",
+          "hidId": 4280,
+          "hidCode": "0x01a7"
+        },
+        {
+          "titleShort": "AL Thesaurus",
+          "titleLong": "AL Thesaurus",
+          "linuxKeyCodeName": "",
+          "hidId": 4290,
+          "hidCode": "0x01a8"
+        },
+        {
+          "titleShort": "AL Dictionary",
+          "titleLong": "AL Dictionary",
+          "linuxKeyCodeName": "",
+          "hidId": 4300,
+          "hidCode": "0x01a9"
+        },
+        {
+          "titleShort": "AL Desktop",
+          "titleLong": "AL Desktop",
+          "linuxKeyCodeName": "",
+          "hidId": 4310,
+          "hidCode": "0x01aa"
+        },
+        {
+          "titleShort": "AL Spell Check",
+          "titleLong": "AL Spell Check",
+          "linuxKeyCodeName": "KEY_SPELLCHECK",
+          "hidId": 4320,
+          "hidCode": "0x01ab"
+        },
+        {
+          "titleShort": "AL Grammar Check",
+          "titleLong": "AL Grammar Check",
+          "linuxKeyCodeName": "",
+          "hidId": 4330,
+          "hidCode": "0x01ac"
+        },
+        {
+          "titleShort": "AL Wireless Status",
+          "titleLong": "AL Wireless Status",
+          "linuxKeyCodeName": "",
+          "hidId": 4340,
+          "hidCode": "0x01ad"
+        },
+        {
+          "titleShort": "AL Keyboard Layout",
+          "titleLong": "AL Keyboard Layout",
+          "linuxKeyCodeName": "",
+          "hidId": 4350,
+          "hidCode": "0x01ae"
+        },
+        {
+          "titleShort": "AL Virus Protection",
+          "titleLong": "AL Virus Protection",
+          "linuxKeyCodeName": "",
+          "hidId": 4360,
+          "hidCode": "0x01af"
+        },
+        {
+          "titleShort": "AL Encryption",
+          "titleLong": "AL Encryption",
+          "linuxKeyCodeName": "",
+          "hidId": 4370,
+          "hidCode": "0x01b0"
+        },
+        {
+          "titleShort": "AL Screen Saver",
+          "titleLong": "AL Screen Saver",
+          "linuxKeyCodeName": "",
+          "hidId": 4380,
+          "hidCode": "0x01b1"
+        },
+        {
+          "titleShort": "AL Alarms",
+          "titleLong": "AL Alarms",
+          "linuxKeyCodeName": "",
+          "hidId": 4390,
+          "hidCode": "0x01b2"
+        },
+        {
+          "titleShort": "AL Clock",
+          "titleLong": "AL Clock",
+          "linuxKeyCodeName": "",
+          "hidId": 4400,
+          "hidCode": "0x01b3"
+        },
+        {
+          "titleShort": "AL File Browser",
+          "titleLong": "AL File Browser",
+          "linuxKeyCodeName": "",
+          "hidId": 4410,
+          "hidCode": "0x01b4"
+        },
+        {
+          "titleShort": "AL Power Status",
+          "titleLong": "AL Power Status",
+          "linuxKeyCodeName": "",
+          "hidId": 4420,
+          "hidCode": "0x01b5"
+        },
+        {
+          "titleShort": "AL Image Browser",
+          "titleLong": "AL Image Browser",
+          "linuxKeyCodeName": "KEY_MEDIA",
+          "hidId": 4430,
+          "hidCode": "0x01b6"
+        },
+        {
+          "titleShort": "AL Audio Browser",
+          "titleLong": "AL Audio Browser",
+          "linuxKeyCodeName": "KEY_SOUND",
+          "hidId": 4440,
+          "hidCode": "0x01b7"
+        },
+        {
+          "titleShort": "AL Movie Browser",
+          "titleLong": "AL Movie Browser",
+          "linuxKeyCodeName": "",
+          "hidId": 4450,
+          "hidCode": "0x01b8"
+        },
+        {
+          "titleShort": "AL Digital Rights Manager",
+          "titleLong": "AL Digital Rights Manager",
+          "linuxKeyCodeName": "",
+          "hidId": 4460,
+          "hidCode": "0x01b9"
+        },
+        {
+          "titleShort": "AL Digital Wallet",
+          "titleLong": "AL Digital Wallet",
+          "linuxKeyCodeName": "",
+          "hidId": 4470,
+          "hidCode": "0x01ba"
+        },
+        {
+          "titleShort": "AL Instant Messaging",
+          "titleLong": "AL Instant Messaging",
+          "linuxKeyCodeName": "KEY_MESSENGER",
+          "hidId": 4480,
+          "hidCode": "0x01bc"
+        },
+        {
+          "titleShort": "AL OEM Features / Tips Browser",
+          "titleLong": "AL OEM Features / Tips Browser",
+          "linuxKeyCodeName": "KEY_INFO",
+          "hidId": 4490,
+          "hidCode": "0x01bd"
+        },
+        {
+          "titleShort": "AL OEM Help",
+          "titleLong": "AL OEM Help",
+          "linuxKeyCodeName": "",
+          "hidId": 4500,
+          "hidCode": "0x01be"
+        },
+        {
+          "titleShort": "0x01be",
+          "titleLong": "0x01be",
+          "linuxKeyCodeName": "",
+          "hidId": 4510,
+          "hidCode": "0x01bf"
+        },
+        {
+          "titleShort": "AL Entertainment Content Browser",
+          "titleLong": "AL Entertainment Content Browser",
+          "linuxKeyCodeName": "",
+          "hidId": 4520,
+          "hidCode": "0x01c0"
+        },
+        {
+          "titleShort": "AL Online Shopping Browser",
+          "titleLong": "AL Online Shopping Browser",
+          "linuxKeyCodeName": "",
+          "hidId": 4530,
+          "hidCode": "0x01c1"
+        },
+        {
+          "titleShort": "AL SmartCard Information / Help",
+          "titleLong": "AL SmartCard Information / Help",
+          "linuxKeyCodeName": "",
+          "hidId": 4540,
+          "hidCode": "0x01c2"
+        },
+        {
+          "titleShort": "AL Market / Finance Browser",
+          "titleLong": "AL Market / Finance Browser",
+          "linuxKeyCodeName": "",
+          "hidId": 4550,
+          "hidCode": "0x01c3"
+        },
+        {
+          "titleShort": "AL Customized Corp. News Browser",
+          "titleLong": "AL Customized Corp. News Browser",
+          "linuxKeyCodeName": "",
+          "hidId": 4560,
+          "hidCode": "0x01c4"
+        },
+        {
+          "titleShort": "AL Online Activity Browser",
+          "titleLong": "AL Online Activity Browser",
+          "linuxKeyCodeName": "",
+          "hidId": 4570,
+          "hidCode": "0x01c5"
+        },
+        {
+          "titleShort": "AL Research / Search Browser",
+          "titleLong": "AL Research / Search Browser",
+          "linuxKeyCodeName": "",
+          "hidId": 4580,
+          "hidCode": "0x01c6"
+        },
+        {
+          "titleShort": "AL Audio Player",
+          "titleLong": "AL Audio Player",
+          "linuxKeyCodeName": "",
+          "hidId": 4590,
+          "hidCode": "0x01c7"
+        },
+        {
+          "titleShort": "AC New",
+          "titleLong": "AC New",
+          "linuxKeyCodeName": "KEY_NEW",
+          "hidId": 4600,
+          "hidCode": "0x0201"
+        },
+        {
+          "titleShort": "AC Open",
+          "titleLong": "AC Open",
+          "linuxKeyCodeName": "KEY_OPEN",
+          "hidId": 4610,
+          "hidCode": "0x0202"
+        },
+        {
+          "titleShort": "AC Close",
+          "titleLong": "AC Close",
+          "linuxKeyCodeName": "KEY_CLOSE",
+          "hidId": 4620,
+          "hidCode": "0x0203"
+        },
+        {
+          "titleShort": "AC Exit",
+          "titleLong": "AC Exit",
+          "linuxKeyCodeName": "KEY_EXIT",
+          "hidId": 4630,
+          "hidCode": "0x0204"
+        },
+        {
+          "titleShort": "AC Maximize",
+          "titleLong": "AC Maximize",
+          "linuxKeyCodeName": "",
+          "hidId": 4640,
+          "hidCode": "0x0205"
+        },
+        {
+          "titleShort": "AC Minimize",
+          "titleLong": "AC Minimize",
+          "linuxKeyCodeName": "",
+          "hidId": 4650,
+          "hidCode": "0x0206"
+        },
+        {
+          "titleShort": "AC Save",
+          "titleLong": "AC Save",
+          "linuxKeyCodeName": "KEY_SAVE",
+          "hidId": 4660,
+          "hidCode": "0x0207"
+        },
+        {
+          "titleShort": "AC Print",
+          "titleLong": "AC Print",
+          "linuxKeyCodeName": "KEY_PRINT",
+          "hidId": 4670,
+          "hidCode": "0x0208"
+        },
+        {
+          "titleShort": "AC Properties",
+          "titleLong": "AC Properties",
+          "linuxKeyCodeName": "KEY_PROPS",
+          "hidId": 4680,
+          "hidCode": "0x0209"
+        },
+        {
+          "titleShort": "AC Undo",
+          "titleLong": "AC Undo",
+          "linuxKeyCodeName": "KEY_UNDO",
+          "hidId": 4690,
+          "hidCode": "0x021a"
+        },
+        {
+          "titleShort": "AC Copy",
+          "titleLong": "AC Copy",
+          "linuxKeyCodeName": "KEY_COPY",
+          "hidId": 4700,
+          "hidCode": "0x021b"
+        },
+        {
+          "titleShort": "AC Cut",
+          "titleLong": "AC Cut",
+          "linuxKeyCodeName": "KEY_CUT",
+          "hidId": 4710,
+          "hidCode": "0x021c"
+        },
+        {
+          "titleShort": "AC Paste",
+          "titleLong": "AC Paste",
+          "linuxKeyCodeName": "KEY_PASTE",
+          "hidId": 4720,
+          "hidCode": "0x021d"
+        },
+        {
+          "titleShort": "AC Select All",
+          "titleLong": "AC Select All",
+          "linuxKeyCodeName": "",
+          "hidId": 4730,
+          "hidCode": "0x021e"
+        },
+        {
+          "titleShort": "AC Find",
+          "titleLong": "AC Find",
+          "linuxKeyCodeName": "KEY_FIND",
+          "hidId": 4740,
+          "hidCode": "0x021f"
+        },
+        {
+          "titleShort": "AC Find and Replace",
+          "titleLong": "AC Find and Replace",
+          "linuxKeyCodeName": "",
+          "hidId": 4750,
+          "hidCode": "0x0220"
+        },
+        {
+          "titleShort": "AC Search",
+          "titleLong": "AC Search",
+          "linuxKeyCodeName": "KEY_SEARCH",
+          "hidId": 4760,
+          "hidCode": "0x0221"
+        },
+        {
+          "titleShort": "AC Go To",
+          "titleLong": "AC Go To",
+          "linuxKeyCodeName": "KEY_GOTO",
+          "hidId": 4770,
+          "hidCode": "0x0222"
+        },
+        {
+          "titleShort": "AC Home",
+          "titleLong": "AC Home",
+          "linuxKeyCodeName": "KEY_HOMEPAGE",
+          "hidId": 4780,
+          "hidCode": "0x0223"
+        },
+        {
+          "titleShort": "AC Back",
+          "titleLong": "AC Back",
+          "linuxKeyCodeName": "KEY_BACK",
+          "hidId": 4790,
+          "hidCode": "0x0224"
+        },
+        {
+          "titleShort": "AC Forward",
+          "titleLong": "AC Forward",
+          "linuxKeyCodeName": "KEY_FORWARD",
+          "hidId": 4800,
+          "hidCode": "0x0225"
+        },
+        {
+          "titleShort": "AC Stop",
+          "titleLong": "AC Stop",
+          "linuxKeyCodeName": "KEY_STOP",
+          "hidId": 4810,
+          "hidCode": "0x0226"
+        },
+        {
+          "titleShort": "AC Refresh",
+          "titleLong": "AC Refresh",
+          "linuxKeyCodeName": "KEY_REFRESH",
+          "hidId": 4820,
+          "hidCode": "0x0227"
+        },
+        {
+          "titleShort": "AC Previous Link",
+          "titleLong": "AC Previous Link",
+          "linuxKeyCodeName": "",
+          "hidId": 4830,
+          "hidCode": "0x0228"
+        },
+        {
+          "titleShort": "AC Next Link",
+          "titleLong": "AC Next Link",
+          "linuxKeyCodeName": "",
+          "hidId": 4840,
+          "hidCode": "0x0229"
+        },
+        {
+          "titleShort": "AC Bookmarks",
+          "titleLong": "AC Bookmarks",
+          "linuxKeyCodeName": "KEY_BOOKMARKS",
+          "hidId": 4850,
+          "hidCode": "0x022a"
+        },
+        {
+          "titleShort": "AC History",
+          "titleLong": "AC History",
+          "linuxKeyCodeName": "",
+          "hidId": 4860,
+          "hidCode": "0x022b"
+        },
+        {
+          "titleShort": "AC Subscriptions",
+          "titleLong": "AC Subscriptions",
+          "linuxKeyCodeName": "",
+          "hidId": 4870,
+          "hidCode": "0x022c"
+        },
+        {
+          "titleShort": "AC Zoom In",
+          "titleLong": "AC Zoom In",
+          "linuxKeyCodeName": "KEY_ZOOMIN",
+          "hidId": 4880,
+          "hidCode": "0x022d"
+        },
+        {
+          "titleShort": "AC Zoom Out",
+          "titleLong": "AC Zoom Out",
+          "linuxKeyCodeName": "KEY_ZOOMOUT",
+          "hidId": 4890,
+          "hidCode": "0x022e"
+        },
+        {
+          "titleShort": "AC Zoom",
+          "titleLong": "AC Zoom",
+          "linuxKeyCodeName": "KEY_ZOOMRESET",
+          "hidId": 4900,
+          "hidCode": "0x022f"
+        },
+        {
+          "titleShort": "AC Full Screen View",
+          "titleLong": "AC Full Screen View",
+          "linuxKeyCodeName": "",
+          "hidId": 4910,
+          "hidCode": "0x0230"
+        },
+        {
+          "titleShort": "AC Normal View",
+          "titleLong": "AC Normal View",
+          "linuxKeyCodeName": "",
+          "hidId": 4920,
+          "hidCode": "0x0231"
+        },
+        {
+          "titleShort": "AC View Toggle",
+          "titleLong": "AC View Toggle",
+          "linuxKeyCodeName": "",
+          "hidId": 4930,
+          "hidCode": "0x0232"
+        },
+        {
+          "titleShort": "AC Scroll Up",
+          "titleLong": "AC Scroll Up",
+          "linuxKeyCodeName": "KEY_SCROLLUP",
+          "hidId": 4940,
+          "hidCode": "0x0233"
+        },
+        {
+          "titleShort": "AC Scroll Down",
+          "titleLong": "AC Scroll Down",
+          "linuxKeyCodeName": "KEY_SCROLLDOWN",
+          "hidId": 4950,
+          "hidCode": "0x0234"
+        },
+        {
+          "titleShort": "AC Pan Left",
+          "titleLong": "AC Pan Left",
+          "linuxKeyCodeName": "",
+          "hidId": 4960,
+          "hidCode": "0x0236"
+        },
+        {
+          "titleShort": "AC Pan Right",
+          "titleLong": "AC Pan Right",
+          "linuxKeyCodeName": "",
+          "hidId": 4970,
+          "hidCode": "0x0237"
+        },
+        {
+          "titleShort": "AC New Window",
+          "titleLong": "AC New Window",
+          "linuxKeyCodeName": "",
+          "hidId": 4980,
+          "hidCode": "0x0239"
+        },
+        {
+          "titleShort": "AC Tile Horizontally",
+          "titleLong": "AC Tile Horizontally",
+          "linuxKeyCodeName": "",
+          "hidId": 4990,
+          "hidCode": "0x023a"
+        }
+      ]
+    },
+
+    {
+      "hidPageNumber": "0xFF01",
+      "title": "System Keyboard OS",
+      "buttons": [
+        {
+          "titleShort": "bootloader",
+          "titleLong": "goto bootloader mode",
+          "linuxKeyCodeName": "",
+          "hidId": 6001,
+          "hidCode": "0x0001"
+        },
+
+        {
+          "titleShort": "release",
+          "titleLong": "release all buttons",
+          "linuxKeyCodeName": "",
+          "hidId": 6002,
+          "hidCode": "0x0002"
+        },
+        {
+          "titleShort": "Reset",
+          "titleLong": "Reset the keyboard",
+          "linuxKeyCodeName": "",
+          "hidId": 6003,
+          "hidCode": "0x0003"
+        },
+        {
+          "titleShort": "Down LCD",
+          "titleLong": "goto up display",
+          "linuxKeyCodeName": "",
+          "hidId": 6004,
+          "hidCode": "0x0004"
+        },
+        {
+          "titleShort": "Up LCD",
+          "titleLong": "goto down display",
+          "linuxKeyCodeName": "",
+          "hidId": 6005,
+          "hidCode": "0x0005"
+        },
+        {
+          "titleShort": "Update",
+          "titleLong": "send config to slave",
+          "linuxKeyCodeName": "",
+          "hidId": 6006,
+          "hidCode": "0x0006"
+        }
+      ]
+    }
+  ]
+}
